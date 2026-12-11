@@ -63,7 +63,8 @@ def _raw(pattern, text):
 
 def parse_pubmed(xml):
     out = []
-    for art in re.findall(r"<PubmedArticle>.*?</PubmedArticle>", xml, re.S):
+    # textbook chapters (StatPearls and the like) come as PubmedBookArticle
+    for art in re.findall(r"<Pubmed(?:Book)?Article>.*?</Pubmed(?:Book)?Article>", xml, re.S):
         # the article's own identifiers only: cited papers carry theirs inside ReferenceList
         own = re.sub(r"<ReferenceList>.*</ReferenceList>", "", art, flags=re.S)
         doi = (_first(r'<ArticleId IdType="doi">(.*?)</ArticleId>', own)
@@ -72,7 +73,8 @@ def parse_pubmed(xml):
         out.append(Record("", _first(r"<PMID[^>]*>(\d+)", own), doi.lower(),
                           _text(re.sub(r"</?[ib]>|</?su[bp]>", "", _raw(r"<ArticleTitle[^>]*>(.*?)</ArticleTitle>",
                                                                          own))),
-                          _first(r"<PubDate>.*?(\d{4})", own), _first(r"<ISOAbbreviation>(.*?)<", own), abstract,
+                          _first(r"<PubDate>.*?(\d{4})", own), _first(r"<ISOAbbreviation>(.*?)<", own)
+                          or _first(r"<BookTitle[^>]*>(.*?)</BookTitle>", own), abstract,
                           {"pubmed"}))
     return out
 
