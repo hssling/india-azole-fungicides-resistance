@@ -57,3 +57,15 @@ def test_textbook_chapters_returned_by_pubmed_are_read_too():
     book, article = sorted(parse_pubmed(xml), key=lambda r: r.pmid != "42")
     assert (book.pmid, book.title, book.journal, book.year, book.abstract) == ("42", "Tinea", "StatPearls", "2026", "A.")
     assert article.pmid == "7"
+
+
+def test_a_search_that_shifts_while_paging_is_run_again_and_repeats_are_not_counted_twice():
+    import json
+    from caz.fetch import search_europepmc
+    row = lambda i: {"id": str(i), "source": "MED", "pmid": str(i), "title": f"t{i}"}  # noqa: E731
+    first = {"hitCount": 2, "nextCursorMark": "*", "resultList": {"result": [row(1), row(2), row(3)]}}
+    good = {"hitCount": 3, "nextCursorMark": "*", "resultList": {"result": [row(1), row(2), row(3), row(3)]}}
+    replies = [first, good]
+    assert [r.pmid for r in search_europepmc("q", lambda u: json.dumps(replies.pop(0)))] == ["1", "2", "3"]
+    with pytest.raises(RuntimeError, match="found 3 of 2"):
+        search_europepmc("q", lambda u: json.dumps(first))

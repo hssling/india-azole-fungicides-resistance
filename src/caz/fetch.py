@@ -36,19 +36,31 @@ def _check(found, total):
         raise RuntimeError(f"found {found} of {total} records")
 
 
-def search_europepmc(query, get):
-    records, cursor, total = [], "*", None
+def _europepmc_once(query, get):
+    """All pages of one pass, each record once, with the count the database reported last."""
+    records, seen, cursor, total = [], set(), "*", 0
     while True:
         page = json.loads(get(f"{EPMC}&cursorMark={quote(cursor)}&query={quote(query)}"))
-        total = page["hitCount"] if total is None else total
-        batch = parse_europepmc(page)
-        records += batch
+        total = page["hitCount"]
+        batch = page["resultList"]["result"]
+        for raw, record in zip(batch, parse_europepmc(page)):
+            key = (raw.get("source"), raw.get("id") or raw.get("pmid") or raw.get("doi") or raw.get("title"))
+            if key not in seen:
+                seen.add(key)
+                records.append(record)
         following = page.get("nextCursorMark")
-        if not batch or len(records) >= total or not following or following == cursor:
-            break
+        if not batch or not following or following == cursor:
+            return records, total
         cursor = following
+
+
+def search_europepmc(query, get, passes=3):
+    """The index is updated while we page, so an unequal pass is repeated; a lasting mismatch stops the run."""
+    for _ in range(passes):
+        records, total = _europepmc_once(query, get)
+        if len(records) == total:
+            return records
     _check(len(records), total)
-    return records
 
 
 def search_pubmed(query, get):
