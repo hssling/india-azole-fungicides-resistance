@@ -1,0 +1,6 @@
+# One search per registered farm azole, worldwide. Run after the analysis plan is deposited.
+per_azole: true
+organisms: [Aspergillus, Candida, Candidozyma, Cryptococcus, Trichophyton, Fusarium]
+topic: ["resist*", "cross-resistance", "susceptib*"]
+pubmed: "{azole}[tiab] AND ({organisms:tiab}) AND ({topic:tiab})"
+europepmc: "TITLE_ABS:({azole} AND ({organisms}) AND ({topic}))"

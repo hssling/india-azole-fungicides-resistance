@@ -1,0 +1,7 @@
+# Indian azole susceptibility evidence. Run after the analysis plan is deposited.
+organisms: [Aspergillus, Candida, Candidozyma, Trichophyton, Microsporum, Epidermophyton, "dermatophyt*", tinea,
+            Fusarium, Cryptococcus]
+topic: ["azole*", "triazole*", fluconazole, itraconazole, voriconazole, posaconazole, isavuconazole, luliconazole,
+        "antifungal susceptibility", "antifungal resistance", TR34, TR46, cyp51, ERG11]
+pubmed: "({organisms:tiab}) AND ({topic:tiab}) AND (India[tiab] OR Indian[tiab] OR India[ad])"
+europepmc: "TITLE_ABS:(({organisms}) AND ({topic})) AND (TITLE_ABS:(India OR Indian) OR AFF:India)"
