@@ -44,3 +44,14 @@ def test_mixture_adds_full_product_weight_to_each_azole(tmp_path):
     use = azole_use(read_table(path), A).set_index("azole")
     assert use.loc["propiconazole", "product_t"] == use.loc["difenoconazole", "product_t"] == 10
     assert use.loc["tebuconazole", "product_t"] == 100
+
+
+def test_single_azole_view_leaves_out_mixtures(tmp_path):
+    path = book(tmp_path, ["S. No.", "Pesticides", "Group", "2021-22", "2024-25"],
+                [["1", "Hexaconazole", "f", 10, 15], ["2", "Hexaconazole+Zineb", "f", 100, 1]])
+    from caz.dppqs import change
+    t = read_table(path)
+    both = change(t, A).set_index("azole").loc["hexaconazole"]
+    one = change(t, A, single_only=True).set_index("azole").loc["hexaconazole"]
+    assert (both.first_t, both.last_t) == (110, 16) and (one.first_t, one.last_t) == (10, 15)
+    assert azole_use(t, A, single_only=True)["product_t"].tolist() == [10, 15]

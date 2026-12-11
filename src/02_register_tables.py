@@ -24,6 +24,8 @@ def main():
     table.to_csv(OUT / "t1_register.csv", index=False)
     azole_use(use, aliases).to_csv(OUT / "t_use.csv", index=False)
     change(use, aliases).to_csv(OUT / "t_change.csv", index=False)
+    azole_use(use, aliases, single_only=True).to_csv(OUT / "t_use_single.csv", index=False)
+    change(use, aliases, single_only=True).to_csv(OUT / "t_change_single.csv", index=False)
     growth = register_rows(claims, aliases, crops, group="growth regulator")
     growth.to_csv(OUT / "t_paclobutrazol.csv", index=False)
     print(table.to_string(index=False))

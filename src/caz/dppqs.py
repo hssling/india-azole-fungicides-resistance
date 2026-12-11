@@ -35,24 +35,26 @@ def read_table(path):
     return pd.DataFrame(out)
 
 
-def _by_azole(table, aliases, group):
+def _by_azole(table, aliases, group, single_only=False):
+    if single_only:  # rows naming one active: a mixture weight is mostly its partner (DEV-4)
+        table = table[~table["name"].str.contains(r"\+|,", regex=True)]
     return pd.DataFrame([{**r, "azole": a} for r in table.to_dict("records")
                          for a in azoles_in(r["name"], aliases, group)],
                         columns=["row", "name", "group", "year", "value", "reported", "provisional", "azole"])
 
 
-def azole_use(table, aliases, group="fungicide"):
+def azole_use(table, aliases, group="fungicide", single_only=False):
     """Product tonnage (every row naming the azole, mixtures at full weight) per azole and year."""
     total = lambda s: s.sum(min_count=1)  # noqa: E731  all-missing stays missing
-    return _by_azole(table, aliases, group).groupby(["azole", "year"], as_index=False).agg(
+    return _by_azole(table, aliases, group, single_only).groupby(["azole", "year"], as_index=False).agg(
         product_t=("value", total), rows_reported=("reported", "sum"),
         rows_not_reported=("reported", lambda s: int((~s.astype(bool)).sum())), provisional=("provisional", "max"))
 
 
-def change(table, aliases, first="2021-22", last="2024-25", group="fungicide"):
+def change(table, aliases, first="2021-22", last="2024-25", group="fungicide", single_only=False):
     """Change between two years on the table rows reported in both, so a gap cannot look like a rise or a fall."""
     out = []
-    for azole, rows in _by_azole(table, aliases, group).groupby("azole"):
+    for azole, rows in _by_azole(table, aliases, group, single_only).groupby("azole"):
         wide = rows.pivot(index="row", columns="year", values="value").reindex(columns=[first, last])
         both = wide.dropna()
         a, b = (both[first].sum(), both[last].sum()) if len(both) else (float("nan"),) * 2
