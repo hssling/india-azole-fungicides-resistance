@@ -1,5 +1,8 @@
 """Run a search to the last record and check the count. get(url) -> response text is supplied by the runner."""
 import json
+import time
+import urllib.error
+import urllib.request
 from urllib.parse import quote
 
 from caz.search import parse_europepmc, parse_pubmed
@@ -7,6 +10,25 @@ from caz.search import parse_europepmc, parse_pubmed
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1000"
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 PUBMED_LIMIT, BATCH = 9999, 200
+
+
+AGENT = {"User-Agent": "nexus-studies-search/1.0"}  # no contact details go to outside services
+
+
+def http_get(url, opener=urllib.request.urlopen, sleep=time.sleep, tries=5):
+    """GET with a pause between requests; a busy or failing server is retried, then the error is raised."""
+    for attempt in range(1, tries + 1):
+        sleep(0.4)
+        try:
+            with opener(urllib.request.Request(url, headers=AGENT), timeout=120) as reply:
+                return reply.read().decode("utf-8")
+        except urllib.error.HTTPError as error:
+            if attempt == tries or (error.code < 500 and error.code != 429):
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == tries:
+                raise
+        sleep(2 * attempt)
 
 
 def _check(found, total):
