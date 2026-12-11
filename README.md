@@ -1,11 +1,10 @@
-# Farm azole fungicides in India and azole-resistant fungi: a register analysis and evidence map
+# Azole fungicides registered and used on Indian crops, and what fungal surveillance does not test: a national register analysis
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** in preparation. The analysis plan is released here before any outcome is analysed; that
-release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases. The intake of source documents is recorded in `data/source_register.csv`; none is redistributed.
+**Status:** release v1.0.0 holds the register tables, the national use figures, the surveillance audit and the deviations log. It follows Analysis Plan v1.0, registered as v0.1.0 before the systematic searches. The registered systematic search of Indian resistance studies was stopped before completion and no result from it is reported; this and every other departure is in `docs/DEVIATIONS.md`. Source documents are recorded in `data/source_register.csv`; none is redistributed.
 
-Analysis plan v1.0, registered 11 December 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25094581 (v0.1.0). All versions: https://doi.org/10.5281/zenodo.25094580.
+Analysis plan v1.0, registered 11 December 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25094581 (v0.1.0). Release v1.0.0: see the Zenodo record for its DOI. All versions: https://doi.org/10.5281/zenodo.25094580.
 
 ## Data
 

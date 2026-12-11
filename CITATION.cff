@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
-title: "Farm azole fungicides in India and azole-resistant fungi: a register analysis and evidence map"
+title: "Azole fungicides registered and used on Indian crops, and what fungal surveillance does not test: a national register analysis"
 type: software
-version: "0.1.0"
+version: "1.0.0"
 date-released: "2026-12-11"
 authors:
   - family-names: "Siddalingaiah"
