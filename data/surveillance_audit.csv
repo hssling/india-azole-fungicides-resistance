@@ -1,0 +1,19 @@
+network,year,fungi_reported,candida_azoles,aspergillus_azoles,dermatophyte_testing,azole_target_gene,non_patient_sampling,pages
+AMRSN,2017,yes,yes,yes,not reported,none,none,"29, 33"
+AMRSN,2018,yes,yes,not reported,not reported,Candida ERG11,none,"91, 96"
+AMRSN,2019,yes,yes,yes,not reported,Candida ERG11,hospital environment,"108-116, 133"
+AMRSN,2020,yes,yes,yes,not reported,Candida ERG11,hospital environment,47-58
+AMRSN,2021,yes,yes,yes,yes,none,none,138-140
+AMRSN,2022,yes,yes,yes,not reported,Candida ERG11,none,195-199
+AMRSN,2023,yes,yes,yes,not reported,Candida ERG11,none,"197, 204-206"
+AMRSN,2024,yes,yes,yes,not reported,none,none,"10, 169-171"
+AMRSN,2025,yes,yes,yes,not reported,Candida ERG11; A. fumigatus cyp51 (1 isolate),none,202-206
+NARS-Net,2017,no,not reported,not reported,not reported,none,none,
+NARS-Net,2018,no,not reported,not reported,not reported,none,none,
+NARS-Net,2019,no,not reported,not reported,not reported,none,none,
+NARS-Net,2020,no,not reported,not reported,not reported,none,none,
+NARS-Net,2021,no,not reported,not reported,not reported,none,none,
+NARS-Net,2022,no,not reported,not reported,not reported,none,none,
+NARS-Net,2023,no,not reported,not reported,not reported,none,none,
+NARS-Net,2024,yes,yes,not reported,not reported,none,none,"14, 53, 58"
+NARS-Net,2025,yes,yes,not reported,not reported,none,none,"55, 61, 62"
