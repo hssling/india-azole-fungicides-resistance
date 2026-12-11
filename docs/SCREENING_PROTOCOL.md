@@ -3,7 +3,7 @@
 Fixed before any search. Rules in code: `src/caz/review.py`.
 
 1. Records from all queries are merged on PMID, DOI, or title and year (`caz.search.dedupe`).
-2. Title and abstract screening by two independent passes of `claude-sonnet-5-5`, neither seeing the other's decisions.
+2. Title and abstract screening by two independent passes, `claude-sonnet-5-5` then `claude-haiku-5-5` (DEV-2), neither seeing the other's decisions.
    A record is kept for full text if either pass keeps it.
 3. Full-text eligibility by the same two passes; disagreements are resolved by reading the full text again with both
    reasons shown, and the choice and its reason are recorded. The model is never asked to guess from a title when the
