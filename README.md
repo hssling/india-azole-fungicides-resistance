@@ -3,7 +3,7 @@
 Code and derived outputs for a study by Siddalingaiah H S.
 
 **Status:** in preparation. The analysis plan is released here before any outcome is analysed; that
-release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases.
+release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases. The intake of source documents is recorded in `data/source_register.csv`; none is redistributed.
 
 ## Data
 
