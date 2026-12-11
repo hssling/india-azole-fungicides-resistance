@@ -1,4 +1,4 @@
-# Agricultural azole fungicides in India and azole-resistant Aspergillus fumigatus: a One Health register analysis
+# Farm azole fungicides in India and azole-resistant fungi: a register analysis and evidence map
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
