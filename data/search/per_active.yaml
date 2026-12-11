@@ -1,6 +1,11 @@
-# One search per registered farm azole, worldwide. Run after the analysis plan is deposited.
+# One search per registered farm azole, worldwide, plus one for studies naming only the class.
+# Run after the analysis plan is deposited.
 per_azole: true
-organisms: [Aspergillus, Candida, Candidozyma, Cryptococcus, Trichophyton, Fusarium]
-topic: ["resist*", "cross-resistance", "susceptib*"]
+organisms: [Aspergillus, Candida, Candidozyma, Nakaseomyces, Pichia, Cryptococcus, Trichophyton, Fusarium]
+classes: ["DMI fungicide*", "azole fungicide*", "triazole fungicide*", "imidazole fungicide*",
+          "agricultural azole*", "sterol demethylation inhibitor*"]
+topic: ["resistan*", "cross-resistance", "susceptib*"]
 pubmed: "{azole}[tiab] AND ({organisms:tiab}) AND ({topic:tiab})"
-europepmc: "TITLE_ABS:({azole} AND ({organisms}) AND ({topic}))"
+europepmc: "TITLE_ABS:{azole} AND ({organisms:epmc}) AND ({topic:epmc})"
+pubmed_class: "({classes:tiab}) AND ({organisms:tiab}) AND ({topic:tiab})"
+europepmc_class: "({classes:epmc}) AND ({organisms:epmc}) AND ({topic:epmc})"

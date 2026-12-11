@@ -1,6 +1,7 @@
 # Extraction form
 
-One row per study, organism and source.
+One row per study, organism, source, azole and sampling years; these five fields are the key that matches the two
+passes.
 
 | Field | Values |
 |---|---|

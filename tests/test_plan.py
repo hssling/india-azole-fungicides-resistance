@@ -15,3 +15,12 @@ def test_plan_discloses_what_had_been_seen():
     seen = PLAN.split("## What had been seen before registration")[1].split("\n## ")[0]
     for value in ("18", "133", "72", "704", "370", "390", "464", "502", "surveillance reports", "literature"):
         assert value in seen, value
+
+
+def test_plan_states_the_rules_settled_before_registration():
+    for rule in ("two doubling dilutions", "import table is not used", "No active-ingredient", "reported in both years",
+                 "20261211", "preprints", "Conference abstracts", "counted once", "crop key", "human-pathogenic",
+                 "not reported"):
+        assert rule in PLAN, rule
+    seen = PLAN.split("## What had been seen before registration")[1].split("\n## ")[0]
+    assert "pesticide names" in seen

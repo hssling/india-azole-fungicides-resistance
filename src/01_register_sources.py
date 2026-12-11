@@ -6,7 +6,7 @@ read from the study 23 archive beside this repository, with the address and hash
 import csv
 from pathlib import Path
 
-from caz.sources import sha256_lf
+from caz.sources import sha256_file
 
 ROOT = Path(__file__).resolve().parents[1]
 STUDY23 = ROOT.parent / "india-human-amr-networks-harmonisation"
@@ -40,13 +40,13 @@ DOCUMENTS = [
 def main():
     rows = []
     for source_id, title, url, file, note in DOCUMENTS:
-        rows.append(dict(zip(FIELDS, [source_id, title, url, file, sha256_lf(ROOT / file), TODAY, note])))
+        rows.append(dict(zip(FIELDS, [source_id, title, url, file, sha256_file(ROOT / file), TODAY, note])))
     for r in csv.DictReader(open(STUDY23 / "data" / "source_register.csv", encoding="utf-8")):
         if r["source_id"].startswith(("amrsn20", "narsnet20")):
             rel = "../" + STUDY23.name + "/" + r["local_file"]
-            if sha256_lf(STUDY23 / r["local_file"]) != sha256_lf(ROOT / rel):
+            if sha256_file(STUDY23 / r["local_file"]) != sha256_file(ROOT / rel):
                 raise SystemExit("cannot read " + rel)
-            rows.append(dict(zip(FIELDS, [r["source_id"], r["title"], r["url"], rel, sha256_lf(ROOT / rel),
+            rows.append(dict(zip(FIELDS, [r["source_id"], r["title"], r["url"], rel, sha256_file(ROOT / rel),
                                           r["access_date"], "study 23 archive"])))
     with open(ROOT / "data" / "source_register.csv", "w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(fh, FIELDS)
@@ -55,8 +55,8 @@ def main():
     with open(ROOT / "data" / "study24" / "MANIFEST.csv", "w", encoding="utf-8", newline="") as fh:
         writer = csv.writer(fh)
         writer.writerow(["file", "sha256"])
-        for name in ("label_claims_raw.csv", "census_pairs.csv"):
-            writer.writerow([name, sha256_lf(ROOT / "data" / "study24" / name)])
+        for name in ("label_claims_raw.csv", "census_pairs.csv", "crop_map.csv"):
+            writer.writerow([name, sha256_file(ROOT / "data" / "study24" / name)])
     print(len(rows), "sources")
 
 

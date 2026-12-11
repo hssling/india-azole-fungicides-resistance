@@ -1,7 +1,16 @@
 # Indian azole susceptibility evidence. Run after the analysis plan is deposited.
-organisms: [Aspergillus, Candida, Candidozyma, Trichophyton, Microsporum, Epidermophyton, "dermatophyt*", tinea,
-            Fusarium, Cryptococcus]
-topic: ["azole*", "triazole*", fluconazole, itraconazole, voriconazole, posaconazole, isavuconazole, luliconazole,
-        "antifungal susceptibility", "antifungal resistance", TR34, TR46, cyp51, ERG11]
+organisms: [Aspergillus, aspergillosis, Candida, candidiasis, candidemia, candidaemia, Candidozyma, Nakaseomyces,
+            Pichia, Trichophyton, Microsporum, Epidermophyton, "dermatophyt*", tinea, ringworm, onychomycosis,
+            otomycosis, "fungal keratitis", keratomycosis, keratitis, Fusarium, fusariosis, Neocosmospora,
+            Cryptococcus, cryptococcosis]
+topic: ["azole*", "triazole*", "imidazole*", "fungicide*", "resistan*", "susceptib*",
+        "minimum inhibitory concentration", TR34, TR46, cyp51, cyp51A, cyp51B, ERG11,
+        fluconazole, itraconazole, voriconazole, posaconazole, isavuconazole, ketoconazole, clotrimazole,
+        miconazole, luliconazole, sertaconazole, eberconazole, efinaconazole, econazole, oxiconazole,
+        azaconazole, bitertanol, bromuconazole, cyproconazole, difenoconazole, difenconazole, diniconazole,
+        epoxiconazole, epoxyconazole, etaconazole, fenbuconazole, fluquinconazole, flusilazole, flutriafol,
+        hexaconazole, imibenconazole, ipconazole, mefentrifluconazole, metconazole, myclobutanil, penconazole,
+        propiconazole, simeconazole, tebuconazole, tetraconazole, triadimefon, triadimenol, triticonazole,
+        prothioconazole, imazalil, oxpoconazole, pefurazoate, prochloraz, triflumizole]
 pubmed: "({organisms:tiab}) AND ({topic:tiab}) AND (India[tiab] OR Indian[tiab] OR India[ad])"
-europepmc: "TITLE_ABS:(({organisms}) AND ({topic})) AND (TITLE_ABS:(India OR Indian) OR AFF:India)"
+europepmc: "({organisms:epmc}) AND ({topic:epmc}) AND (TITLE_ABS:India OR TITLE_ABS:Indian OR AFF:India)"

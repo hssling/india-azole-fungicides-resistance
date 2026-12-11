@@ -20,8 +20,8 @@ def test_evidence_map_query_names_every_organism_group_and_india():
 
 def test_one_query_per_registered_azole_for_each_database():
     queries = build_queries(SEARCH / "per_active.yaml", azoles=["hexaconazole", "tebuconazole"])
-    assert sorted(queries) == ["europepmc:hexaconazole", "europepmc:tebuconazole", "pubmed:hexaconazole",
-                               "pubmed:tebuconazole"]
+    assert sorted(queries) == ["europepmc:class", "europepmc:hexaconazole", "europepmc:tebuconazole",
+                               "pubmed:class", "pubmed:hexaconazole", "pubmed:tebuconazole"]
     assert "tebuconazole" in queries["pubmed:tebuconazole"].lower()
 
 

@@ -2,8 +2,9 @@ from pathlib import Path
 
 import pandas as pd
 
-from caz.register import azoles_in, load_aliases, register_rows, route_of_use
+from caz.register import azoles_in, load_aliases, load_crop_map, register_rows, route_of_use
 
+CROPS = load_crop_map(Path(__file__).resolve().parents[1] / "data" / "study24" / "crop_map.csv")
 A = load_aliases(Path(__file__).resolve().parents[1] / "data" / "azole_aliases.csv")
 
 
@@ -36,7 +37,7 @@ def test_route_of_use():
 def test_register_rows_one_per_azole_and_marks_combinations():
     claims = pd.DataFrame({"row_id": ["a", "b"], "actives": ["Propiconazole + Difenconazole", "Mancozeb"],
                            "product_raw": ["P 15% + D 15% EC", "Mancozeb 75% WP"], "crop_raw": ["Rice", "Potato"]})
-    out = register_rows(claims, A)
+    out = register_rows(claims, A, CROPS)
     assert out["azole"].tolist() == ["difenoconazole", "propiconazole"]
     assert out["combination"].all() and set(out["route"]) == {"foliar"}
 

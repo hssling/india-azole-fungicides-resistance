@@ -3,7 +3,7 @@ from pathlib import Path
 import openpyxl
 import pandas as pd
 
-from caz.dppqs import azole_use, read_table, strength_of
+from caz.dppqs import azole_use, read_table
 from caz.register import load_aliases
 
 A = load_aliases(Path(__file__).resolve().parents[1] / "data" / "azole_aliases.csv")
@@ -38,17 +38,9 @@ def test_starred_year_and_2025_26_are_provisional(tmp_path):
     assert not use.loc["2024-25", "provisional"] and use.loc["2025-26", "provisional"]
 
 
-def test_mixture_adds_full_product_weight_to_each_azole_and_strength_only_where_printed(tmp_path):
+def test_mixture_adds_full_product_weight_to_each_azole(tmp_path):
     path = book(tmp_path, ["S. No.", "Pesticides", "Group", "2024-25"],
                 [["1", "Propiconazole + Difenconazole", "f", 10], ["2", "Tebuconazole 25.9% EC", "f", 100]])
     use = azole_use(read_table(path), A).set_index("azole")
     assert use.loc["propiconazole", "product_t"] == use.loc["difenoconazole", "product_t"] == 10
-    assert round(use.loc["tebuconazole", "ai_t"], 6) == 25.9 and pd.isna(use.loc["propiconazole", "ai_t"])
-    assert strength_of("Tebuconazole", "tebuconazole") is None
-
-
-def test_quantity_columns_of_the_import_table_are_read_and_values_ignored(tmp_path):
-    path = book(tmp_path, ["S. No.", "Pesticides", "Group", "2023-24", None, "2024-25", None],
-                [["1", "Hexaconazole", "f", 3, 999, 4, 888]], ["", "", "", "Qty.", "CIF Value", "Qty.", "CIF Value"])
-    t = read_table(path)
-    assert t.sort_values("year")["value"].tolist() == [3, 4]
+    assert use.loc["tebuconazole", "product_t"] == 100
