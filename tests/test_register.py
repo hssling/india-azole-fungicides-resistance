@@ -48,3 +48,9 @@ def test_every_azole_like_active_in_the_register_is_decided():
              if any(k in p.lower() for k in ("azol", "azeb", "bitertanol", "prochloraz", "flutriafol", "myclobutanil",
                                               "triadim", "imazalil", "triflumizole", "mizole"))}
     assert names <= set(A), sorted(names - set(A))
+
+
+def test_a_name_printed_with_strength_and_formulation_is_still_matched():
+    assert azoles_in("Tebuconazole 25.9% EC", A) == ["tebuconazole"]
+    assert azoles_in("Captan 70% + Hexaconazole 5% WP", A) == ["hexaconazole"]
+    assert azoles_in("Tricyclazole 75% WP", A) == []

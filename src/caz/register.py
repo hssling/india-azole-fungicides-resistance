@@ -17,9 +17,10 @@ def azoles_in(actives, aliases, group="fungicide"):
     """The azoles of one group named in an actives string, each once, in alphabetical order."""
     found = set()
     for part in re.split(r"\+|,|&|\band\b", str(actives)):
-        row = aliases.get(part.strip().lower())
-        if row and row["group"] == group:
-            found.add(row["azole"])
+        for word in re.findall(r"[a-z]+", part.lower()):  # a strength or formulation code may follow the name
+            row = aliases.get(word)
+            if row and row["group"] == group:
+                found.add(row["azole"])
     return sorted(found)
 
 
