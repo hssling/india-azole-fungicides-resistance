@@ -1,0 +1,364 @@
+azole,row_id,product_raw,product_key,crop_raw,crop_key,route,combination
+tebuconazole,mup_insecticide-00928,Azoxystrobin 1.3% + Tebuconazole 0.22% + Thiamethoxam 25.9% FS,azoxystrobin13tebuconazole022thiamethoxam259fs,Okra (seed treatment),okra,seed treatment,True
+tebuconazole,mup_insecticide-00999,Chlorantraniliprole 0.64% + Tebuconazole 3% + Clothianidin 1.92% GR,chlorantraniliprole064tebuconazole3clothianidin192gr,Paddy,rice,soil,True
+hexaconazole,mup_insecticide-01096,Flubendiamide 03.50 % + Hexaconazole 05 % w/w WG,flubendiamide0350hexaconazole05wwwg,Paddy (Rice),rice,foliar,True
+hexaconazole,mup_insecticide-01097,Flubendiamide 03.50 % + Hexaconazole 05 % w/w WG,flubendiamide0350hexaconazole05wwwg,Groundnut,groundnut,foliar,True
+hexaconazole,mup_insecticide-01098,Flubendiamide 03.50 % + Hexaconazole 05 % w/w WG,flubendiamide0350hexaconazole05wwwg,Chilli,chilli,foliar,True
+hexaconazole,mup_insecticide-01099,Flubendiamide 03.50 % + Hexaconazole 05 % w/w WG,flubendiamide0350hexaconazole05wwwg,Tomato,tomato,foliar,True
+hexaconazole,mup_insecticide-01136,Imidacloprid 18.50 % + Hexaconazole 01.50 % FS,imidacloprid1850hexaconazole0150fs,Groundnut,groundnut,seed treatment,True
+hexaconazole,mup_insecticide-01137,Imidacloprid 18.50 % + Hexaconazole 01.50 % FS,imidacloprid1850hexaconazole0150fs,Wheat,wheat,seed treatment,True
+tebuconazole,mup_insecticide-01194,Pymetrozine 30.0% + Tebuconazole 37.0% WG,pymetrozine300tebuconazole370wg,Paddy,rice,foliar,True
+hexaconazole,mup_insecticide-01197,Pymetrozine 25.0% + Thiamethoxam 17.5% + Hexaconazole 12.5% WG,pymetrozine250thiamethoxam175hexaconazole125wg,Paddy,rice,foliar,True
+bitertanol,mup_fungicide-00016,Bitertanol25%WP,bitertanol25wp,Groundnut,groundnut,foliar,False
+bitertanol,mup_fungicide-00017,Bitertanol25%WP,bitertanol25wp,Groundnut,groundnut,foliar,False
+bitertanol,mup_fungicide-00018,Bitertanol25%WP,bitertanol25wp,Wheat,wheat,foliar,False
+difenoconazole,mup_fungicide-00152,Difenoconazole 3% WS,difenoconazole3ws,Wheat,wheat,seed treatment,False
+difenoconazole,mup_fungicide-00153,Difenoconazole 25% EC,difenoconazole25ec,Apple,apple,foliar,False
+difenoconazole,mup_fungicide-00154,Difenoconazole 25% EC,difenoconazole25ec,Paddy (Rice),rice,foliar,False
+difenoconazole,mup_fungicide-00155,Difenoconazole 25% EC,difenoconazole25ec,Chilli,chilli,foliar,False
+difenoconazole,mup_fungicide-00156,Difenoconazole 25% EC,difenoconazole25ec,Cumin,cumin,foliar,False
+difenoconazole,mup_fungicide-00157,Difenoconazole 25% EC,difenoconazole25ec,Onion,onion,foliar,False
+difenoconazole,mup_fungicide-00158,Difenoconazole 25% EC,difenoconazole25ec,Pomegranate,pomegranate,foliar,False
+difenoconazole,mup_fungicide-00159,Difenoconazole 25% EC,difenoconazole25ec,Grape,grape,foliar,False
+difenoconazole,mup_fungicide-00160,Difenoconazole 25% EC,difenoconazole25ec,Groundnut,groundnut,foliar,False
+flusilazole,mup_fungicide-00179,Flusilazole 40% EC,flusilazole40ec,Rice (Paddy),rice,foliar,False
+flusilazole,mup_fungicide-00180,Flusilazole 40% EC,flusilazole40ec,Chilli,chilli,foliar,False
+flutriafol,mup_fungicide-00188,Flutriafol 23% w/w SC,flutriafol23wwsc,Rice,rice,foliar,False
+hexaconazole,mup_fungicide-00189,Hexaconazole 0.5% GR,hexaconazole05gr,Rice,rice,soil,False
+hexaconazole,mup_fungicide-00190,Hexaconazole 2% SC,hexaconazole2sc,Chillies,chilli,foliar,False
+hexaconazole,mup_fungicide-00191,Hexaconazole 2% SC,hexaconazole2sc,Potato,potato,foliar,False
+hexaconazole,mup_fungicide-00192,Hexaconazole 2% SC,hexaconazole2sc,Grapes,grape,foliar,False
+hexaconazole,mup_fungicide-00193,Hexaconazole 5% EC,hexaconazole5ec,Apple,apple,foliar,False
+hexaconazole,mup_fungicide-00194,Hexaconazole 5% EC,hexaconazole5ec,Rice (Paddy),rice,foliar,False
+hexaconazole,mup_fungicide-00195,Hexaconazole 5% EC,hexaconazole5ec,Groundnut,groundnut,foliar,False
+hexaconazole,mup_fungicide-00196,Hexaconazole 5% EC,hexaconazole5ec,Mango,mango,foliar,False
+hexaconazole,mup_fungicide-00197,Hexaconazole 5% EC,hexaconazole5ec,Soybean,soybean,foliar,False
+hexaconazole,mup_fungicide-00198,Hexaconazole 5% EC,hexaconazole5ec,Tea,tea,foliar,False
+hexaconazole,mup_fungicide-00199,Hexaconazole 5% EC,hexaconazole5ec,Grapes,grape,foliar,False
+hexaconazole,mup_fungicide-00200,Hexaconazole 5% SC,hexaconazole5sc,Mango,mango,foliar,False
+hexaconazole,mup_fungicide-00201,Hexaconazole 5% SC,hexaconazole5sc,Rice (Paddy),rice,foliar,False
+hexaconazole,mup_fungicide-00202,Hexaconazole 5% SC,hexaconazole5sc,Grapes,grape,foliar,False
+hexaconazole,mup_fungicide-00203,Hexaconazole 75% WG,hexaconazole75wg,Paddy (Rice),rice,foliar,False
+hexaconazole,mup_fungicide-00204,Hexaconazole 75% WG,hexaconazole75wg,Groundnut,groundnut,foliar,False
+hexaconazole,mup_fungicide-00205,Hexaconazole 75% WG,hexaconazole75wg,Chilli,chilli,foliar,False
+hexaconazole,mup_fungicide-00206,Hexaconazole 75% WG,hexaconazole75wg,Coffee,coffee,foliar,False
+hexaconazole,mup_fungicide-00207,Hexaconazole 75% WG,hexaconazole75wg,Apple,apple,foliar,False
+myclobutanil,mup_fungicide-00313,Myclobutanil 10% WP,myclobutanil10wp,Apple,apple,foliar,False
+myclobutanil,mup_fungicide-00314,Myclobutanil 10% WP,myclobutanil10wp,Grape,grape,foliar,False
+myclobutanil,mup_fungicide-00315,Myclobutanil 10% WP,myclobutanil10wp,Chilies,chilli,foliar,False
+penconazole,mup_fungicide-00318,Penconazole 10% EC,penconazole10ec,Grapes,grape,foliar,False
+penconazole,mup_fungicide-00319,Penconazole 10% EC,penconazole10ec,Apple,apple,foliar,False
+penconazole,mup_fungicide-00320,Penconazole 10% EC,penconazole10ec,Mango,mango,foliar,False
+penconazole,mup_fungicide-00321,Penconazole 10% EC,penconazole10ec,Pulses (Black gram /Greengram),black gram,foliar,False
+penconazole,mup_fungicide-00321,Penconazole 10% EC,penconazole10ec,Pulses (Black gram /Greengram),green gram,foliar,False
+prochloraz,mup_fungicide-00336,Prochloraz 39.6% w/w EC,prochloraz396wwec,Rice,rice,foliar,False
+propiconazole,mup_fungicide-00337,Propiconazole 25% EC,propiconazole25ec,Wheat,wheat,foliar,False
+propiconazole,mup_fungicide-00338,Propiconazole 25% EC,propiconazole25ec,Wheat,wheat,foliar,False
+propiconazole,mup_fungicide-00339,Propiconazole 25% EC,propiconazole25ec,Wheat,wheat,foliar,False
+propiconazole,mup_fungicide-00340,Propiconazole 25% EC,propiconazole25ec,Wheat,wheat,foliar,False
+propiconazole,mup_fungicide-00341,Propiconazole 25% EC,propiconazole25ec,Rice (Paddy),rice,foliar,False
+propiconazole,mup_fungicide-00342,Propiconazole 25% EC,propiconazole25ec,Groundnut,groundnut,foliar,False
+propiconazole,mup_fungicide-00343,Propiconazole 25% EC,propiconazole25ec,Groundnut,groundnut,foliar,False
+propiconazole,mup_fungicide-00344,Propiconazole 25% EC,propiconazole25ec,Groundnut,groundnut,foliar,False
+propiconazole,mup_fungicide-00345,Propiconazole 25% EC,propiconazole25ec,Tea,tea,foliar,False
+propiconazole,mup_fungicide-00346,Propiconazole 25% EC,propiconazole25ec,Soya bean,soybean,foliar,False
+propiconazole,mup_fungicide-00347,Propiconazole 25% EC,propiconazole25ec,Cotton,cottonseed,foliar,False
+tebuconazole,mup_fungicide-00420,Tebuconazole 2% DS,tebuconazole2ds,Wheat,wheat,seed treatment,False
+tebuconazole,mup_fungicide-00421,Tebuconazole 2% DS,tebuconazole2ds,Groundnut,groundnut,seed treatment,False
+tebuconazole,mup_fungicide-00422,Tebuconazole 5.36% FS,tebuconazole536fs,Wheat,wheat,seed treatment,False
+tebuconazole,mup_fungicide-00423,Tebuconazole 5.4% w/w FS,tebuconazole54wwfs,Groundnut,groundnut,seed treatment,False
+tebuconazole,mup_fungicide-00424,Tebuconazole 5.4% w/w FS,tebuconazole54wwfs,Chickpea,chickpea,seed treatment,False
+tebuconazole,mup_fungicide-00425,Tebuconazole 5.4% w/w FS,tebuconazole54wwfs,Wheat,wheat,seed treatment,False
+tebuconazole,mup_fungicide-00426,Tebuconazole 25.9%EC,tebuconazole259ec,Chilli,chilli,foliar,False
+tebuconazole,mup_fungicide-00427,Tebuconazole 25.9%EC,tebuconazole259ec,Groundnut,groundnut,foliar,False
+tebuconazole,mup_fungicide-00428,Tebuconazole 25.9%EC,tebuconazole259ec,Rice (Paddy),rice,foliar,False
+tebuconazole,mup_fungicide-00429,Tebuconazole 25.9%EC,tebuconazole259ec,Onion,onion,foliar,False
+tebuconazole,mup_fungicide-00430,Tebuconazole 25.9%EC,tebuconazole259ec,Soybean,soybean,foliar,False
+tebuconazole,mup_fungicide-00431,Tebuconazole 25.9%EC,tebuconazole259ec,Black gram,black gram,foliar,False
+tebuconazole,mup_fungicide-00432,Tebuconazole 25% WG,tebuconazole25wg,Chilli,chilli,foliar,False
+tebuconazole,mup_fungicide-00433,Tebuconazole 25% WG,tebuconazole25wg,Groundnut,groundnut,foliar,False
+tebuconazole,mup_fungicide-00434,Tebuconazole 25% WG,tebuconazole25wg,Rice (Paddy),rice,foliar,False
+tebuconazole,mup_fungicide-00435,Tebuconazole 25% WG,tebuconazole25wg,Wheat,wheat,foliar,False
+tebuconazole,mup_fungicide-00436,Tebuconazole 25% WG,tebuconazole25wg,Onion,onion,foliar,False
+tebuconazole,mup_fungicide-00437,Tebuconazole 25% WG,tebuconazole25wg,Cumin,cumin,foliar,False
+tebuconazole,mup_fungicide-00438,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Wheat,wheat,foliar,False
+tebuconazole,mup_fungicide-00439,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Cabbage,cabbage,foliar,False
+tebuconazole,mup_fungicide-00440,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Grape,grape,foliar,False
+tebuconazole,mup_fungicide-00441,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Onion,onion,foliar,False
+tebuconazole,mup_fungicide-00442,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Rice,rice,foliar,False
+tebuconazole,mup_fungicide-00443,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Groundnut,groundnut,foliar,False
+tebuconazole,mup_fungicide-00444,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Chilli,chilli,foliar,False
+tebuconazole,mup_fungicide-00445,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Soybean,soybean,foliar,False
+tebuconazole,mup_fungicide-00446,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Soybean,soybean,foliar,False
+tebuconazole,mup_fungicide-00447,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Coffee,coffee,foliar,False
+tebuconazole,mup_fungicide-00448,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Coffee,coffee,foliar,False
+tebuconazole,mup_fungicide-00449,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Apple,apple,foliar,False
+tebuconazole,mup_fungicide-00450,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Tomato,tomato,foliar,False
+tebuconazole,mup_fungicide-00451,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Pomegranate,pomegranate,foliar,False
+tebuconazole,mup_fungicide-00452,Tebuconazole 38.39% w/w SC,tebuconazole3839wwsc,Mango,mango,foliar,False
+tetraconazole,mup_fungicide-00453,Tetraconazole 3.8% w/w EW,tetraconazole38wwew,Grape,grape,foliar,False
+tetraconazole,mup_fungicide-00454,Tetraconazole 3.8% w/w EW,tetraconazole38wwew,Mango,mango,foliar,False
+tetraconazole,mup_fungicide-00455,Tetraconazole 3.8% w/w EW,tetraconazole38wwew,Watermelon,watermelon,foliar,False
+tetraconazole,mup_fungicide-00456,Tetraconazole 3.8% w/w EW,tetraconazole38wwew,Tea,tea,foliar,False
+tetraconazole,mup_fungicide-00457,Tetraconazole 3.8% w/w EW,tetraconazole38wwew,Cucumber,cucumber,foliar,False
+tetraconazole,mup_fungicide-00458,Tetraconazole 11.6% w/w (12.5% w/v) SL,tetraconazole116ww125wvsl,Cotton,cottonseed,seed treatment,False
+triadimefon,mup_fungicide-00487,Triadimefon 25% WP,triadimefon25wp,Wheat,wheat,foliar,False
+triadimefon,mup_fungicide-00488,Triadimefon 25% WP,triadimefon25wp,Wheat,wheat,foliar,False
+triadimefon,mup_fungicide-00489,Triadimefon 25% WP,triadimefon25wp,Wheat,wheat,foliar,False
+triadimefon,mup_fungicide-00490,Triadimefon 25% WP,triadimefon25wp,Pea,pea,foliar,False
+triadimefon,mup_fungicide-00491,Triadimefon 25% WP,triadimefon25wp,Grapes,grape,foliar,False
+triflumizole,mup_fungicide-00497,Triflumizole 15 % w/w EC,triflumizole15wwec,Chilli,chilli,foliar,False
+cyproconazole,mup_fungicide-00543,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC,azoxystrobin182wwcyproconazole73wwsc,Wheat,wheat,foliar,True
+cyproconazole,mup_fungicide-00544,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC,azoxystrobin182wwcyproconazole73wwsc,Maize,maize,foliar,True
+cyproconazole,mup_fungicide-00545,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC,azoxystrobin182wwcyproconazole73wwsc,Banana,banana,foliar,True
+cyproconazole,mup_fungicide-00546,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC,azoxystrobin182wwcyproconazole73wwsc,Black gram,black gram,foliar,True
+cyproconazole,mup_fungicide-00547,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC,azoxystrobin182wwcyproconazole73wwsc,Cotton,cottonseed,foliar,True
+cyproconazole,mup_fungicide-00548,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC,azoxystrobin182wwcyproconazole73wwsc,Rice,rice,foliar,True
+cyproconazole,mup_fungicide-00549,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC,azoxystrobin182wwcyproconazole73wwsc,Groundnut,groundnut,foliar,True
+cyproconazole,mup_fungicide-00550,Azoxystrobin 18.2% w/w + Cyproconazole 7.3% w/w SC,azoxystrobin182wwcyproconazole73wwsc,Soybean,soybean,foliar,True
+difenoconazole,mup_fungicide-00559,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Chilli,chilli,foliar,True
+difenoconazole,mup_fungicide-00560,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Tomato,tomato,foliar,True
+difenoconazole,mup_fungicide-00561,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Paddy (Rice),rice,foliar,True
+difenoconazole,mup_fungicide-00562,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Maize,maize,foliar,True
+difenoconazole,mup_fungicide-00563,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Wheat,wheat,foliar,True
+difenoconazole,mup_fungicide-00564,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Cotton,cottonseed,foliar,True
+difenoconazole,mup_fungicide-00565,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Turmeric,turmeric,foliar,True
+difenoconazole,mup_fungicide-00566,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Onion,onion,foliar,True
+difenoconazole,mup_fungicide-00567,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Sugarcane,sugarcane,foliar,True
+difenoconazole,mup_fungicide-00568,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Ground nut,groundnut,foliar,True
+difenoconazole,mup_fungicide-00569,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Black gram,black gram,foliar,True
+difenoconazole,mup_fungicide-00570,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Soybean,soybean,foliar,True
+difenoconazole,mup_fungicide-00571,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Coffee,coffee,foliar,True
+difenoconazole,mup_fungicide-00572,Azoxystrobin 18.2% + Difenoconazole 11.4% w/w SC,azoxystrobin182difenoconazole114wwsc,Banana,banana,foliar,True
+epoxiconazole,mup_fungicide-00573,Azoxystrobin 14 % + Epoxiconazole 9 % SC,azoxystrobin14epoxiconazole9sc,Rice,rice,foliar,True
+epoxiconazole,mup_fungicide-00574,Azoxystrobin 14 % + Epoxiconazole 9 % SC,azoxystrobin14epoxiconazole9sc,Wheat,wheat,foliar,True
+tebuconazole,mup_fungicide-00578,Azoxystrobin 6% + Isoprothiolane 18% + Tebuconazole 6% EC w/w,azoxystrobin6isoprothiolane18tebuconazole6ecww,Rice,rice,foliar,True
+cyproconazole,mup_fungicide-00590,Azoxystrobin 4.5% + Mancozeb 67.5% + Cyproconazole 3.0% WG,azoxystrobin45mancozeb675cyproconazole30wg,Paddy,rice,foliar,True
+cyproconazole,mup_fungicide-00591,Azoxystrobin 4.5% + Mancozeb 67.5% + Cyproconazole 3.0% WG,azoxystrobin45mancozeb675cyproconazole30wg,Black gram,black gram,foliar,True
+cyproconazole,mup_fungicide-00592,Azoxystrobin 4.5% + Mancozeb 67.5% + Cyproconazole 3.0% WG,azoxystrobin45mancozeb675cyproconazole30wg,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-00593,Azoxystrobin 4.7% + Mancozeb 59.7% + Tebuconazole 5.6% WG,azoxystrobin47mancozeb597tebuconazole56wg,Cucumber,cucumber,foliar,True
+tebuconazole,mup_fungicide-00594,Azoxystrobin 4.7% + Mancozeb 59.7% + Tebuconazole 5.6% WG,azoxystrobin47mancozeb597tebuconazole56wg,Paddy,rice,foliar,True
+tebuconazole,mup_fungicide-00595,Azoxystrobin 4.7% + Mancozeb 59.7% + Tebuconazole 5.6% WG,azoxystrobin47mancozeb597tebuconazole56wg,Chilli,chilli,foliar,True
+myclobutanil,mup_fungicide-00596,Azoxystrobin 30.5% + Myclobutanil 4.85% SE,azoxystrobin305myclobutanil485se,Chilli,chilli,foliar,True
+propiconazole,mup_fungicide-00597,Azoxystrobin 7.1% + Propiconazole 11.9% w/w SE,azoxystrobin71propiconazole119wwse,Rice,rice,foliar,True
+propiconazole,mup_fungicide-00598,Azoxystrobin 7.1% + Propiconazole 11.9% w/w SE,azoxystrobin71propiconazole119wwse,Wheat,wheat,foliar,True
+tebuconazole,mup_fungicide-00599,Azoxystrobin 11% + Tebuconazole 18.3% w/w SC,azoxystrobin11tebuconazole183wwsc,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-00600,Azoxystrobin 11% + Tebuconazole 18.3% w/w SC,azoxystrobin11tebuconazole183wwsc,Rice (Paddy),rice,foliar,True
+tebuconazole,mup_fungicide-00601,Azoxystrobin 11% + Tebuconazole 18.3% w/w SC,azoxystrobin11tebuconazole183wwsc,Onion,onion,foliar,True
+tebuconazole,mup_fungicide-00602,Azoxystrobin 11% + Tebuconazole 18.3% w/w SC,azoxystrobin11tebuconazole183wwsc,Apple,apple,foliar,True
+tebuconazole,mup_fungicide-00603,Azoxystrobin 11% + Tebuconazole 18.3% w/w SC,azoxystrobin11tebuconazole183wwsc,Wheat,wheat,foliar,True
+tebuconazole,mup_fungicide-00604,Azoxystrobin 11% + Tebuconazole 18.3% w/w SC,azoxystrobin11tebuconazole183wwsc,Tomato,tomato,foliar,True
+tebuconazole,mup_fungicide-00605,Azoxystrobin 11% + Tebuconazole 18.3% w/w SC,azoxystrobin11tebuconazole183wwsc,Potato,potato,foliar,True
+tebuconazole,mup_fungicide-00606,Azoxystrobin 11% + Tebuconazole 18.3% w/w SC,azoxystrobin11tebuconazole183wwsc,Grape,grape,foliar,True
+tebuconazole,mup_fungicide-00607,Azoxystrobin 12.5% + Tebuconazole 12.5% SC,azoxystrobin125tebuconazole125sc,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-00608,Azoxystrobin 12.5% + Tebuconazole 12.5% SC,azoxystrobin125tebuconazole125sc,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-00609,Azoxystrobin 120 g/L + Tebuconazole 240 g/L SC,azoxystrobin120gltebuconazole240glsc,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-00610,Azoxystrobin 120 g/L + Tebuconazole 240 g/L SC,azoxystrobin120gltebuconazole240glsc,Chilli,chilli,foliar,True
+prochloraz,mup_fungicide-00613,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC,azoxystrobin51wwtebuconazole91wwprochloraz182wwec,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-00613,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC,azoxystrobin51wwtebuconazole91wwprochloraz182wwec,Rice,rice,foliar,True
+prochloraz,mup_fungicide-00614,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC,azoxystrobin51wwtebuconazole91wwprochloraz182wwec,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-00614,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC,azoxystrobin51wwtebuconazole91wwprochloraz182wwec,Rice,rice,foliar,True
+prochloraz,mup_fungicide-00615,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC,azoxystrobin51wwtebuconazole91wwprochloraz182wwec,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-00615,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC,azoxystrobin51wwtebuconazole91wwprochloraz182wwec,Chilli,chilli,foliar,True
+prochloraz,mup_fungicide-00616,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC,azoxystrobin51wwtebuconazole91wwprochloraz182wwec,Black Gram,black gram,foliar,True
+tebuconazole,mup_fungicide-00616,Azoxystrobin 5.1%w/w +Tebuconazole 9.1% w/w+ Prochloraz 18.2 % w/w EC,azoxystrobin51wwtebuconazole91wwprochloraz182wwec,Black Gram,black gram,foliar,True
+tebuconazole,mup_fungicide-00617,Azoxystrobin 1.3% + Tebuconazole 0.22% + Thiamethoxam 25.9% FS,azoxystrobin13tebuconazole022thiamethoxam259fs,Okra,okra,seed treatment,True
+tebuconazole,mup_fungicide-00618,Azoxystrobin 1.3% + Tebuconazole 0.22% + Thiamethoxam 25.9% FS,azoxystrobin13tebuconazole022thiamethoxam259fs,Wheat,wheat,seed treatment,True
+tebuconazole,mup_fungicide-00619,Azoxystrobin 1.3% + Tebuconazole 0.22% + Thiamethoxam 25.9% FS,azoxystrobin13tebuconazole022thiamethoxam259fs,Wheat,wheat,seed treatment,True
+tebuconazole,mup_fungicide-00620,Azoxystrobin 7.5% + Tebuconazole 12% +Isoprothiolane 12% SE,azoxystrobin75tebuconazole12isoprothiolane12se,Paddy,rice,foliar,True
+difenoconazole,mup_fungicide-00629,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Soybean,soybean,foliar,True
+propiconazole,mup_fungicide-00629,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Soybean,soybean,foliar,True
+difenoconazole,mup_fungicide-00630,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Ground nut,groundnut,foliar,True
+propiconazole,mup_fungicide-00630,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Ground nut,groundnut,foliar,True
+difenoconazole,mup_fungicide-00631,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Cotton,cottonseed,foliar,True
+propiconazole,mup_fungicide-00631,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Cotton,cottonseed,foliar,True
+difenoconazole,mup_fungicide-00632,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Wheat,wheat,foliar,True
+propiconazole,mup_fungicide-00632,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Wheat,wheat,foliar,True
+difenoconazole,mup_fungicide-00633,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Banana,banana,foliar,True
+propiconazole,mup_fungicide-00633,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/w EC,propiconazole139wwdifenconazole139wwec,Banana,banana,foliar,True
+hexaconazole,mup_fungicide-00642,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Chilli,chilli,foliar,True
+hexaconazole,mup_fungicide-00643,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Potato,potato,foliar,True
+hexaconazole,mup_fungicide-00644,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Black gram,black gram,foliar,True
+hexaconazole,mup_fungicide-00645,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Cumin,cumin,foliar,True
+hexaconazole,mup_fungicide-00646,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Tomato,tomato,foliar,True
+hexaconazole,mup_fungicide-00647,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Rice,rice,foliar,True
+hexaconazole,mup_fungicide-00648,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Pomegranate,pomegranate,foliar,True
+hexaconazole,mup_fungicide-00649,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Pomegranate,pomegranate,foliar,True
+hexaconazole,mup_fungicide-00650,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Pomegranate,pomegranate,foliar,True
+hexaconazole,mup_fungicide-00651,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Apple,apple,foliar,True
+hexaconazole,mup_fungicide-00652,Captan 70%+ Hexaconazole 5%WP,captan70hexaconazole5wp,Apple,apple,foliar,True
+flusilazole,mup_fungicide-00679,Carbendazim 25 %+ Flusilazole 12.5% SE,carbendazim25flusilazole125se,Paddy (Rice),rice,foliar,True
+flusilazole,mup_fungicide-00680,Carbendazim 25 %+ Flusilazole 12.5% SE,carbendazim25flusilazole125se,Groundnut,groundnut,foliar,True
+flusilazole,mup_fungicide-00681,Carbendazim 25 %+ Flusilazole 12.5% SE,carbendazim25flusilazole125se,Chilli,chilli,foliar,True
+flusilazole,mup_fungicide-00682,Carbendazim 25 %+ Flusilazole 12.5% SE,carbendazim25flusilazole125se,Apple,apple,foliar,True
+tebuconazole,mup_fungicide-00683,Carbendazim 11.57% + Tebuconazole 11.57% SC,carbendazim1157tebuconazole1157sc,Paddy,rice,foliar,True
+difenoconazole,mup_fungicide-00692,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,chlorothalonil400wwdifenoconazole40wwsc,Tomato,tomato,foliar,True
+difenoconazole,mup_fungicide-00693,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,chlorothalonil400wwdifenoconazole40wwsc,Chilli,chilli,foliar,True
+difenoconazole,mup_fungicide-00694,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,chlorothalonil400wwdifenoconazole40wwsc,Ground nut,groundnut,foliar,True
+difenoconazole,mup_fungicide-00695,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,chlorothalonil400wwdifenoconazole40wwsc,Apple,apple,foliar,True
+difenoconazole,mup_fungicide-00696,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,chlorothalonil400wwdifenoconazole40wwsc,Rose,ornamental,foliar,True
+tebuconazole,mup_fungicide-00700,Chlorantraniliprole 0.64% + Tebuconazole 3% + Clothianidin 1.92% GR,chlorantraniliprole064tebuconazole3clothianidin192gr,Paddy,rice,soil,True
+cyproconazole,mup_fungicide-00715,Cyproconazole 12.5% + Tebuconazole 12.5% SC,cyproconazole125tebuconazole125sc,Paddy Sheath,rice,foliar,True
+tebuconazole,mup_fungicide-00715,Cyproconazole 12.5% + Tebuconazole 12.5% SC,cyproconazole125tebuconazole125sc,Paddy Sheath,rice,foliar,True
+difenoconazole,mup_fungicide-00716,Difenoconazole 10 % + Mancozeb 50% WDG,difenoconazole10mancozeb50wdg,Paddy,rice,foliar,True
+difenoconazole,mup_fungicide-00717,Difenoconazole 10 % + Mancozeb 50% WDG,difenoconazole10mancozeb50wdg,Chilli,chilli,foliar,True
+difenoconazole,mup_fungicide-00718,Difenoconazole 10 % + Mancozeb 50% WDG,difenoconazole10mancozeb50wdg,Apple,apple,foliar,True
+difenoconazole,mup_fungicide-00719,Difenoconazole 4.8% + Mancozeb 64% WP,difenoconazole48mancozeb64wp,Grape,grape,foliar,True
+difenoconazole,mup_fungicide-00720,Difenoconazole 4.8% + Mancozeb 64% WP,difenoconazole48mancozeb64wp,Onion,onion,foliar,True
+difenoconazole,mup_fungicide-00721,Difenoconazole 4% + Propineb 64% DF,difenoconazole4propineb64df,Apple,apple,foliar,True
+difenoconazole,mup_fungicide-00722,Difenoconazole 4% + Propineb 64% DF,difenoconazole4propineb64df,Paddy,rice,foliar,True
+difenoconazole,mup_fungicide-00723,Difenoconazole 6% + validamycin 6% SC,difenoconazole6validamycin6sc,Rice,rice,foliar,True
+hexaconazole,mup_fungicide-00736,Flubendamide 3.5% + Hexaconazole 5% WG,flubendamide35hexaconazole5wg,Paddy (Rice),rice,foliar,True
+hexaconazole,mup_fungicide-00737,Flubendamide 3.5% + Hexaconazole 5% WG,flubendamide35hexaconazole5wg,Groundnut,groundnut,foliar,True
+hexaconazole,mup_fungicide-00738,Flubendamide 3.5% + Hexaconazole 5% WG,flubendamide35hexaconazole5wg,Chilli,chilli,foliar,True
+flutriafol,mup_fungicide-00741,Fluindapyr 20.9% w/w + Flutriafol 20.9% w/w SC,fluindapyr209wwflutriafol209wwsc,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-00751,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Grape,grape,foliar,True
+tebuconazole,mup_fungicide-00752,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-00753,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Rice (Paddy),rice,foliar,True
+tebuconazole,mup_fungicide-00754,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Apple,apple,foliar,True
+tebuconazole,mup_fungicide-00755,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Onion,onion,foliar,True
+tebuconazole,mup_fungicide-00756,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Mango,mango,foliar,True
+tebuconazole,mup_fungicide-00757,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Kidney bean,kidney bean,foliar,True
+tebuconazole,mup_fungicide-00758,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Rose,ornamental,foliar,True
+tebuconazole,mup_fungicide-00759,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,fluopyram177wwtebuconazole177wwsc,Pomegranate,pomegranate,foliar,True
+difenoconazole,mup_fungicide-00773,Fluxapyroxad 75 g/l + Difenoconazole 50 g/l SC,fluxapyroxad75gldifenoconazole50glsc,Grape,grape,foliar,True
+difenoconazole,mup_fungicide-00774,Fluxapyroxad 75 g/l + Difenoconazole 50 g/l SC,fluxapyroxad75gldifenoconazole50glsc,Apple,apple,foliar,True
+difenoconazole,mup_fungicide-00775,Fluxapyroxad 75 g/l + Difenoconazole 50 g/l SC,fluxapyroxad75gldifenoconazole50glsc,Pomegranate,pomegranate,foliar,True
+difenoconazole,mup_fungicide-00776,Fluxapyroxad 75 g/l + Difenoconazole 50 g/l SC,fluxapyroxad75gldifenoconazole50glsc,Tomato,tomato,foliar,True
+difenoconazole,mup_fungicide-00777,Fluxapyroxad 75 g/l + Difenoconazole 50 g/l SC,fluxapyroxad75gldifenoconazole50glsc,Cucumber,cucumber,foliar,True
+difenoconazole,mup_fungicide-00778,Fluxapyroxad 75 g/l + Difenoconazole 50 g/l SC,fluxapyroxad75gldifenoconazole50glsc,Chilli,chilli,foliar,True
+epoxiconazole,mup_fungicide-00779,Fluxapyroxad 62.5 g/l + Epoxiconazole 62.5 g/L EC,fluxapyroxad625glepoxiconazole625glec,Rice (Paddy),rice,foliar,True
+hexaconazole,mup_fungicide-00796,Hexaconazole 4% + Carbendazim 16% SC,hexaconazole4carbendazim16sc,Paddy (Rice),rice,foliar,True
+hexaconazole,mup_fungicide-00797,Hexaconazole 4% + Carbendazim 16% SC,hexaconazole4carbendazim16sc,Grapes,grape,foliar,True
+hexaconazole,mup_fungicide-00798,Hexaconazole 5.0% + Validamycin 2.50% SC,hexaconazole50validamycin250sc,Paddy (Rice),rice,foliar,True
+hexaconazole,mup_fungicide-00799,Hexaconazole 4% + Zineb 68% WP,hexaconazole4zineb68wp,Paddy (Rice),rice,foliar,True
+hexaconazole,mup_fungicide-00800,Hexaconazole 4% + Zineb 68% WP,hexaconazole4zineb68wp,Tea,tea,foliar,True
+hexaconazole,mup_fungicide-00801,Hexaconazole 4% + Zineb 68% WP,hexaconazole4zineb68wp,Apple,apple,foliar,True
+hexaconazole,mup_fungicide-00802,Hexaconazole 4% + Zineb 68% WP,hexaconazole4zineb68wp,Cotton,cottonseed,foliar,True
+hexaconazole,mup_fungicide-00803,Hexaconazole 4% + Zineb 68% WP,hexaconazole4zineb68wp,Maize,maize,foliar,True
+hexaconazole,mup_fungicide-00804,Hexaconazole 4% + Zineb 68% WP,hexaconazole4zineb68wp,Mango,mango,foliar,True
+hexaconazole,mup_fungicide-00805,Imidacloprid 18.5% + Hexaconazole 1.5% FS,imidacloprid185hexaconazole15fs,Groundnut,groundnut,seed treatment,True
+hexaconazole,mup_fungicide-00806,Imidacloprid 18.5% + Hexaconazole 1.5% FS,imidacloprid185hexaconazole15fs,Wheat,wheat,seed treatment,True
+tebuconazole,mup_fungicide-00807,Inpyrfluxam 6% + Tebuconazole 20% w/v SC,inpyrfluxam6tebuconazole20wvsc,Rice,rice,foliar,True
+ipconazole,mup_fungicide-00808,Ipconazole 2.35% + Metalaxyl 1.88% w/w ME,ipconazole235metalaxyl188wwme,Maize,maize,seed treatment,True
+ipconazole,mup_fungicide-00809,Ipconazole 2.35% + Metalaxyl 1.88% w/w ME,ipconazole235metalaxyl188wwme,Groundnut,groundnut,seed treatment,True
+ipconazole,mup_fungicide-00810,Ipconazole 2.35% + Metalaxyl 1.88% w/w ME,ipconazole235metalaxyl188wwme,Cotton,cottonseed,seed treatment,True
+ipconazole,mup_fungicide-00811,Ipconazole 2.35% + Metalaxyl 1.88% w/w ME,ipconazole235metalaxyl188wwme,Soyabean,soybean,seed treatment,True
+difenoconazole,mup_fungicide-00825,Isopyrazam 11.5% w/w + Difenoconazole 11.5% w/w SC,isopyrazam115wwdifenoconazole115wwsc,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-00831,Kasugamycin 1% + Tebuconazole 14% + Kresoxim methyl 20% w/w SC,kasugamycin1tebuconazole14kresoximmethyl20wwsc,Rice,rice,foliar,True
+hexaconazole,mup_fungicide-00832,Kresoxim-methyl 40% + Hexaconazole 8% WG,kresoximmethyl40hexaconazole8wg,Rice (Paddy),rice,foliar,True
+hexaconazole,mup_fungicide-00833,Kresoxim-methyl 40% + Hexaconazole 8% WG,kresoximmethyl40hexaconazole8wg,Soybean,soybean,foliar,True
+hexaconazole,mup_fungicide-00834,Kresoxim-methyl 40% + Hexaconazole 8% WG,kresoximmethyl40hexaconazole8wg,Chilli,chilli,foliar,True
+hexaconazole,mup_fungicide-00835,Kresoxim-methyl 40% + Hexaconazole 8% WG,kresoximmethyl40hexaconazole8wg,Groundnut,groundnut,foliar,True
+hexaconazole,mup_fungicide-00849,Mancozeb 52.6% + Hexaconazole 2.4% WG,mancozeb526hexaconazole24wg,Paddy,rice,foliar,True
+hexaconazole,mup_fungicide-00850,Mancozeb 52.6% + Hexaconazole 2.4% WG,mancozeb526hexaconazole24wg,Chilli,chilli,foliar,True
+hexaconazole,mup_fungicide-00851,Mancozeb 52.6% + Hexaconazole 2.4% WG,mancozeb526hexaconazole24wg,Apple,apple,foliar,True
+hexaconazole,mup_fungicide-00852,Mancozeb 68% + Hexaconazole 4% w/w WG,mancozeb68hexaconazole4wwwg,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-00853,Mancozeb 40% + Tebuconazole 1 % WS,mancozeb40tebuconazole1ws,Groundnut,groundnut,seed treatment,True
+mefentrifluconazole,mup_fungicide-00861,Mefentrifluconazole 133 g/l + Fluxapyroxad 89 g/l + Pyraclostrobin 178 g/l SC,mefentrifluconazole133glfluxapyroxad89glpyraclostrobin178glsc,Groundnut,groundnut,foliar,True
+mefentrifluconazole,mup_fungicide-00862,Mefentrifluconazole 133 g/l + Fluxapyroxad 89 g/l + Pyraclostrobin 178 g/l SC,mefentrifluconazole133glfluxapyroxad89glpyraclostrobin178glsc,Soybean,soybean,foliar,True
+mefentrifluconazole,mup_fungicide-00863,Mefentrifluconazole 200g/l + Pyraclostrobin 200g/l SC,mefentrifluconazole200glpyraclostrobin200glsc,Cotton,cottonseed,foliar,True
+mefentrifluconazole,mup_fungicide-00864,Mefentrifluconazole 200g/l + Pyraclostrobin 200g/l SC,mefentrifluconazole200glpyraclostrobin200glsc,Tomato,tomato,foliar,True
+mefentrifluconazole,mup_fungicide-00865,Mefentrifluconazole 200g/l + Pyraclostrobin 200g/l SC,mefentrifluconazole200glpyraclostrobin200glsc,Corn,maize,foliar,True
+mefentrifluconazole,mup_fungicide-00866,Mefentrifluconazole 200g/l + Pyraclostrobin 200g/l SC,mefentrifluconazole200glpyraclostrobin200glsc,Corn,maize,foliar,True
+mefentrifluconazole,mup_fungicide-00867,Mefentrifluconazole 200g/l + Pyraclostrobin 200g/l SC,mefentrifluconazole200glpyraclostrobin200glsc,Chilli,chilli,foliar,True
+mefentrifluconazole,mup_fungicide-00868,Mefentrifluconazole 200g/l + Pyraclostrobin 200g/l SC,mefentrifluconazole200glpyraclostrobin200glsc,Groundnut,groundnut,foliar,True
+mefentrifluconazole,mup_fungicide-00869,Mefentrifluconazole 200g/l + Pyraclostrobin 200g/l SC,mefentrifluconazole200glpyraclostrobin200glsc,Soybean,soybean,foliar,True
+mefentrifluconazole,mup_fungicide-00870,Mefentrifluconazole 200g/l +Fluxapyroxad 200 g/l SC,mefentrifluconazole200glfluxapyroxad200glsc,Rice,rice,foliar,True
+mefentrifluconazole,mup_fungicide-00871,Mefentrifluconazole 12% + Thifluzamide 18% w/v SC,mefentrifluconazole12thifluzamide18wvsc,Paddy,rice,foliar,True
+penconazole,mup_fungicide-00923,Penconazole 1.1% + Mancozeb 50% DF,penconazole11mancozeb50df,Mango,mango,foliar,True
+tebuconazole,mup_fungicide-00924,Penflufen 8.26% w/w +Tebuconazole 16.51% SC,penflufen826wwtebuconazole1651sc,Rice,rice,foliar,True
+propiconazole,mup_fungicide-00931,Picoxystrobin 7.05% + Propiconazole 11.71% SC,picoxystrobin705propiconazole1171sc,Paddy (Rice),rice,foliar,True
+propiconazole,mup_fungicide-00932,Picoxystrobin 7.05% + Propiconazole 11.71% SC,picoxystrobin705propiconazole1171sc,Wheat,wheat,foliar,True
+propiconazole,mup_fungicide-00933,Picoxystrobin 7.05% + Propiconazole 11.71% SC,picoxystrobin705propiconazole1171sc,Soybean,soybean,foliar,True
+propiconazole,mup_fungicide-00934,Picoxystrobin 7.05% + Propiconazole 11.71% SC,picoxystrobin705propiconazole1171sc,Onion,onion,foliar,True
+propiconazole,mup_fungicide-00935,Picoxystrobin 7.05% + Propiconazole 11.71% SC,picoxystrobin705propiconazole1171sc,Corn,maize,foliar,True
+propiconazole,mup_fungicide-00936,Picoxystrobin 7.05% + Propiconazole 11.71% SC,picoxystrobin705propiconazole1171sc,Cotton,cottonseed,foliar,True
+prochloraz,mup_fungicide-00940,Prochloraz 34.8% + Propiconazole 7.8% w/w EC,prochloraz348propiconazole78wwec,Rice,rice,foliar,True
+propiconazole,mup_fungicide-00940,Prochloraz 34.8% + Propiconazole 7.8% w/w EC,prochloraz348propiconazole78wwec,Rice,rice,foliar,True
+prochloraz,mup_fungicide-00941,Prochloraz 34.8% + Propiconazole 7.8% w/w EC,prochloraz348propiconazole78wwec,Groundnut,groundnut,foliar,True
+propiconazole,mup_fungicide-00941,Prochloraz 34.8% + Propiconazole 7.8% w/w EC,prochloraz348propiconazole78wwec,Groundnut,groundnut,foliar,True
+prochloraz,mup_fungicide-00942,Prochloraz23.5% + Tricyclazole 20.0% w/w SE,prochloraz235tricyclazole200wwse,Rice,rice,foliar,True
+prochloraz,mup_fungicide-00943,Prochloraz 24.4% + Tebuconazole 12.1% w/w EW,prochloraz244tebuconazole121wwew,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-00943,Prochloraz 24.4% + Tebuconazole 12.1% w/w EW,prochloraz244tebuconazole121wwew,Chilli,chilli,foliar,True
+prochloraz,mup_fungicide-00944,Prochloraz 5.7% + Tebuconazole 1.4% w/w ES,prochloraz57tebuconazole14wwes,Chickpea,chickpea,seed treatment,True
+tebuconazole,mup_fungicide-00944,Prochloraz 5.7% + Tebuconazole 1.4% w/w ES,prochloraz57tebuconazole14wwes,Chickpea,chickpea,seed treatment,True
+prochloraz,mup_fungicide-00945,Prochloraz 5.7% + Tebuconazole 1.4% w/w ES,prochloraz57tebuconazole14wwes,Groundnut,groundnut,seed treatment,True
+tebuconazole,mup_fungicide-00945,Prochloraz 5.7% + Tebuconazole 1.4% w/w ES,prochloraz57tebuconazole14wwes,Groundnut,groundnut,seed treatment,True
+difenoconazole,mup_fungicide-00951,Propiconazole 13.9% + Difenoconazole 13.9% EC,propiconazole139difenoconazole139ec,Paddy,rice,foliar,True
+propiconazole,mup_fungicide-00951,Propiconazole 13.9% + Difenoconazole 13.9% EC,propiconazole139difenoconazole139ec,Paddy,rice,foliar,True
+difenoconazole,mup_fungicide-00952,Propiconazole 13.9% + Difenoconazole 13.9% EC,propiconazole139difenoconazole139ec,Black gram,black gram,foliar,True
+propiconazole,mup_fungicide-00952,Propiconazole 13.9% + Difenoconazole 13.9% EC,propiconazole139difenoconazole139ec,Black gram,black gram,foliar,True
+difenoconazole,mup_fungicide-00953,Propiconazole 13.9% + Difenoconazole 13.9% EC,propiconazole139difenoconazole139ec,Soybean,soybean,foliar,True
+propiconazole,mup_fungicide-00953,Propiconazole 13.9% + Difenoconazole 13.9% EC,propiconazole139difenoconazole139ec,Soybean,soybean,foliar,True
+difenoconazole,mup_fungicide-00954,Propiconazole 13.9% + Difenoconazole 13.9% EC,propiconazole139difenoconazole139ec,Mango,mango,foliar,True
+propiconazole,mup_fungicide-00954,Propiconazole 13.9% + Difenoconazole 13.9% EC,propiconazole139difenoconazole139ec,Mango,mango,foliar,True
+propiconazole,mup_fungicide-00955,Propiconazole 10.7% w/w + Tricyclazole 34.2% w/w SE,propiconazole107wwtricyclazole342wwse,Paddy (Rice),rice,foliar,True
+propiconazole,mup_fungicide-00956,Propiconazole 10% + Thiophanate-Methyl 42% WP,propiconazole10thiophanatemethyl42wp,Wheat,wheat,foliar,True
+propiconazole,mup_fungicide-00957,Pydiflumetofen 13.6%w/w + Propiconazole 11.4% w/w SE,pydiflumetofen136wwpropiconazole114wwse,Cotton,cottonseed,foliar,True
+propiconazole,mup_fungicide-00958,Pydiflumetofen 13.6%w/w + Propiconazole 11.4% w/w SE,pydiflumetofen136wwpropiconazole114wwse,Soybean,soybean,foliar,True
+propiconazole,mup_fungicide-00959,Pydiflumetofen 13.6%w/w + Propiconazole 11.4% w/w SE,pydiflumetofen136wwpropiconazole114wwse,Wheat,wheat,foliar,True
+difenoconazole,mup_fungicide-00960,Pydiflumetofen 6.89% + Difenoconazole 11.49% w/w SC,pydiflumetofen689difenoconazole1149wwsc,Grape,grape,foliar,True
+difenoconazole,mup_fungicide-00961,Pydiflumetofen 6.89% + Difenoconazole 11.49% w/w SC,pydiflumetofen689difenoconazole1149wwsc,Chilli,chilli,foliar,True
+difenoconazole,mup_fungicide-00962,Pydiflumetofen 6.89% + Difenoconazole 11.49% w/w SC,pydiflumetofen689difenoconazole1149wwsc,Tomato,tomato,foliar,True
+difenoconazole,mup_fungicide-00963,Pydiflumetofen 6.89% + Difenoconazole 11.49% w/w SC,pydiflumetofen689difenoconazole1149wwsc,Groundnut,groundnut,foliar,True
+hexaconazole,mup_fungicide-00964,Pymetrozine 25.0% + Thiamethoxam 17.5% + Hexaconazole 12.5% WG,pymetrozine250thiamethoxam175hexaconazole125wg,Paddy,rice,foliar,True
+epoxiconazole,mup_fungicide-00965,Pyraclostrobin 133 g/l + Epoxiconazole 50g/l SE,pyraclostrobin133glepoxiconazole50glse,Groundnut,groundnut,foliar,True
+epoxiconazole,mup_fungicide-00966,Pyraclostrobin 133 g/l + Epoxiconazole 50g/l SE,pyraclostrobin133glepoxiconazole50glse,Soybean,soybean,foliar,True
+epoxiconazole,mup_fungicide-00967,Pyraclostrobin 133 g/l + Epoxiconazole 50g/l SE,pyraclostrobin133glepoxiconazole50glse,Coffee,coffee,foliar,True
+epoxiconazole,mup_fungicide-00968,Pyraclostrobin 133 g/l + Epoxiconazole 50g/l SE,pyraclostrobin133glepoxiconazole50glse,Wheat,wheat,foliar,True
+epoxiconazole,mup_fungicide-00969,Pyraclostrobin 133 g/l + Epoxiconazole 50g/l SE,pyraclostrobin133glepoxiconazole50glse,Cumin,cumin,foliar,True
+epoxiconazole,mup_fungicide-00970,Pyraclostrobin 133 g/l + Epoxiconazole 50g/l SE,pyraclostrobin133glepoxiconazole50glse,Maize,maize,foliar,True
+epoxiconazole,mup_fungicide-00971,Pyraclostrobin 133 g/l + Epoxiconazole 50g/l SE,pyraclostrobin133glepoxiconazole50glse,Banana,banana,foliar,True
+difenoconazole,mup_fungicide-00977,Pyraclostrobin 10% + Metiram 30% + Difenoconazole 10% WG,pyraclostrobin10metiram30difenoconazole10wg,Tomato,tomato,foliar,True
+tebuconazole,mup_fungicide-01001,Tebuconazole10%+Sulphur65%WG,tebuconazole10sulphur65wg,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-01002,Tebuconazole10%+Sulphur65%WG,tebuconazole10sulphur65wg,Soybean,soybean,foliar,True
+tebuconazole,mup_fungicide-01003,Tebuconazole10%+Sulphur65%WG,tebuconazole10sulphur65wg,Groundnut,groundnut,foliar,True
+tebuconazole,mup_fungicide-01004,Tebuconazole10%+Sulphur65%WG,tebuconazole10sulphur65wg,Mango,mango,foliar,True
+tebuconazole,mup_fungicide-01005,Tebuconazole10%+Sulphur65%WG,tebuconazole10sulphur65wg,Wheat,wheat,foliar,True
+tebuconazole,mup_fungicide-01006,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Rice (Paddy),rice,foliar,True
+tebuconazole,mup_fungicide-01007,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Tomato,tomato,foliar,True
+tebuconazole,mup_fungicide-01008,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Grapes,grape,foliar,True
+tebuconazole,mup_fungicide-01009,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-01010,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Wheat,wheat,foliar,True
+tebuconazole,mup_fungicide-01011,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Mango,mango,foliar,True
+tebuconazole,mup_fungicide-01012,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Cumin,cumin,foliar,True
+tebuconazole,mup_fungicide-01013,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Okra,okra,foliar,True
+tebuconazole,mup_fungicide-01014,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Coffee,coffee,foliar,True
+tebuconazole,mup_fungicide-01015,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Onion,onion,foliar,True
+tebuconazole,mup_fungicide-01016,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Brinjal,brinjal,foliar,True
+tebuconazole,mup_fungicide-01017,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Maize,maize,foliar,True
+tebuconazole,mup_fungicide-01018,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Wheat,wheat,foliar,True
+tebuconazole,mup_fungicide-01019,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Green pea,pea,foliar,True
+tebuconazole,mup_fungicide-01020,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Tea,tea,foliar,True
+tebuconazole,mup_fungicide-01021,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Cotton,cottonseed,foliar,True
+tebuconazole,mup_fungicide-01022,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Banana,banana,foliar,True
+tebuconazole,mup_fungicide-01023,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Apple,apple,foliar,True
+tebuconazole,mup_fungicide-01024,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Paddy,rice,foliar,True
+tebuconazole,mup_fungicide-01025,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-01026,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Potato,potato,seed treatment,True
+tebuconazole,mup_fungicide-01027,Tebuconazole 50% + Trifloxystrobin 25% WG,tebuconazole50trifloxystrobin25wg,Chickpea,chickpea,seed treatment,True
+tebuconazole,mup_fungicide-01028,Tebuconazole 6.7% + Captan 26.9% w/w SC,tebuconazole67captan269wwsc,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-01029,Tebuconazole 6.7% + Captan 26.9% w/w SC,tebuconazole67captan269wwsc,Apple,apple,foliar,True
+difenoconazole,mup_fungicide-01030,Thifluzamide 15% + Difenoconazole 20% SC,thifluzamide15difenoconazole20sc,Paddy,rice,foliar,True
+difenoconazole,mup_fungicide-01031,Thifluzamide 9% + Difenoconazole 6% + Validamycin 3% SC,thifluzamide9difenoconazole6validamycin3sc,Paddy,rice,foliar,True
+hexaconazole,mup_fungicide-01038,Tricyclazole 45% + Hexaconazole 10% WG,tricyclazole45hexaconazole10wg,Paddy (Rice),rice,foliar,True
+hexaconazole,mup_fungicide-01039,Tricyclazole 45% + Hexaconazole 10% WG,tricyclazole45hexaconazole10wg,Chilli,chilli,foliar,True
+tebuconazole,mup_fungicide-01040,Tricyclazole 18.0% w/w +Tebuconazole 14.4% w/w SC,tricyclazole180wwtebuconazole144wwsc,Rice (Paddy),rice,foliar,True
+difenoconazole,mup_fungicide-01041,Trifloxystrobin 10% +Difenoconazole 12.5%+Sulfur 3% SC,trifloxystrobin10difenoconazole125sulfur3sc,Tomato,tomato,foliar,True
+difenoconazole,mup_fungicide-01042,Trifloxystrobin 10% +Difenoconazole 12.5%+Sulfur 3% SC,trifloxystrobin10difenoconazole125sulfur3sc,Paddy,rice,foliar,True
+difenoconazole,mup_fungicide-01043,Trifloxystrobin 10% +Difenoconazole 12.5%+Sulfur 3% SC,trifloxystrobin10difenoconazole125sulfur3sc,Apple,apple,foliar,True
+hexaconazole,mup_fungicide-01045,Trifloxystrobin 25% + Hexaconazole 25% w/w WG,trifloxystrobin25hexaconazole25wwwg,Chilli,chilli,foliar,True
+hexaconazole,mup_fungicide-01046,Trifloxystrobin 25% + Hexaconazole 25% w/w WG,trifloxystrobin25hexaconazole25wwwg,Rice,rice,foliar,True
+hexaconazole,mup_fungicide-01047,Trifloxystrobin 25% + Hexaconazole 25% w/w WG,trifloxystrobin25hexaconazole25wwwg,Tomato,tomato,foliar,True
+hexaconazole,mup_fungicide-01048,Trifloxystrobin 25% + Hexaconazole 25% w/w WG,trifloxystrobin25hexaconazole25wwwg,Cumin,cumin,foliar,True
+tebuconazole,mup_fungicide-01051,Trifloxystrobin 25% + Tebuconazole 35% + Mepiquat Chloride 10% WG,trifloxystrobin25tebuconazole35mepiquatchloride10wg,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-01052,Trifloxystrobin 25% + Tebuconazole 35% + Mepiquat Chloride 10% WG,trifloxystrobin25tebuconazole35mepiquatchloride10wg,Rice,rice,foliar,True
+triticonazole,mup_fungicide-01053,Triticonazole 80 g/l + Pyraclostrobin 40 g/l (w/v) FS,triticonazole80glpyraclostrobin40glwvfs,Wheat,wheat,seed treatment,True
+propiconazole,mup_fungicide-01054,Validamycin 2.8 % + Propiconazole 6% EW,validamycin28propiconazole6ew,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-01055,Validamycin5%+Tebuconazole15%SC,validamycin5tebuconazole15sc,Rice,rice,foliar,True
+tebuconazole,mup_fungicide-01056,Validamycin5%+Tebuconazole15%SC,validamycin5tebuconazole15sc,Tomato,tomato,foliar,True
+tebuconazole,mup_fungicide-01057,Validamycin5%+Tebuconazole15%SC,validamycin5tebuconazole15sc,Potato,potato,foliar,True
+tebuconazole,mup_fungicide-01058,Validamycin5%+Tebuconazole15%SC,validamycin5tebuconazole15sc,Grape,grape,foliar,True
+tebuconazole,mup_fungicide-01059,Validamycin5%+Tebuconazole15%SC,validamycin5tebuconazole15sc,Cucumber,cucumber,foliar,True
+propiconazole,mup_pgr-00108,Paclobutrazol0.4%+ Propiconazole 0.2% GR,paclobutrazol04propiconazole02gr,Rice,rice,soil,True

@@ -1,0 +1,13 @@
+azole,row_id,product_raw,product_key,crop_raw,crop_key,route,combination
+paclobutrazol,mup_pgr-00075,"Paclobutrazol 23% w/w (25% w/v) SC (Import Source:- ZENECA Agrochemicals, Fernhurst, Haslemere, Surrey, UK)",paclobutrazol23ww25wvscimportsourcezenecaagrochemicalsfernhursthaslemeresurreyuk,Mango,mango,foliar,False
+paclobutrazol,mup_pgr-00076,"Paclobutrazol 23% SC (W/W) / (25% W/V) (Import Source:- PGR International Pty. Ltd., 4 Dairy road, Werribee Vic. 3030 Australia)",paclobutrazol23scww25wvimportsourcepgrinternationalptyltd4dairyroadwerribeevic3030australia,Mango,mango,foliar,False
+paclobutrazol,mup_pgr-00077,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),paclobutrazol23scww25wvindigenousmanufacture,Mango,mango,foliar,False
+paclobutrazol,mup_pgr-00078,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),paclobutrazol23scww25wvindigenousmanufacture,Mango,mango,foliar,False
+paclobutrazol,mup_pgr-00079,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),paclobutrazol23scww25wvindigenousmanufacture,Pomegranate,pomegranate,foliar,False
+paclobutrazol,mup_pgr-00080,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),paclobutrazol23scww25wvindigenousmanufacture,Apple,apple,foliar,False
+paclobutrazol,mup_pgr-00081,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),paclobutrazol23scww25wvindigenousmanufacture,Apple,apple,foliar,False
+paclobutrazol,mup_pgr-00082,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),paclobutrazol23scww25wvindigenousmanufacture,Cotton,cottonseed,foliar,False
+paclobutrazol,mup_pgr-00083,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),paclobutrazol23scww25wvindigenousmanufacture,Groundnut,groundnut,foliar,False
+paclobutrazol,mup_pgr-00084,Paclobutrazol 40% SC,paclobutrazol40sc,Pigeon Pea,pigeon pea,foliar,False
+paclobutrazol,mup_pgr-00085,Paclobutrazol 40% SC,paclobutrazol40sc,Soybean,soybean,foliar,False
+paclobutrazol,mup_pgr-00108,Paclobutrazol0.4%+ Propiconazole 0.2% GR,paclobutrazol04propiconazole02gr,Rice,rice,soil,True

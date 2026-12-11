@@ -1,0 +1,19 @@
+azole,class,products,crops,routes,food_uses,food_uses_without_mrl
+bitertanol,triazole,1,2,foliar,2,0
+cyproconazole,triazole,3,9,foliar,9,9
+difenoconazole,triazole,17,21,foliar; seed treatment,20,12
+epoxiconazole,triazole,3,8,foliar,8,2
+flusilazole,triazole,2,4,foliar,4,0
+flutriafol,triazole,2,1,foliar,1,1
+hexaconazole,triazole,19,17,foliar; seed treatment; soil,17,7
+ipconazole,triazole,1,4,seed treatment,4,4
+mefentrifluconazole,triazole,4,7,foliar,7,7
+myclobutanil,triazole,2,3,foliar,3,0
+penconazole,triazole,2,5,foliar,5,1
+prochloraz,imidazole,6,5,foliar; seed treatment,5,5
+propiconazole,triazole,11,11,foliar; soil,11,6
+tebuconazole,triazole,31,27,foliar; seed treatment; soil,26,11
+tetraconazole,triazole,2,6,foliar; seed treatment,6,5
+triadimefon,triazole,1,3,foliar,3,0
+triflumizole,imidazole,1,1,foliar,1,1
+triticonazole,triazole,1,1,seed treatment,1,1
