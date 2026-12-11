@@ -19,7 +19,7 @@ plt.rcParams.update({"font.family": "Arial", "font.size": 8, "ps.fonttype": 42, 
 def save(fig, name):
     OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / f"{name}.png", dpi=600, bbox_inches="tight")
-    fig.savefig(OUT / f"{name}.tif", dpi=600, bbox_inches="tight", pil_kwargs={"compression": "tiff_lzw"})
+    fig.savefig(OUT / f"{name}.tif", dpi=1200, bbox_inches="tight", pil_kwargs={"compression": "tiff_lzw"})
     fig.savefig(OUT / f"{name}.eps", bbox_inches="tight")
     plt.close(fig)
 
@@ -57,7 +57,7 @@ def register_figure():
     counts = claims.groupby(["azole", "crop_key"])["product_key"].nunique().unstack(fill_value=0)
     counts = counts.loc[counts.sum(axis=1).sort_values(ascending=False).index,
                         counts.sum(axis=0).sort_values(ascending=False).index]
-    fig, ax = plt.subplots(figsize=(6.8, 4.2))
+    fig, ax = plt.subplots(figsize=(6.5, 4.2))
     shown = counts.where(counts.gt(0))
     image = ax.imshow(shown.values, cmap="Blues", vmin=0, aspect="auto")
     ax.set_xticks(range(len(counts.columns)), [c.replace("group:", "") for c in counts.columns], rotation=90)
