@@ -329,6 +329,9 @@ REVISION = {
  "d3": {0: "The 2025 report sequenced the cyp51 gene of one A. fumigatus isolate; no other year reports target-gene "
            "testing of A. fumigatus. Coded partial under the prespecified definition (addressed for part of the scope): "
            "testing was reported, but once and for one isolate."},
+ "b3": {0: "Mixture rows mix blank cells and reported zeros: hexaconazole with zineb is 106.95 t, blank, 11.34 t, 0 t "
+           "and 0 t from 2021-22 to 2025-26 (the last year provisional). Blank cells were treated as unreported and "
+           "recorded zeros were retained; the tables do not say whether a blank means no use or no return."},
 }
 for _it, _ch in REVISION.items():
     _v = list(M[_it])
