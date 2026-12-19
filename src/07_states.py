@@ -96,13 +96,13 @@ def figure(r):
     top = r.sort_values("weighted_area", ascending=False).head(15).iloc[::-1]
     fig, ax = plt.subplots(figsize=(6.75, 5.2))
     ax.barh(top.state, top.weighted_area / 1000, color=["#1f4e79" if s else "#9dc3e6" for s in top.network_site])
-    ax.set_xlabel("Azole-weighted crop area (million hectare x registered azoles), 2023-24")
+    ax.set_xlabel("Registration-weighted crop area (million hectare x registered azoles), 2023-24")
     for y, (v, sh) in enumerate(zip(top.weighted_area / 1000, top.share_no_mrl)):
         ax.text(v, y, f"  {sh:.0%}", va="center", fontsize=7)
     ax.spines[["top", "right"]].set_visible(False)
     ax.set_title("Where to start sampling: top 15 States", fontsize=10, loc="left")
     fig.text(0.01, 0.005, "Dark bars: State has an AMRSN or NARS-Net site (2025). Labels: share of weighted area in crops "
-             "with an azole use lacking an MRL.", fontsize=6.5)
+             "with an azole use lacking a matching explicit MRL.", fontsize=6.5)
     fig.tight_layout(rect=(0, 0.03, 1, 1))
     for ext, kw in (("png", {"dpi": 300}), ("tif", {"dpi": 1200, "pil_kwargs": {"compression": "tiff_lzw"}}), ("eps", {})):
         fig.savefig(OUT / "figures" / f"Fig3_states.{ext}", **kw)
