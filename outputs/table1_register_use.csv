@@ -1,0 +1,20 @@
+azole,class,products,crops,routes,food_uses,food_uses_without_mrl,use_2021_22_all,use_2024_25_all,use_2021_22_single,use_2024_25_single
+bitertanol,triazole,1,2,foliar,2,0,–,–,–,–
+cyproconazole,triazole,3,9,foliar,9,9,–,–,–,–
+difenoconazole,triazole,17,21,foliar; seed treatment,20,12,82.4,21.3,75.7,14.0
+epoxiconazole,triazole,3,8,foliar,8,2,5.0,0.0,–,–
+flusilazole,triazole,2,4,foliar,4,0,12.6,2.0,5.6,2.0
+flutriafol,triazole,2,1,foliar,1,1,–,–,–,–
+hexaconazole,triazole,19,17,foliar; seed treatment; soil,17,7,277.2,137.0,124.1,136.9
+ipconazole,triazole,1,4,seed treatment,4,4,–,–,–,–
+mefentrifluconazole,triazole,4,7,foliar,7,7,–,–,–,–
+myclobutanil,triazole,2,3,foliar,3,0,48.3,5.0,48.3,5.0
+penconazole,triazole,2,5,foliar,5,1,–,–,–,–
+prochloraz,imidazole,6,5,foliar; seed treatment,5,5,–,–,–,–
+propiconazole,triazole,11,11,foliar; soil,11,6,119.5,149.6,113.1,149.6
+tebuconazole,triazole,31,27,foliar; seed treatment; soil,26,11,164.3,134.5,89.7,126.8
+tetraconazole,triazole,2,6,foliar; seed treatment,6,5,–,–,–,–
+triadimefon,triazole,1,3,foliar,3,0,1.0,0.0,1.0,0.0
+triflumizole,imidazole,1,1,foliar,1,1,–,–,–,–
+triticonazole,triazole,1,1,seed treatment,1,1,–,–,–,–
+Total,,102,31,,133,72,710.4,449.4,457.6,434.3
