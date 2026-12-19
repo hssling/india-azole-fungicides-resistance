@@ -15,7 +15,9 @@ ALIASES = {"orissa": "Odisha", "odisha": "Odisha", "jammu and kashmir": "Jammu a
            "dadra and nagar haveli and daman and diu": "Dadra and Nagar Haveli and Daman and Diu",
            "dadar and nagar haveli": "Dadra and Nagar Haveli and Daman and Diu", "dadra & nagar haveli": "Dadra and Nagar Haveli and Daman and Diu",
            "dadra and nagar haveli": "Dadra and Nagar Haveli and Daman and Diu", "meghalya": "Meghalaya", "uttrakhand": "Uttarakhand",
-           "andaman and nicobar islands": "Andaman and Nicobar Islands", "delhi": "Delhi"}
+           "andaman and nicobar islands": "Andaman and Nicobar Islands",
+           "andaman and nicobar": "Andaman and Nicobar Islands", "andaman & nicobar": "Andaman and Nicobar Islands",
+           "delhi": "Delhi"}
 
 
 def norm_state(name):

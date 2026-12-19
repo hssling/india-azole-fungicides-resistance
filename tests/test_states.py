@@ -58,3 +58,9 @@ def test_rank_agreement_detects_mirror():
     assert rank_agreement(r, totals) == 1.0
     flipped = totals.assign(kha=[100.0, 200.0, 300.0])
     assert rank_agreement(r, flipped) == -1.0
+
+
+def test_andaman_short_name_normalised():
+    from caz.states import norm_state
+    assert norm_state("Andaman and Nicobar") == norm_state("Andaman and Nicobar Islands")
+    assert norm_state("A & N Islands") == norm_state("Andaman and Nicobar Islands")

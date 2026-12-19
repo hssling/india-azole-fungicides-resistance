@@ -91,3 +91,13 @@ def test_real_matrix_valid():
     from caz.governance import unsettled
     r2 = pd.read_csv(ROOT / "data/governance_reader2.csv", dtype=str).fillna("")
     assert unsettled(m, r2) == []
+
+
+def test_g1_matches_medicines_output():
+    from caz.governance import eml_not_on_nlem
+    t = pd.read_csv(ROOT / "outputs/t_medicines.csv", dtype=str).fillna("")
+    missing = eml_not_on_nlem(t)
+    assert missing == ["voriconazole"]
+    m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("").set_index("item")
+    assert all(x in m.loc["g1", "india_now"] for x in missing)
+    assert m.loc["g1", "gap"] == ("present" if not missing else "partial")

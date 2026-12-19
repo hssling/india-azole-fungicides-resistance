@@ -10,7 +10,7 @@ from pathlib import Path
 import fitz
 import pandas as pd
 
-from caz.governance import COLUMNS, NO_BODY, validate
+from caz.governance import COLUMNS, NO_BODY, eml_not_on_nlem, unsettled, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 REG = pd.read_csv(ROOT / "data/source_register.csv")
@@ -248,6 +248,13 @@ def main():
     if probs:
         raise SystemExit("\n".join(probs))
     m.to_csv(ROOT / "data/governance_matrix.csv", index=False, quoting=csv.QUOTE_MINIMAL)
+    m.to_csv(ROOT / "outputs/t_governance.csv", index=False)
+    miss = eml_not_on_nlem(pd.read_csv(ROOT / "outputs/t_medicines.csv", dtype=str).fillna(""))
+    if not all(x in M["g1"][0] for x in miss):
+        raise SystemExit(f"g1 text does not name {miss} (outputs/t_medicines.csv)")
+    r2 = ROOT / "data/governance_reader2.csv"
+    if r2.exists() and unsettled(m, pd.read_csv(r2, dtype=str).fillna("")):
+        raise SystemExit("reader 2 disagreements without a settlement note")
     print("matrix rows", len(m))
 
 

@@ -72,3 +72,9 @@ def unsettled(reader1, reader2):
         if differs and not _s(r.get("settlement", "")):
             out.append(it)
     return out
+
+
+def eml_not_on_nlem(medicines):
+    """Azoles listed on the WHO Model List (who_eml_24) but not on NLEM 2022, from outputs/t_medicines.csv."""
+    listed = lambda lid: set(medicines[(medicines.list_id == lid) & (medicines.listed == "yes")].medicine)
+    return sorted(listed("who_eml_24") - listed("nlem_2022"))

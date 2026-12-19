@@ -121,9 +121,7 @@
    "match": "exact"
   }
  ],
- "states_without_consumption_row": [
-  "Andaman and Nicobar Islands"
- ],
+ "states_without_consumption_row": [],
  "network_states_2025": [
   "Andaman and Nicobar Islands",
   "Andhra Pradesh",
