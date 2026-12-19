@@ -33,3 +33,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25425396"
     description: "Version 2.0.0 (plan v0.2 results after the author check)"
+  - type: doi
+    value: "10.5281/zenodo.25427601"
+    description: "Version 2.1.0 (pre-submission review changes, DEV-8)"
