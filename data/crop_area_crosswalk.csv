@@ -1,0 +1,32 @@
+crop_key,lus_col,lus_column,match,note
+groundnut,49,Groundnut,exact,
+rice,2,Rice,exact,
+chilli,20,Chillies,exact,
+wheat,7,Wheat,exact,
+maize,5,Maize,exact,
+soybean,57,Soyabean,exact,
+cottonseed,61,Cotton,exact,register key cottonseed = cotton crop
+black gram,13,Other pulses,group,other pulses excl. gram and tur
+green gram,13,Other pulses,group,other pulses excl. gram and tur
+kidney bean,13,Other pulses,group,other pulses excl. gram and tur
+pea,13,Other pulses,group,field pea counted with pulses
+chickpea,11,Gram,exact,
+grape,30,Grapes,exact,
+apple,33,Apple,exact,
+mango,27,Mango,exact,
+banana,29,Banana,exact,
+pomegranate,34,Other fresh fruits,group,Table 10 has pome fruits but not pomegranate
+watermelon,34,Other fresh fruits,group,
+cumin,25,Other condiments & spices,group,
+turmeric,22,Turmeric,exact,
+tea,74,Tea,exact,
+coffee,75,Coffee,exact,
+potato,40,Potato,exact,
+onion,43,Onions,exact,
+tomato,44,Other vegetables,group,
+cucumber,44,Other vegetables,group,
+cabbage,44,Other vegetables,group,
+brinjal,44,Other vegetables,group,
+okra,44,Other vegetables,group,
+sugarcane,16,Sugarcane,exact,
+ornamental,,,,no crop-area column for ornamentals

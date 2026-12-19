@@ -1,0 +1,1 @@
+rho = 0.990 >= 0.9 (plan v0.2): Figure 2 goes to the supplement.

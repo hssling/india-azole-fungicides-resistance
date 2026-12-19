@@ -1,0 +1,37 @@
+state,weighted_area,share_no_mrl,pesticide_t,network_site,rank,total_area_kha
+Madhya Pradesh,203952.0,1.0,703.36,True,1.0,30265.0
+Uttar Pradesh,171761.0,1.0,13733.51,True,2.0,29783.0
+Maharashtra,126162.0,1.0,8268.0,True,3.0,24133.0
+Telangana,71197.0,1.0,6251.0,True,4.0,8486.0
+Rajasthan,68335.0,1.0,1939.0,True,5.0,27696.0
+Gujarat,67439.0,1.0,1811.0,True,6.0,14861.0
+Punjab,66175.0,1.0,4976.0,True,7.0,8263.0
+West Bengal,62633.0,1.0,4455.0,True,8.0,10133.0
+Bihar,60556.0,1.0,1250.0700000000002,True,9.0,7836.0
+Karnataka,47459.0,1.0,1830.0,True,10.0,13464.0
+Chhattisgarh,47041.0,1.0,1786.0,True,11.0,5524.0
+Haryana,46322.0,1.0,4066.0,True,12.0,6901.0
+Odisha,42113.0,1.0,1333.4299999999998,True,13.0,5168.0
+Andhra Pradesh,33624.0,1.0,1716.451,True,14.0,5744.0
+Tamil Nadu,31964.0,1.0,2000.0,True,15.0,6117.0
+Assam,26126.0,1.0,619.25,True,16.0,4122.0
+Jharkhand,10207.0,1.0,1336.5149999999999,True,17.0,1294.0
+Jammu and Kashmir,7951.0,0.9388756131304239,8390.052,True,18.0,1126.0
+Himachal Pradesh,6125.0,0.9108571428571428,513.9635,True,19.0,875.0
+Uttarakhand,5287.0,0.9954605636466806,167.625,True,20.0,907.0
+Kerala,3013.0,1.0,566.2144,True,21.0,2536.0
+Nagaland,2748.0,1.0,22.191499999999998,False,22.0,481.0
+Tripura,2568.0,1.0,,True,23.0,483.0
+Manipur,2207.0,1.0,27.98,True,24.0,382.0
+Arunachal Pradesh,1960.0,1.0,2.1,True,25.0,348.0
+Meghalaya,1385.0,1.0,0.0,True,26.0,330.0
+Mizoram,524.0,1.0,32.66,True,27.0,201.0
+Sikkim,430.0,1.0,,True,28.0,139.0
+Goa,360.0,1.0,29.45,True,29.0,145.0
+Delhi,213.0,1.0,,True,30.0,47.0
+Puducherry,209.0,1.0,,True,31.0,30.0
+Dadra and Nagar Haveli and Daman and Diu,162.0,1.0,,True,32.0,21.0
+Andaman and Nicobar Islands,55.0,1.0,,True,33.0,16.0
+Ladakh,45.0,1.0,,False,34.0,23.0
+Chandigarh,9.0,1.0,,True,35.0,1.0
+Lakshadweep,0.0,,,False,36.0,2.0

@@ -1,0 +1,162 @@
+{
+ "all": {
+  "rho_total_area": 0.9896358543417367,
+  "rho_matched_area": 0.9974789915966387,
+  "n_states": 35
+ },
+ "exact_only": {
+  "rho_total_area": 0.9859943977591037,
+  "rho_matched_area": 0.9971988795518207,
+  "n_states": 35
+ },
+ "units": [
+  {
+   "lus_col": 2,
+   "n_azoles": 10,
+   "match": "exact"
+  },
+  {
+   "lus_col": 5,
+   "n_azoles": 8,
+   "match": "exact"
+  },
+  {
+   "lus_col": 7,
+   "n_azoles": 9,
+   "match": "exact"
+  },
+  {
+   "lus_col": 11,
+   "n_azoles": 2,
+   "match": "exact"
+  },
+  {
+   "lus_col": 13,
+   "n_azoles": 8,
+   "match": "group"
+  },
+  {
+   "lus_col": 16,
+   "n_azoles": 1,
+   "match": "exact"
+  },
+  {
+   "lus_col": 20,
+   "n_azoles": 9,
+   "match": "exact"
+  },
+  {
+   "lus_col": 22,
+   "n_azoles": 1,
+   "match": "exact"
+  },
+  {
+   "lus_col": 25,
+   "n_azoles": 4,
+   "match": "group"
+  },
+  {
+   "lus_col": 27,
+   "n_azoles": 6,
+   "match": "exact"
+  },
+  {
+   "lus_col": 29,
+   "n_azoles": 5,
+   "match": "exact"
+  },
+  {
+   "lus_col": 30,
+   "n_azoles": 7,
+   "match": "exact"
+  },
+  {
+   "lus_col": 33,
+   "n_azoles": 6,
+   "match": "exact"
+  },
+  {
+   "lus_col": 34,
+   "n_azoles": 4,
+   "match": "group"
+  },
+  {
+   "lus_col": 40,
+   "n_azoles": 2,
+   "match": "exact"
+  },
+  {
+   "lus_col": 43,
+   "n_azoles": 3,
+   "match": "exact"
+  },
+  {
+   "lus_col": 44,
+   "n_azoles": 5,
+   "match": "group"
+  },
+  {
+   "lus_col": 49,
+   "n_azoles": 11,
+   "match": "exact"
+  },
+  {
+   "lus_col": 57,
+   "n_azoles": 8,
+   "match": "exact"
+  },
+  {
+   "lus_col": 61,
+   "n_azoles": 8,
+   "match": "exact"
+  },
+  {
+   "lus_col": 74,
+   "n_azoles": 4,
+   "match": "exact"
+  },
+  {
+   "lus_col": 75,
+   "n_azoles": 4,
+   "match": "exact"
+  }
+ ],
+ "states_without_consumption_row": [
+  "Andaman and Nicobar Islands"
+ ],
+ "network_states_2025": [
+  "Andaman and Nicobar Islands",
+  "Andhra Pradesh",
+  "Arunachal Pradesh",
+  "Assam",
+  "Bihar",
+  "Chandigarh",
+  "Chhattisgarh",
+  "Dadra and Nagar Haveli and Daman and Diu",
+  "Delhi",
+  "Goa",
+  "Gujarat",
+  "Haryana",
+  "Himachal Pradesh",
+  "Jammu and Kashmir",
+  "Jharkhand",
+  "Karnataka",
+  "Kerala",
+  "Madhya Pradesh",
+  "Maharashtra",
+  "Manipur",
+  "Meghalaya",
+  "Mizoram",
+  "Odisha",
+  "Puducherry",
+  "Punjab",
+  "Rajasthan",
+  "Sikkim",
+  "Tamil Nadu",
+  "Telangana",
+  "Tripura",
+  "Uttar Pradesh",
+  "Uttarakhand",
+  "West Bengal"
+ ]
+}
