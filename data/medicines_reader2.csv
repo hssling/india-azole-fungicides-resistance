@@ -1,0 +1,22 @@
+list_id,medicine,listed,section,page,quote
+nlem_2022,clotrimazole,yes,6.5 Antifungal Medicines (Anti-infective Medicines),pdf 28,"6.5.2 Clotrimazole* P,S,T Pessary 100 mg"
+nlem_2022,fluconazole,yes,6.5 Antifungal Medicines (Anti-infective Medicines),pdf 28,"6.5.3 Fluconazole P,S,T Tablet 50 mg"
+nlem_2022,itraconazole,yes,6.5 Antifungal Medicines (Anti-infective Medicines),pdf 28,"6.5.5 Itraconazole S,T Capsule 100 mg"
+nlem_2022,ketoconazole,no,,,
+nlem_2022,voriconazole,no,,,
+nlem_2022,posaconazole,no,,,
+nlem_2022,isavuconazole,no,,,
+who_eml_24,clotrimazole,yes,6.3 Antifungal medicines,pdf 24 (printed 19),clotrimazole Vaginal cream: 1%; 10%.
+who_eml_24,fluconazole,yes,6.3 Antifungal medicines,pdf 24 (printed 19),fluconazole Capsule: 50 mg.
+who_eml_24,itraconazole,yes,6.3 Antifungal medicines,pdf 25 (printed 20),itraconazole* Capsule: 100 mg.
+who_eml_24,ketoconazole,no,,,
+who_eml_24,voriconazole,yes,6.3 Antifungal medicines,pdf 25 (printed 20),voriconazole* Tablet: 50 mg; 200 mg
+who_eml_24,posaconazole,no,,,
+who_eml_24,isavuconazole,no,,,
+who_fppl_2022,clotrimazole,no,,,
+who_fppl_2022,fluconazole,no,,,
+who_fppl_2022,itraconazole,no,,,
+who_fppl_2022,ketoconazole,no,,,
+who_fppl_2022,voriconazole,no,,,
+who_fppl_2022,posaconazole,no,,,
+who_fppl_2022,isavuconazole,no,,,
