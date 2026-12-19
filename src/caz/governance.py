@@ -78,3 +78,27 @@ def eml_not_on_nlem(medicines):
     """Azoles listed on the WHO Model List (who_eml_24) but not on NLEM 2022, from outputs/t_medicines.csv."""
     listed = lambda lid: set(medicines[(medicines.list_id == lid) & (medicines.listed == "yes")].medicine)
     return sorted(listed("who_eml_24") - listed("nlem_2022"))
+
+
+def code_sequence(matrix, reader2):
+    """Reader 1, reader 2, settled and final (after the author check) gap code for each item.
+
+    Reader 1's code is read from the settlement note ('Codes differ (r1 X, r2 Y) ... -> Z'); where the codes were the same
+    it is reader 2's code. The settled code is the one after '->' or, if none, the common code. Final is the matrix code.
+    """
+    import re
+    import pandas as pd
+    final = dict(zip(matrix["item"], matrix["gap"]))
+    rows = []
+    for r in reader2.to_dict("records"):
+        note = r["settlement"]
+        m = re.search(r"Codes differ \(r1 ([^,]+), r2 ([^)]+)\)", note)
+        r1 = m.group(1).strip() if m else r["gap"]
+        arrow = re.search(r"->\s*([a-z ]+?)(?:[.;(]|$)", note)
+        settled = arrow.group(1).strip() if arrow else r1
+        full = lambda c: CODES[3] if c.startswith("not found") else c  # noqa: E731  notes abbreviate the fourth code
+        r1, settled = full(r1), full(settled)
+        if settled not in CODES or r1 not in CODES:
+            raise ValueError(f"{r['item']}: settled code not recognised: {settled!r}")
+        rows.append({"item": r["item"], "reader1": r1, "reader2": r["gap"], "settled": settled, "final": final[r["item"]]})
+    return pd.DataFrame(rows)

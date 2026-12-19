@@ -11,7 +11,7 @@ from pathlib import Path
 import fitz
 import pandas as pd
 
-from caz.governance import COLUMNS, NO_BODY, eml_not_on_nlem, unsettled, validate
+from caz.governance import COLUMNS, NO_BODY, code_sequence, eml_not_on_nlem, unsettled, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 REG = pd.read_csv(ROOT / "data/source_register.csv")
@@ -317,6 +317,45 @@ for _it, _ch in AUTHOR.items():
         _v[_k] = _val
     M[_it] = tuple(_v)
 
+# Wording revisions after the pre-submission review of 20 Dec 2026 (DEV-8); codes, bodies, actions and horizons unchanged.
+REVISION = {
+ "a2": {0: "No review provision was found in the documents examined, which set data requirements for applications. The "
+           "Insecticides Act 1968 itself was outside the documents examined, so whether it provides a review route on "
+           "antifungal-resistance grounds was not assessed."},
+ "d1": {0: "AMRSN reported azole testing of Aspergillus in 8 of 9 years (2018 not reported); the 2025 table covers "
+           "A. fumigatus and A. flavus and gives wild-type percentages, which are not clinical susceptibility estimates. "
+           "Coded present for the existence of testing in AMRSN; species breadth is not a separate item (d2 asks about "
+           "NARS-Net, d3 about target-gene testing)."},
+ "d3": {0: "The 2025 report sequenced the cyp51 gene of one A. fumigatus isolate; no other year reports target-gene "
+           "testing of A. fumigatus. Coded partial under the prespecified definition (addressed for part of the scope): "
+           "testing was reported, but once and for one isolate."},
+}
+for _it, _ch in REVISION.items():
+    _v = list(M[_it])
+    for _k, _val in _ch.items():
+        _v[_k] = _val
+    M[_it] = tuple(_v)
+
+# Documented general function of each named body (page and passage), checked verbatim like the quotes. The passage shows a
+# remit for the general function; the azole-specific action in the matrix is the author's proposal unless the passage names it.
+MANDATES = {
+ "a1": ("cibrc_guidelines", "pdf 2", "Annexure-10.58.1 Guidelines/Data requirement for grant of registration under various "
+        "categories", "data requirements for registration are set in Registration Committee minutes (440th meeting)"),
+ "c1": ("fssai_ctr_2022", "pdf 81", "Substituted by notification no. F.No. P.15025/264/13-PA/FSSAI, dated the 4th "
+        "November, 2015", "the residue regulations are amended by FSSAI notification"),
+ "d2": ("nap_amr_2025", "pdf 44", "The National AMR surveillance network (NARS-Net) established under the NCDC coordinated "
+        "National Programme on AMR Containment", "NCDC coordinates NARS-Net"),
+ "d3": ("nap_amr_2025", "pdf 45", "detailed understanding of underlying mechanisms of resistance and molecular "
+        "characteristics", "AMRSN's stated aims include resistance mechanisms"),
+ "e2": ("nap_amr_2025", "pdf 46", "The objective of INFAAR is to generate nationwide, structured, quality data through "
+        "surveillance and research on AMR, specific to livestock and fisheries sectors", "ICAR's INFAAR surveils AMR in "
+        "livestock and fisheries"),
+ "f4": ("sap_mp_2019", "pdf 29", "Surveillance of antibiotic use and AMR in crops (Department of Agriculture)",
+        "2019 plan assigns crop antibiotic and AMR surveillance; a role for the current plan is proposed"),
+ "g1": ("nlem_2022", "pdf 15", "Ministry of Health & Family Welfare (MoHFW), Government of India, constituted Standing "
+        "National Committee on Medicines (SNCM)", "SNCM revises the NLEM"),
+}
+
 QUOTE_CHECK_SKIP = {"b1", "b2", "b3", "c1"}  # spreadsheet cells, checked by check_cells()
 
 
@@ -342,6 +381,15 @@ def main():
             bad.append(it)
     if bad:
         raise SystemExit(f"quotes not found verbatim: {bad}")
+    for it, (sid, page, passage, _scope) in MANDATES.items():
+        if sid != M[it][8]:
+            bad.append(f"{it} mandate source")
+        elif norm(passage) not in page_text(sid, int(re.match(r"pdf (\d+)", page).group(1))):
+            bad.append(f"{it} mandate passage")
+    if bad:
+        raise SystemExit(f"quotes not found verbatim: {bad}")
+    pd.DataFrame([{"item": it, "mandate_source": v[0], "mandate_page": v[1], "mandate_passage": v[2], "documented_function": v[3]}
+                  for it, v in MANDATES.items()]).to_csv(ROOT / "data/governance_mandates.csv", index=False)
     rows = [dict(zip(COLUMNS, (it[0], it) + v)) for it, v in M.items()]
     m = pd.DataFrame(rows, columns=list(COLUMNS))
     probs = validate(m, set(REG.source_id))
@@ -355,6 +403,7 @@ def main():
     r2 = ROOT / "data/governance_reader2.csv"
     if r2.exists() and unsettled(m, pd.read_csv(r2, dtype=str).fillna("")):
         raise SystemExit("reader 2 disagreements without a settlement note")
+    code_sequence(m, pd.read_csv(r2, dtype=str).fillna("")).to_csv(ROOT / "data/governance_code_sequence.csv", index=False)
     print("matrix rows", len(m))
 
 
