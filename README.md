@@ -9,7 +9,7 @@ Code, extracted data and derived outputs for a study by Siddalingaiah H S: which
 - v0.1.0 - analysis plan v1.0, registered 11 Dec 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25094581
 - v1.0.0 - register tables, national use, surveillance audit, deviations log: https://doi.org/10.5281/zenodo.25100885
 - v1.1.0 - plan v0.2 (One Health governance extension, DEV-6), registered 19 Dec 2026 before any new extraction: https://doi.org/10.5281/zenodo.25420830
-- v2.0.0 - plan v0.2 results after the author check (this release)
+- v2.0.0 - plan v0.2 results after the author check (this release), doi 10.5281/zenodo.25425396
 - All versions: https://doi.org/10.5281/zenodo.25094580
 
 ## Run
