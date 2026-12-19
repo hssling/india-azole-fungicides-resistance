@@ -1,8 +1,11 @@
 panel,document,years,fungi,antifungal_medicines,aspergillus_or_fungicides,target_gene,non_patient_sampling
 A,AMRSN annual reports,2017-2025,9/9 (2017-2025),Candida azoles 9/9 (2017-2025),Aspergillus azoles 8/9 (2017-2025),A. fumigatus cyp51 (1 isolate); Candida ERG11,hospital environment
 A,NARS-Net annual reports,2017-2025,2/9 (2024-2025),Candida azoles 2/9 (2024-2025),Aspergillus azoles 0/9,none,none
+A,INFAAR analytical report (animal and fisheries network),2019-2022,"no (bacteria only: E. coli, S. aureus, Aeromonas, Vibrio)",no,no,–,farmed animals and fish
 B,India (national): National Action Plan on Antimicrobial Resistance 2017-2021,2017,no,no,no,–,–
 B,India (national): National Action Plan on AMR 2025-2029 (NAP-AMR 2.0),2025,yes,yes,no,–,–
 B,Kerala: Kerala Antimicrobial Resistance Strategic Action Plan (KARSAP),2018,no,no,no,–,–
 B,Madhya Pradesh: State Action Plan for Containment of Antimicrobial Resistance (SAPCAR-MP),2019,yes,no,no,–,–
-B,Delhi: State Action Plan to Combat Antimicrobial Resistance in Delhi (SAP-CARD),2020,no,no,yes,–,–
+B,Delhi: State Action Plan to Combat Antimicrobial Resistance in Delhi (SAP-CARD),2020,no,no,term only,–,–
+C,Rajasthan: Rajasthan Action Plan for Containment of Antimicrobial Resistance (RAPCAR),2024,no,yes,no,–,–
+C,Madhya Pradesh: Madhya Pradesh State Action Plan on Antimicrobial Resistance 2.0 (2026-2030),2026,yes,yes,no,–,–

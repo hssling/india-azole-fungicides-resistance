@@ -16,7 +16,7 @@ from caz.states import norm_state, rank_agreement, state_ranking, unmatched_crop
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs"
-STUDY23 = ROOT.parent / "india-human-amr-networks-harmonisation" / "data"
+STUDY23 = ROOT / "data" / "study23"  # copies of study 23 site lists, hashes in MANIFEST.csv
 # City -> State for 2025 AMRSN site rows whose State the report does not print (geography, not data).
 CITY_STATE = {"Bhopal": "Madhya Pradesh", "Bhubaneswar": "Odisha", "Chandigarh": "Chandigarh", "Chennai": "Tamil Nadu",
               "Delhi": "Delhi", "New Delhi": "Delhi", "Faridabad": "Haryana", "Gorakhpur": "Uttar Pradesh",

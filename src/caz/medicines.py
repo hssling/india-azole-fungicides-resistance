@@ -31,3 +31,24 @@ def settle(r1, r2):
                            settled_by="rule: no supported entry")
         out.append(row)
     return pd.DataFrame(out)
+
+
+FPPL_QUOTE = ("higher MICs to fluconazole compared with other azoles, including isavuconazole, itraconazole, posaconazole "
+              "and voriconazole")
+
+
+def apply_corrections(settled, corrections):
+    """Author-check corrections applied after the two readers' settlement; each changed row is labelled."""
+    out = settled.copy()
+    for _, c in corrections.iterrows():
+        idx = out.index[(out.list_id == c.list_id) & (out.medicine == c.medicine)]
+        if len(idx) != 1:
+            raise ValueError(f"correction does not match one row: {c.list_id} {c.medicine}")
+        i = idx[0]
+        out.at[i, c.field] = c.value
+        if c.field == "listed" and c.list_id == "who_fppl_2022" and c.value == "yes":
+            out.at[i, "section"] = "C. gattii profile"
+            out.at[i, "page"] = "pdf 40 (printed 30)"
+            out.at[i, "quote"] = FPPL_QUOTE
+        out.at[i, "settled_by"] = "author correction 2026-12-19 (" + out.at[i, "settled_by"] + ")"
+    return out

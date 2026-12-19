@@ -32,10 +32,25 @@ def test_table3_is_non_present_rows():
 
 def test_table2_has_networks_and_plans():
     t2 = pd.read_csv(OUT / "table2_surveillance_plans.csv", dtype=str)
-    assert set(t2.panel) == {"A", "B"}
-    assert (t2.panel == "B").sum() == 5
+    assert set(t2.panel) == {"A", "B", "C"}
+    assert (t2.panel == "B").sum() == 5 and (t2.panel == "C").sum() == 2
+    assert t2.document.str.contains("INFAAR").any()
+    delhi = t2[t2.document.str.startswith("Delhi")].iloc[0]
+    assert delhi.aspergillus_or_fungicides == "term only"
 
 
 def test_no_nan_text():
     for f in ("table1_register_use.csv", "table2_surveillance_plans.csv", "table3_governance.csv"):
         assert "nan" not in (OUT / f).read_text(encoding="utf-8").lower().replace("nanoparticle", ""), f
+
+
+def test_table1_total_has_no_summed_consumption_and_rows_counted():
+    t1 = pd.read_csv(OUT / "table1_register_use.csv", dtype=str).fillna("")
+    tot = t1[t1.azole == "Total"].iloc[0]
+    for c in ("use_2021_22_all", "use_2024_25_all", "use_2021_22_single", "use_2024_25_single"):
+        assert tot[c] == "–", c  # sums across azoles double count two-azole mixtures
+    ch = pd.read_csv(OUT / "t_change.csv").set_index("azole")
+    body = t1[t1.azole != "Total"].set_index("azole")
+    for a in ch.index:
+        assert int(body.loc[a, "rows_matched_all"]) == ch.loc[a, "rows_matched"]
+        assert int(body.loc[a, "rows_unmatched_all"]) == ch.loc[a, "rows_unmatched"]

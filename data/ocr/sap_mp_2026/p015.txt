@@ -1,0 +1,53 @@
+3. Problem Statement of AMR in the state of Madhya Pradesh
+
+The State of Madhya Pradesh has an area of 308,252 Km2, a population density of 236 persons
+per Km?, 72% being rural, and more than one-third of the total area is covered by forest areas
+of Satpura and Vindhyanchal ranges (9) (India State of forest report, 2019). The state of MP has
+unique challenges for containment of AMR because of high infectious disease burdens,
+predominant rural pollution (more than 20% being tribal communities), lower literacy rate of
+about 70%, higher practice of alternative medicine and distinctive animal-human disease
+dynamics in view of large jungle and agricultural land.
+
+There has been high-quality research to identify the burden of AMR in the state of Madhya
+Pradesh by various institutes and departments.
+
+An observational study conducted in 2023 by Quality Assurance Unit of NHM, Govt. of
+Madhya Pradesh in collaboration with AIIMS Bhopal in 10 secondary care centres in the
+state of Madhya Pradesh on AMR pattern in community acquired pneumonia showed third-
+generation cephalosporin resistance in 84.6% of E. coliand 81.1% of K. pneumoniae isolates.
+Carbapenem resistance was also seen inAcinetobacterspp (79.1%), E. Coli (45.6%), K.
+pneumoniae (37.2%) and P aeruginosa (35.7%). Among the gram-positive isolates, 51.7% of
+Staphylococcus aureus, was MRSA (10). While working on urinary pathogen the same group
+reported 34 generation cephalosporin resistance 76.2% in E. coliand 71.6% in K. pneumonia.
+Carbapenem resistance was reported inP aeruginosa (61.8%), Acinetobacter spp (52.2%),
+Enterobacter spp. (50%), K. pneumoniae (35.4%) and E. coli (22.6%). Colistin resistance was
+observed in Enterobacter spp. (15.0%), Acinetobacter spp (9.1%), K. pneumoniae (7.6%), E.
+Coli (6.9%) and P aeruginosa (4.9%). Among the gram-positive isolates, 47.5% of Staphylococcus
+aureus were Methicillin resistant and 3.7% were resistance to vancomycin. (11)
+
+The Madhya Pradesh State AMR Surveillance (MPSAR) Network was established with
+support from NCDC, New Delhi, in March 2024 for state-wide AMR surveillance and Laboratory
+strengthening in human health. GMC Bhopal is the state nodal centre with 24 other participating
+institutes. Recent data from MPSAR (unpublished) showed Carbapenem resistance in 37% of
+E. coli isolates, 51.9% of Klebsiella isolates, 37.7% of Pseudomonas isolates and 78.4% of
+Acinetobacter isolates. Among the Gram-positive organisms, 62.8% of Staphylococcus
+aureus were MRSA.
+
+A study conducted by the Quality Assurance Unit of NHM, Madhya Pradesh (2023) reported
+that, out of the 52 districts of Madhya Pradesh, none of the district hospitals (DH) had trained
+MD Microbiologists and only 2 districts had some form of microbiology laboratory where
+reporting was done by MD Pathology or MSC Microbiology. Of the 864 patients surveyed across
+10 facilities (private nursing home = 8, Govt. DH = 2), overall antibiotic use was high (78.9%).
+Most of the antibiotic usage was empirical, with an extremely low bacterial culture rate (21.9%).
+
+9 Government of India. (2020). Population projections for India and States, 2011-2036.
+
+10 Karuna, T,, Gupta, A., Vyas, A., Kumar, S., Sampath, A., Goel, P, et al. (2023). Antimicrobial resistance trends in community-acquired
+pneumonia at secondary care centres in Central India: Time to develop community antimicrobial stewardship program. Infectious
+Diseases Diagnosis and Treatment.
+
+11 Vyas, A. Karuna, T., Kumar, S., Gupta, A., Sampath, A. Goel, P, et al. (2023). Antimicrobial resistance trends in urinary tract
+infection at secondary care centres in Central India: Carbapenem resistance crossing 20% in community. Infectious Diseases
+Diagnosis and Treatment.
+
+MP-SAP-AMR 2.0 (2026-2030) | Page 7 of 48

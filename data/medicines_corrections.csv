@@ -1,0 +1,10 @@
+list_id,medicine,field,value,reason
+who_fppl_2022,fluconazole,listed,yes,"Author check 19 Dec 2026: the C. gattii profile names five azoles together; both readers had read only the A. fumigatus profile (shared error). A textual mention in a pathogen profile, not an essential-medicine listing."
+who_fppl_2022,isavuconazole,listed,yes,"Author check 19 Dec 2026: as fluconazole"
+who_fppl_2022,itraconazole,listed,yes,"Author check 19 Dec 2026: as fluconazole"
+who_fppl_2022,posaconazole,listed,yes,"Author check 19 Dec 2026: as fluconazole"
+who_fppl_2022,voriconazole,listed,yes,"Author check 19 Dec 2026: as fluconazole"
+nlem_2022,itraconazole,quote,"6.5.5 Itraconazole S,T Capsule 100 mg","Author check: reader 2's contiguous passage (reader 1's skipped intervening formulations)"
+who_eml_24,fluconazole,quote,fluconazole Capsule: 50 mg.,"Author check: reader 2's contiguous passage"
+who_eml_24,itraconazole,quote,itraconazole* Capsule: 100 mg.,"Author check: reader 2's contiguous passage"
+who_eml_24,voriconazole,quote,voriconazole* Tablet: 50 mg; 200 mg,"Author check: reader 2's contiguous passage"

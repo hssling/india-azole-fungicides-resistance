@@ -101,3 +101,26 @@ def test_g1_matches_medicines_output():
     m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("").set_index("item")
     assert all(x in m.loc["g1", "india_now"] for x in missing)
     assert m.loc["g1", "gap"] == ("present" if not missing else "partial")
+
+
+def test_matrix_totals_after_author_check():
+    m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
+    assert m.gap.value_counts().to_dict() == {"partial": 9, "absent": 4, "not found in the documents examined": 3,
+                                              "present": 1}
+    assert m.set_index("item").loc["e2", "gap"] == "not found in the documents examined"
+    ac = pd.read_csv(ROOT / "data/governance_author_check.csv", dtype=str)
+    assert list(ac.item) == list(ITEMS)
+
+
+def test_b3_year_values_match_source():
+    x = pd.read_excel(ROOT / "data_raw/dppqs_pesticidewise_consumption_2021-26.xlsx", header=None)
+    row = x[x[1].astype(str).str.strip() == "Hexaconazole+Zineb"].iloc[0]
+    vals = [None if pd.isna(v) else float(v) for v in row[3:8]]
+    assert vals == [106.95, None, 11.34, 0.0, 0.0]
+    m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).set_index("item")
+    assert "106.95 t, blank, 11.34 t, 0 t and 0 t" in m.loc["b3", "india_now"]
+
+
+def test_no_legal_residue_limit_wording_gone():
+    m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
+    assert not m.apply(lambda c: c.str.contains("no legal residue limit|have no MRL", case=False)).any().any()

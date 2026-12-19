@@ -34,3 +34,20 @@ def test_disagreements_are_settled():
     assert agree.settled_by.item() == "agree"
     none = settle(pd.DataFrame([_row("yes", "fluconazole")]), pd.DataFrame([_row("no", "")]))
     assert none.listed.item() == "not found in the documents examined"
+
+
+FPPL_NAMED = {"fluconazole", "isavuconazole", "itraconazole", "posaconazole", "voriconazole"}
+
+
+def test_fppl_names_five_azoles_after_author_correction():
+    t = pd.read_csv(ROOT / "outputs/t_medicines.csv", dtype=str).fillna("")
+    f = t[t.list_id == "who_fppl_2022"]
+    assert set(f[f.listed == "yes"].medicine) == FPPL_NAMED
+    assert (f[f.listed == "yes"].page == "pdf 40 (printed 30)").all()
+    assert f[f.listed == "yes"].settled_by.str.startswith("author correction").all()
+
+
+def test_corrected_quotes_are_contiguous_reader2_passages():
+    t = pd.read_csv(ROOT / "outputs/t_medicines.csv", dtype=str).fillna("").set_index(["list_id", "medicine"])
+    assert t.loc[("who_eml_24", "voriconazole"), "quote"] == "voriconazole* Tablet: 50 mg; 200 mg"
+    assert t.loc[("nlem_2022", "itraconazole"), "quote"] == "6.5.5 Itraconazole S,T Capsule 100 mg"

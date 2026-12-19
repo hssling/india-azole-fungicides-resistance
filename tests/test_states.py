@@ -64,3 +64,14 @@ def test_andaman_short_name_normalised():
     from caz.states import norm_state
     assert norm_state("Andaman and Nicobar") == norm_state("Andaman and Nicobar Islands")
     assert norm_state("A & N Islands") == norm_state("Andaman and Nicobar Islands")
+
+
+def test_site_files_are_local_copies_with_manifest():
+    import hashlib
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    man = pd.read_csv(root / "data/study23/MANIFEST.csv")
+    for f, h in zip(man.file, man.sha256):
+        assert hashlib.sha256((root / "data/study23" / f).read_bytes()).hexdigest() == h
+    src = (root / "src/07_states.py").read_text(encoding="utf-8")
+    assert "india-human-amr-networks-harmonisation" not in src

@@ -2,21 +2,21 @@ list_id,medicine,listed,section,page,quote,settled_by
 nlem_2022,clotrimazole,yes,6.5 Antifungal Medicines,pdf 28 (printed 27),"6.5.2 Clotrimazole* P,S,T Pessary 100 mg",agree
 nlem_2022,fluconazole,yes,6.5 Antifungal Medicines,pdf 28 (printed 27),"6.5.3 Fluconazole P,S,T Tablet 50 mg",agree
 nlem_2022,isavuconazole,no,,,,agree
-nlem_2022,itraconazole,yes,6.5 Antifungal Medicines,pdf 28 (printed 27),"6.5.5 Itraconazole S,T Capsule 200 mg",agree
+nlem_2022,itraconazole,yes,6.5 Antifungal Medicines,pdf 28 (printed 27),"6.5.5 Itraconazole S,T Capsule 100 mg",author correction 2026-12-19 (agree)
 nlem_2022,ketoconazole,no,,,,agree
 nlem_2022,posaconazole,no,,,,agree
 nlem_2022,voriconazole,no,,,,agree
 who_eml_24,clotrimazole,yes,6.3 Antifungal medicines,pdf 24 (printed 19),clotrimazole Vaginal cream: 1%; 10%. Vaginal tablet: 100 mg; 500 mg.,agree
-who_eml_24,fluconazole,yes,6.3 Antifungal medicines,pdf 24 (printed 19),fluconazole Injection: 2 mg/mL in vial.,agree
+who_eml_24,fluconazole,yes,6.3 Antifungal medicines,pdf 24 (printed 19),fluconazole Capsule: 50 mg.,author correction 2026-12-19 (agree)
 who_eml_24,isavuconazole,no,,,,agree
-who_eml_24,itraconazole,yes,6.3 Antifungal medicines,pdf 25 (printed 20),"itraconazole* Oral liquid: 10 mg/mL. *For treatment of chronic pulmonary aspergillosis, histoplasmosis, sporotrichosis, paracoccidiodomycosis, mycoses caused by T. marneffei and chromoblastomycosis",agree
+who_eml_24,itraconazole,yes,6.3 Antifungal medicines,pdf 25 (printed 20),itraconazole* Capsule: 100 mg.,author correction 2026-12-19 (agree)
 who_eml_24,ketoconazole,no,,,,agree
 who_eml_24,posaconazole,no,,,,agree
-who_eml_24,voriconazole,yes,6.3 Antifungal medicines,pdf 25 (printed 20),voriconazole* Powder for injection: 200 mg in vial ... *For treatment of chronic pulmonary aspergillosis and acute invasive aspergillosis.,agree
+who_eml_24,voriconazole,yes,6.3 Antifungal medicines,pdf 25 (printed 20),voriconazole* Tablet: 50 mg; 200 mg,author correction 2026-12-19 (agree)
 who_fppl_2022,clotrimazole,no,,,,agree
-who_fppl_2022,fluconazole,no,,,,agree
-who_fppl_2022,isavuconazole,no,,,,agree
-who_fppl_2022,itraconazole,no,,,,agree
+who_fppl_2022,fluconazole,yes,C. gattii profile,pdf 40 (printed 30),"higher MICs to fluconazole compared with other azoles, including isavuconazole, itraconazole, posaconazole and voriconazole",author correction 2026-12-19 (agree)
+who_fppl_2022,isavuconazole,yes,C. gattii profile,pdf 40 (printed 30),"higher MICs to fluconazole compared with other azoles, including isavuconazole, itraconazole, posaconazole and voriconazole",author correction 2026-12-19 (agree)
+who_fppl_2022,itraconazole,yes,C. gattii profile,pdf 40 (printed 30),"higher MICs to fluconazole compared with other azoles, including isavuconazole, itraconazole, posaconazole and voriconazole",author correction 2026-12-19 (agree)
 who_fppl_2022,ketoconazole,no,,,,agree
-who_fppl_2022,posaconazole,no,,,,agree
-who_fppl_2022,voriconazole,no,,,,agree
+who_fppl_2022,posaconazole,yes,C. gattii profile,pdf 40 (printed 30),"higher MICs to fluconazole compared with other azoles, including isavuconazole, itraconazole, posaconazole and voriconazole",author correction 2026-12-19 (agree)
+who_fppl_2022,voriconazole,yes,C. gattii profile,pdf 40 (printed 30),"higher MICs to fluconazole compared with other azoles, including isavuconazole, itraconazole, posaconazole and voriconazole",author correction 2026-12-19 (agree)

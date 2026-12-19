@@ -1,0 +1,61 @@
+2. Introduction
+
+Organisms such as bacteria, viruses, fungi, parasites, etc., which require a microscope to be seen,
+are called microorganisms. The substances that kill these microorganisms like antibiotic,
+antifungal, antiviral, antiparasitic are called as antimicrobials. Antimicrobials are used to treat
+infections in humans, animals and agriculture. Injudicious and indiscriminate use of these
+antimicrobials has led to ineffective killing of microorganisms, called as antimicrobial
+resistance (AMR). With the emergence of AMR, standard treatments become ineffective, and
+infections persist longer with significantly increased mortality and morbidity.
+
+As per Global Antibiotic Resistance Surveillance Report 2025 by World Health Organization
+(WHO), the emergence and spread of AMR has become a major global public health challenge.
+(1) AMR in human health results in prolonged hospital stays, increased healthcare costs,
+treatment failures and higher mortality. In addition to human health, AMR affects animal health,
+food safety, agriculture and environmental health, thereby posing serious threats to health
+systems, economies and sustainable development goals (SDG) by United Nations. (2)
+
+World Health Organization (WHO) has identified AMR as one of the top ten public health threats
+for humanity. (3) The increasing overuse and misuse of antimicrobials across various sectors,
+along with poor infection prevention practices, have augmented the burden of AMR manyfold.
+Although the menace of AMR is a global challenge, developing countries like India have been
+disproportionately affected. Recognising the interconnected nature of human, animal and
+environmental health, the global response to AMR has increasingly adopted the “One Health”
+approach. (4) In support of the multisectoral “One Health’ approach, WHO has developed the
+Global Action Plan on AMR (GAP-AMR) initially in 2015 and updated in 2025 to help the
+signatory countries to develop their National Action Plan. (5)
+
+Acknowledging the problem of AMR, Government of India has taken a series of initiatives, which
+include constitution of a National Task Force on AMR Containment in 2010, development of the
+National policy on AMR containment in 2011, the National Programme on AMR Containment in
+2013 which culminated as National action plan on AMR (NAP-AMR) in 2017. (6) However,
+implementation of NAP-AMR 2017 was limited due to various reasons like absence of
+dedicated National coordinating unit for NAP AMR, limited ownership by non-human health
+sectors and COVID 19 pandemic. (7) The NAP-AMR 2.0 (2025-2029) has been developed under
+the guidance and supervision of NITI Aayog, keeping in view the key challenges in implementing
+NAP-AMR 1.0. The updated NAP-AMR 2.0 envisages sustainable sectoral ownership, including
+budgeted action plans from key ministries/departments/organisations with defined goals and
+timelines.
+
+Following the national initiative, Government of Madhya Pradesh committed to address the
+issue of AMR in the state. A two-day workshop on AMR was organised by the Directorate of
+Health Services, Madhya Pradesh, at Bhopal on 13 November 2017. The theme for the
+
+1 World Health Organization. (2025). Global antibiotic resistance surveillance report 2025.
+
+2 World Health Organization. (n.d.). Sustainable Development Goals (SDGs) AMR indicator. Retrieved May 21, 2026,
+
+3 World Health Organization. (2021). 10 global health issues to track in 2021.
+
+4 Quadripartite Joint Secretariat for Antimicrobial Resistance. (n.d.). Updating the Global Action Plan on AMR. Retrieved May 21,
+2026
+
+5 World Health Organization. (2024). UN General Assembly High-Level Meeting on antimicrobial resistance 2024.
+
+6 National Centre for Disease Control. (n.d.). Antimicrobial resistance. Ministry of Health and Family Welfare, Government of India.
+Retrieved May 21, 2026.
+
+7 National Centre for Disease Control. (n.d.). Antimicrobial resistance. Ministry of Health and Family Welfare, Government of India.
+Retrieved May 21, 2026.
+
+MP-SAP-AMR 2.0 (2026-2030) | Page 5 of 48

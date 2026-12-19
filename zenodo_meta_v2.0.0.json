@@ -1,0 +1,52 @@
+{
+ "title": "Azole fungicides on Indian crops and the One Health governance of medical antifungals: code, extracted data, governance matrix and deviations log",
+ "upload_type": "software",
+ "version": "2.0.0",
+ "publication_date": "2026-12-19",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "antifungal resistance",
+  "azole fungicides",
+  "Aspergillus fumigatus",
+  "One Health",
+  "health policy",
+  "governance",
+  "essential medicines",
+  "India"
+ ],
+ "description": "<p>Version 2.0.0 holds the results of analysis plan v0.2 (registered as v1.1.0, doi 10.5281/zenodo.25420830): Q6 which azole antifungal medicines are on India's National List of Essential Medicines 2022 and the WHO Model List (24th); Q7 a registration-weighted State ranking of crop area for prioritising environmental sampling (it largely follows total cropped area, rho 0.99); Q8 a 17-item governance-gap matrix across seven stages from fungicide registration to the protection of medical antifungals, each item with a verbatim quote and page, a benchmark, a gap code, a responsible body named only where a document gives it the remit, an action and a time horizon. Two blind readers, an action review and a single author check (DEV-7) are recorded; a dated update codes two State plans and an INFAAR report obtained at the author check. v1 register, use and surveillance results are unchanged.</p><p>Code: MIT licence; derived tables and extractions: CC BY 4.0. Source documents are not redistributed; addresses and SHA-256 hashes are in data/source_register.csv.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-azole-fungicides-resistance/tree/v2.0.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25420830",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25091533",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25023445",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}

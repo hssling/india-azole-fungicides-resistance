@@ -1,29 +1,54 @@
-# Azole fungicides registered and used on Indian crops, and what fungal surveillance does not test: a national register analysis
+# Azole fungicides on Indian crops and the One Health governance of medical antifungals
 
-Code and derived outputs for a study by Siddalingaiah H S.
+Code, extracted data and derived outputs for a study by Siddalingaiah H S: which azole fungicides India registers and uses, which azole medicines are at stake, where environmental sampling could start, and a stage-by-stage governance-gap matrix from fungicide registration to antifungal-resistance surveillance, with the responsible body for each gap.
 
-**Status:** release v1.0.0 holds the register tables, the national use figures, the surveillance audit and the deviations log. It follows Analysis Plan v1.0, registered as v0.1.0 before the systematic searches. The registered systematic search of Indian resistance studies was stopped before completion and no result from it is reported; this and every other departure is in `docs/DEVIATIONS.md`. Source documents are recorded in `data/source_register.csv`; none is redistributed.
+**Status:** release v2.0.0 holds the analyses of plan v0.2 (Q6 medicines at stake, Q7 State ranking, Q8 governance matrix) with the single author check applied (DEV-7), together with the unchanged v1 register, use and surveillance results. Every departure from the plans is in `docs/DEVIATIONS.md`.
 
-Analysis plan v1.0, registered 11 December 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25094581 (v0.1.0). Release v1.0.0 (tables, surveillance audit, deviations log): https://doi.org/10.5281/zenodo.25100885. Plan v0.2 (One Health policy extension, DEV-6), registered 19 December 2026 before any new extraction: release v1.1.0, https://doi.org/10.5281/zenodo.25420830. All versions: https://doi.org/10.5281/zenodo.25094580.
+## Versions
 
-## Data
+- v0.1.0 - analysis plan v1.0, registered 11 Dec 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25094581
+- v1.0.0 - register tables, national use, surveillance audit, deviations log: https://doi.org/10.5281/zenodo.25100885
+- v1.1.0 - plan v0.2 (One Health governance extension, DEV-6), registered 19 Dec 2026 before any new extraction: https://doi.org/10.5281/zenodo.25420830
+- v2.0.0 - plan v0.2 results after the author check (this release)
+- All versions: https://doi.org/10.5281/zenodo.25094580
 
-CIB&RC lists of registered pesticide uses (study 24 census, Zenodo 10.5281/zenodo.25091533), DPPQS pesticide-wise consumption and import tables, ICMR and NCDC antimicrobial resistance reports, and published studies of antifungal resistance (published documents). Unit-level survey files are not redistributed; obtain them from the original provider.
-Only code and aggregate outputs are kept here.
+## Run
+
+Python 3 with pandas, openpyxl, PyMuPDF (fitz), matplotlib, scipy and pytest. Raw documents are not redistributed: download each into `data_raw/` from the address in `data/source_register.csv` (file names and SHA-256 hashes there). The 2025 AMRSN and NARS-Net reports are read from the study 23 archive (hssling/india-human-amr-networks-harmonisation, doi 10.5281/zenodo.25023445); set `CAZ_STUDY23_DIR` if that repository is not beside this one. Study 23 site lists are copied into `data/study23/` with hashes.
+
+```
+PYTHONPATH=src python src/02_register_tables.py   # v1 register and use tables
+PYTHONPATH=src python src/04_figures.py           # v1 figures
+PYTHONPATH=src python src/06_medicines.py         # Q6 medicines at stake (two readers + author corrections)
+PYTHONPATH=src python src/07_states.py            # Q7 State ranking (Land Use Statistics 2023-24, Table 10)
+PYTHONPATH=src python src/08_governance.py        # Q8 matrix: every quote checked verbatim against its page
+PYTHONPATH=src python src/09_policy_tables.py     # paper tables
+python -m pytest -q
+```
+
+`src/01_register_sources.py` (v1 register builder) is superseded: since v1.1.0 `data/source_register.csv` is maintained by hand with a `layer` column. `src/03_search.py` and `src/05_ta_batches.py` belong to the systematic search stopped under DEV-3.
+
+## Checking record
+
+- Second readers (AI models, blind): `data/medicines_reader2.csv`, `data/governance_reader2.csv`, `data/plan_update_2026-12-19.csv` (column reader2).
+- Action review: `data/governance_review.md`.
+- Author check: `docs/AUTHOR_HOLD_v2.md`, `docs/AUTHOR_REVIEW_2026-12-19.md`, `data/governance_author_check.csv`, `data/medicines_corrections.csv`.
+- Plan adherence: `docs/PLAN_ADHERENCE_v02.md`.
 
 ## Layout
 
 | Folder | Content |
 |---|---|
-| `docs/` | Analysis plan and data notes |
-| `src/` | Analysis code |
-| `outputs/` | Aggregate results tables (no unit-level data) |
+| `docs/` | Analysis plans, deviations log, adherence check, author check |
+| `src/` | Analysis code (`src/caz/` package) |
+| `data/` | Extractions, readers' coding, source register; `data/ocr/` OCR text of scanned State plans used for quote checks |
+| `outputs/` | Aggregate results tables and figures |
 | `tests/` | Checks of the data build and of the results |
 
 ## Licence
 
-Code: MIT (`LICENSE`). Derived aggregate outputs: CC BY 4.0 (`LICENSE-DATA`).
+Code: MIT (`LICENSE`). Derived outputs and extractions: CC BY 4.0 (`LICENSE-DATA`). The OCR text in `data/ocr/` reproduces published government action plans (Madhya Pradesh 2019 and 2026-2030, Rajasthan 2024 pages without a text layer) solely so that quoted passages can be verified; the documents remain the property of their publishers.
 
 ## Citation
 
-See `CITATION.cff`. The DOI is added at the first release.
+See `CITATION.cff`.

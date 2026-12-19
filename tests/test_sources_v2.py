@@ -34,4 +34,4 @@ def test_required_layers_present():
 
 def test_documents_not_obtained_are_listed():
     miss = pd.read_csv(ROOT / "data" / "sources_not_obtained.csv", dtype=str)
-    assert list(miss.columns) == ["what", "where_searched", "date"]
+    assert list(miss.columns) == ["what", "where_searched", "date", "status"]

@@ -21,10 +21,16 @@ def table1():
     for col, src, field in [("use_2021_22_all", ch, "first_t"), ("use_2024_25_all", ch, "last_t"),
                             ("use_2021_22_single", cs, "first_t"), ("use_2024_25_single", cs, "last_t")]:
         t[col] = t.azole.map(src[field]) if field in src else None
+    # 'All' = matched rows (a value in both 2021-22 and 2024-25) naming the azole; 'Single' = matched rows naming only it
+    for col, src, field in [("rows_matched_all", ch, "rows_matched"), ("rows_unmatched_all", ch, "rows_unmatched"),
+                            ("rows_matched_single", cs, "rows_matched"), ("rows_unmatched_single", cs, "rows_unmatched")]:
+        t[col] = t.azole.map(src[field]).map(lambda v: DASH if pd.isna(v) else str(int(v)))
     num = ["products", "crops", "food_uses", "food_uses_without_mrl"]
     tot = {"azole": "Total", "class": "", "routes": "", **{c: int(t[c].sum()) for c in num}}
     for c in ["use_2021_22_all", "use_2024_25_all", "use_2021_22_single", "use_2024_25_single"]:
-        tot[c] = t[c].sum(min_count=1)
+        tot[c] = None  # a sum across azoles counts two-azole mixtures twice, so no total is given
+    for c in ["rows_matched_all", "rows_unmatched_all", "rows_matched_single", "rows_unmatched_single"]:
+        tot[c] = DASH
     claims = pd.read_csv(OUT / "t_register_claims.csv", dtype=str).fillna("")
     # products with two azoles and crops with several azoles appear in more than one row: totals count distinct ones
     tot["products"] = claims.product_key.nunique()
@@ -52,12 +58,17 @@ def table2():
                          aspergillus_or_fungicides=f"Aspergillus azoles {years(sub, 'aspergillus_azoles')}",
                          target_gene="; ".join(genes) or "none",
                          non_patient_sampling="; ".join(sorted(set(sub.non_patient_sampling) - {"none"})) or "none"))
+    rows.append(dict(panel="A", document="INFAAR analytical report (animal and fisheries network)", years="2019-2022",
+                     fungi="no (bacteria only: E. coli, S. aureus, Aeromonas, Vibrio)", antifungal_medicines="no",
+                     aspergillus_or_fungicides="no", target_gene=DASH, non_patient_sampling="farmed animals and fish"))
     p = pd.read_csv(ROOT / "data/state_plans_audit.csv", dtype=str).fillna("")
-    for _, r in p.iterrows():
-        rows.append(dict(panel="B", document=f"{r.state}: {r.plan_title}", years=r.year, fungi=r.mentions_fungi,
-                         antifungal_medicines=r.mentions_antifungals,
-                         aspergillus_or_fungicides=r.mentions_agri_fungicides, target_gene=DASH,
-                         non_patient_sampling=DASH))
+    u = pd.read_csv(ROOT / "data/plan_update_2026-12-19.csv", dtype=str).fillna("")
+    for panel, src in (("B", p), ("C", u)):  # C = dated update obtained at the author check (DEV-7)
+        for _, r in src.iterrows():
+            rows.append(dict(panel=panel, document=f"{r.state}: {r.plan_title}", years=r.year, fungi=r.mentions_fungi,
+                             antifungal_medicines=r.mentions_antifungals,
+                             aspergillus_or_fungicides=r.mentions_agri_fungicides, target_gene=DASH,
+                             non_patient_sampling=DASH))
     t = pd.DataFrame(rows)
     t.to_csv(OUT / "table2_surveillance_plans.csv", index=False)
     return t

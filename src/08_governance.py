@@ -4,6 +4,7 @@ Every quote is checked verbatim (whitespace-normalised) against the cited page o
 Run: PYTHONPATH=src python src/08_governance.py
 """
 import csv
+import os
 import re
 from pathlib import Path
 
@@ -15,10 +16,10 @@ from caz.governance import COLUMNS, NO_BODY, eml_not_on_nlem, unsettled, validat
 ROOT = Path(__file__).resolve().parents[1]
 REG = pd.read_csv(ROOT / "data/source_register.csv")
 FILES = dict(zip(REG.source_id, REG.file))
-FILES.update({  # study 23 archive copies, read locally
-    "amrsn2025": "../india-human-amr-networks-harmonisation/data_raw/sources/amrsn2025.pdf",
-    "narsnet2025": "../india-human-amr-networks-harmonisation/data_raw/sources/narsnet2025.pdf",
-})
+# The 2025 AMRSN and NARS-Net reports are read from the study 23 archive (addresses and hashes in its register and in
+# data/source_register.csv). Set CAZ_STUDY23_DIR to that repository's folder if it is not beside this one.
+STUDY23_DIR = Path(os.environ.get("CAZ_STUDY23_DIR", ROOT.parent / "india-human-amr-networks-harmonisation"))
+FILES.update({k: STUDY23_DIR / "data_raw" / "sources" / f"{k}.pdf" for k in ("amrsn2025", "narsnet2025")})
 
 
 def norm(s):
@@ -28,7 +29,11 @@ def norm(s):
 def page_text(sid, pdf_page):
     if sid == "sap_mp_2019":  # scanned plan: quotes are checked against the committed OCR text
         return norm((ROOT / f"data/ocr/sap_mp_2019/p{pdf_page:03d}.txt").read_text(encoding="utf-8"))
-    return norm(fitz.open(ROOT / FILES[sid])[pdf_page - 1].get_text())
+    path = ROOT / FILES[sid]
+    if not path.exists():
+        raise SystemExit(f"{sid}: {path} not found; download it from the address in data/source_register.csv "
+                         "(for amrsn2025/narsnet2025 set CAZ_STUDY23_DIR)")
+    return norm(fitz.open(path)[pdf_page - 1].get_text())
 
 
 C = "cibrc_guidelines"; N17 = "nap_amr_2017"; N25 = "nap_amr_2025"
@@ -212,6 +217,98 @@ REVIEW = {
         9: "Consider adding voriconazole at the next NLEM review."},
 }
 for _it, _ch in REVIEW.items():
+    _v = list(M[_it])
+    for _k, _val in _ch.items():
+        _v[_k] = _val
+    M[_it] = tuple(_v)
+
+# Author check (19 Dec 2026; docs/AUTHOR_HOLD_v2.md, docs/AUTHOR_REVIEW_2026-12-19.md): applied after the action
+# review. Field indexes: 0 india_now, 1 source_id, 2 page, 3 quote, 6 gap, 7 body, 8 mandate_source, 9 action, 10 horizon
+AP = "Author's proposal: "
+AUTHOR = {
+ "a1": {0: "The registration data requirements examined (CIB&RC guidelines, 2022) cover identity, risks to humans and the "
+           "environment, efficacy and labelling (fungicide efficacy trials need at least 70% control, pdf 21, printed "
+           "586). They contain no requirement concerning resistance or cross-resistance relevant to medical antifungals "
+           "(guidelines read in full; image-only pages by OCR).",
+        9: "Require applicants for azole fungicide registration to assess potential cross-resistance to medical azoles, "
+           "submit available evidence and explain any evidence gaps. The Registration Committee should specify the "
+           "assessment criteria, with advice from the fungal reference laboratory (author's proposal)."},
+ "a2": {0: "No review provision was found in the documents examined, which set data requirements for applications. The "
+           "Insecticides Act 1968 (sections 9(3C) and 27), which gives general powers to vary registration conditions "
+           "and to act on public safety, was outside the documents examined; no explicit antifungal-resistance trigger "
+           "was identified at the author check.",
+        9: AP + "ask the Registration Committee, in consultation with the competent government authorities, ICMR and "
+           "the national fungal AMR reference laboratory, to specify which surveillance findings warrant referral for "
+           "review of an existing azole registration and who decides on action."},
+ "b1": {9: AP + "DPPQS should collect quantities by formulation and strength, distinguish technical material from "
+           "formulated products, and publish tonnes of each azole active ingredient, identifying coverage and "
+           "unresolved quantities."},
+ "b2": {0: "The State table reports total chemical pesticide consumption without an azole-specific breakdown.",
+        9: AP + "DPPQS should publish annual consumption by State or Union Territory and active ingredient, starting "
+           "with azoles, and identify missing returns."},
+ "b3": {0: "Mixture rows mix blank cells and reported zeros: hexaconazole with zineb is 106.95 t, blank, 11.34 t, 0 t "
+           "and 0 t from 2021-22 to 2025-26 (the last year provisional), so a missing value cannot be told from no use.",
+        9: AP + "DPPQS should use consistent mixture identifiers across years, state each ingredient's share, and "
+           "distinguish confirmed zero consumption from missing or unreported values."},
+ "c1": {0: "72 of 133 registered azole-food crop pairs lacked a matching explicit MRL in the census (study 24, register "
+           "date 30 Sep 2026); the regulations apply a default tolerance of 0.01 mg/kg where no MRL has been fixed "
+           "(fssai_ctr_2022, pdf 39). The count establishes neither unsafe food nor a regulatory vacuum.",
+        9: "FSSAI should review the 72 flagged pairs, identify the limit or default provision applicable to each, and "
+           "publish the rationale and evidence needs for setting or revising an explicit MRL."},
+ "d1": {0: "AMRSN reported azole testing of Aspergillus in 8 of 9 years (2018 not reported); the 2025 table covers "
+           "A. fumigatus and A. flavus and gives wild-type percentages, which are not clinical susceptibility "
+           "estimates. Coded present for the existence of testing; breadth and years are assessed under d2 and d3."},
+ "d2": {9: "NCDC should introduce A. fumigatus azole susceptibility surveillance at NARS-Net sites with mycology "
+           "capacity and arrange reference-laboratory confirmation of suspected resistance."},
+ "d3": {0: "The 2025 report sequenced the cyp51 gene of one A. fumigatus isolate; no other year reports target-gene "
+           "testing of A. fumigatus.",
+        9: "AMRSN should assess its capacity for resistance-mechanism surveillance and report annually how many isolates "
+           "met its criteria, how many were assessed and what was found, reporting clinical resistance and non-wild-type "
+           "results separately."},
+ "e1": {0: "Neither network reported sampling farm soil, crops or food in the 18 network-years examined; the national "
+           "plan proposes environmental surveillance pilots across sectors without naming fungi or a fungal lead.",
+        7: NO_BODY, 8: "",
+        9: AP + "ask the National One Health Mission to coordinate inclusion of azole-resistant A. fumigatus in planned "
+           "environmental surveillance with NCDC, ICAR and MoEF&CC, using registration-weighted crop area to help "
+           "prioritise States and identifying eligible sites separately."},
+ "e2": {0: "INFAAR (ICAR) surveilled E. coli, S. aureus, Aeromonas and Vibrio in livestock and fisheries in 2019-2022; "
+           "no document examined shows a national agricultural or animal network collecting or reporting fungal AMR "
+           "data. The national plan refers to network SOPs for veterinary mycology, which do not establish an operating "
+           "network.",
+        1: "infaar_2019_2022", 2: "pdf 11 (printed 1)",
+        3: "Sampling frame and SOPs were framed for the Animal Sciences and Fisheries Sector for the pathogens-E.coli, "
+           "Staphylococcus aureus, Aeromonas and Vibrio.",
+        6: "not found in the documents examined",
+        9: "ICAR should publish INFAAR's current organism list and state whether the network collects and reports "
+           "fungal AMR data."},
+ "f1": {0: "The 2017-2021 plan covers agriculture in general terms; fungi, antifungal medicines and agricultural "
+           "fungicides are not mentioned (read in full, image-only pages by OCR). Historical comparator: excluded from "
+           "actionable counts; its horizon is a coding convention.",
+        9: "No current action. The 2025-2029 plan supersedes this plan. See f2."},
+ "f2": {9: AP + "name agricultural azole fungicides in crop stewardship under the 2025-2029 plan, and ask the Department "
+           "of Agriculture and Farmers Welfare and ICAR to coordinate annual reporting on use-data coverage and "
+           "environmental surveillance participation."},
+ "f3": {9: AP + "at the next revision of Kerala's item 2.22, include fungal resistance across sectors, track antifungal "
+           "medicine use in health care, and record agricultural azole use in crops."},
+ "f4": {0: "Madhya Pradesh's 2019 plan mentions fungi only in the Principal Secretary's introductory message (pdf 11) "
+           "and assigns surveillance of antibiotic use and AMR in crops to the Department of Agriculture (pdf 29); "
+           "antifungals and fungicides are not mentioned (read by OCR). The 2026-2030 plan is reported separately as a "
+           "dated update.",
+        9: AP + "in implementing the current Madhya Pradesh plan, ask the agriculture and health departments to link "
+           "reporting on agricultural azole use with fungal resistance surveillance."},
+ "f5": {0: "Delhi's plan uses 'fungicides' only as a term for antibiotics marketed to farmers (term only, pdf 25, printed "
+           "23), plans an environmental AMR surveillance network and restricts antibiotics in crops; fungi and "
+           "antifungal medicines are not mentioned.",
+        7: NO_BODY, 8: "", 10: "medium",
+        9: AP + "ask Delhi's Environment Department, DPCC and CPCB to assess whether the planned environmental AMR "
+           "network can include azole-resistant A. fumigatus, identify a lead laboratory and cost the expansion."},
+ "g1": {0: "NLEM 2022 contains three of the four study azoles listed in WHO EML section 6.3 (clotrimazole, fluconazole, "
+           "itraconazole; not voriconazole, which WHO lists for invasive and chronic pulmonary aspergillosis). WHO "
+           "section 13.1 lists topical miconazole with D01AC imidazole alternatives, of which topical clotrimazole is on "
+           "NLEM (11.1.1); this is therapeutic coverage, not an exact-name match.",
+        7: "Standing National Committee on Medicines (constituted by MoHFW for the NLEM revision)"},
+}
+for _it, _ch in AUTHOR.items():
     _v = list(M[_it])
     for _k, _val in _ch.items():
         _v[_k] = _val

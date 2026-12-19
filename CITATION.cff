@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
-title: "Azole fungicides registered and used on Indian crops, and what fungal surveillance does not test: a national register analysis"
+title: "Azole fungicides on Indian crops and the One Health governance of medical antifungals: code, extracted data, governance matrix and deviations log"
 type: software
-version: "1.1.0"
+version: "2.0.0"
 date-released: "2026-12-19"
 authors:
   - family-names: "Siddalingaiah"
@@ -27,3 +27,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25100885"
     description: "Version 1.0.0 (tables, surveillance audit, deviations log)"
+  - type: doi
+    value: "10.5281/zenodo.25420830"
+    description: "Version 1.1.0 (analysis plan v0.2)"
