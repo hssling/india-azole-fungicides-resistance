@@ -30,7 +30,7 @@ def use_figure():
     years = sorted(every["year"].unique())
     main = every.groupby("azole")["product_t"].sum().sort_values(ascending=False).head(6).index
     fig, axes = plt.subplots(2, 3, figsize=(6.6, 4.0), sharex=True)
-    series = ((single, BLUE, "Single-azole products", 2), (every, "#9a9890", "All products naming the azole", 1.2))
+    series = ((single, BLUE, "Single-active-ingredient products", 2), (every, "#9a9890", "All products naming the azole", 1.2))
     x = list(range(len(years)))
     for panel, (ax, azole) in enumerate(zip(axes.flat, main)):
         top = 0

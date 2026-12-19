@@ -1,0 +1,52 @@
+{
+ "title": "Azole fungicides on Indian crops and the One Health governance of medical antifungals: code, extracted data, governance matrix and deviations log",
+ "upload_type": "software",
+ "version": "2.1.0",
+ "publication_date": "2026-12-20",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "antifungal resistance",
+  "azole fungicides",
+  "Aspergillus fumigatus",
+  "One Health",
+  "health policy",
+  "governance",
+  "essential medicines",
+  "India"
+ ],
+ "description": "<p>Version 2.1.0 applies an independent pre-submission review (deviation DEV-8) to version 2.0.0 (doi 10.5281/zenodo.25425396), which holds the results of analysis plan v0.2 (registered as v1.1.0, doi 10.5281/zenodo.25420830). Added: two post hoc, exploratory checks (consumption-reporting coverage of the 18 registered azoles against food uses lacking an explicit matching MRL; and a sensitivity analysis of the governance matrix excluding items not found in the documents examined); the documented function, with page and passage, of each named responsible body; the sequence of gap codes per item (reader 1, reader 2, settled, final); a test that every matrix quote is verbatim in its source; wording changes to items a2, d1 and d3; and the NAMS task force report as context. No version 2.0.0 count, code or ranking changed.</p><p>Code: MIT licence; derived tables and extractions: CC BY 4.0. Source documents are not redistributed; addresses and SHA-256 hashes are in data/source_register.csv.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-azole-fungicides-resistance/tree/v2.1.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25425396",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25091533",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25023445",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+group,azoles,food_pairs,no_explicit_mrl,comparable_single_active,members
+comparable rows at both endpoints,8,92,38,7,"difenoconazole, epoxiconazole, flusilazole, hexaconazole, myclobutanil, propiconazole, tebuconazole, triadimefon"
+"listed, no comparable rows",2,11,10,0,"prochloraz, tetraconazole"
+not listed,8,30,24,0,"bitertanol, cyproconazole, flutriafol, ipconazole, mefentrifluconazole, penconazole, triflumizole, triticonazole"
+all registered,18,133,72,7,"bitertanol, cyproconazole, difenoconazole, epoxiconazole, flusilazole, flutriafol, hexaconazole, ipconazole, mefentrifluconazole, myclobutanil, penconazole, prochloraz, propiconazole, tebuconazole, tetraconazole, triadimefon, triflumizole, triticonazole"

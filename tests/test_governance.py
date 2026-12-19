@@ -140,3 +140,30 @@ def test_actionable_counts_exclude_f1():
 def test_amrsn_fallback_path_documented():
     src = (ROOT / "src/08_governance.py").read_text(encoding="utf-8")
     assert 'ROOT / "data_raw" / f"{k}.pdf"' in src
+
+
+def test_code_sequence_shows_e2_final_change():
+    from caz.governance import code_sequence
+    m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
+    r2 = pd.read_csv(ROOT / "data/governance_reader2.csv", dtype=str).fillna("")
+    s = code_sequence(m, r2).set_index("item")
+    assert s.loc["e2", ["reader1", "reader2", "settled", "final"]].tolist() == [
+        "not found in the documents examined", "partial", "partial", "not found in the documents examined"]
+    assert s.loc["d1", ["reader1", "reader2", "settled", "final"]].tolist() == ["present", "partial", "present", "present"]
+    assert s.loc["d2", ["reader1", "reader2", "settled"]].tolist() == ["partial", "absent", "partial"]
+    assert (s["settled"] == s["final"]).sum() == 16
+
+
+def test_mandate_passages_for_every_named_body():
+    mand = pd.read_csv(ROOT / "data/governance_mandates.csv", dtype=str).fillna("")
+    m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
+    named = m[(m["body"] != NO_BODY) & (m["body"] != "")]
+    assert sorted(mand["item"]) == sorted(named["item"]) == ["a1", "c1", "d2", "d3", "e2", "f4", "g1"]
+    assert (mand["mandate_page"].str.match(r"pdf \d+") | mand["mandate_page"].str.startswith("OCR")).all()
+    assert (mand["mandate_passage"].str.len() > 20).all()
+
+
+def test_no_legal_interpretation_of_the_act():
+    m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("").set_index("item")
+    assert "general powers" not in m.loc["a2", "india_now"]
+    assert "d2 and d3" not in m.loc["d1", "india_now"]

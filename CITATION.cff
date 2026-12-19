@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
 title: "Azole fungicides on Indian crops and the One Health governance of medical antifungals: code, extracted data, governance matrix and deviations log"
 type: software
-version: "2.0.0"
-date-released: "2026-12-19"
+version: "2.1.0"
+date-released: "2026-12-20"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
@@ -30,3 +30,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25420830"
     description: "Version 1.1.0 (analysis plan v0.2)"
+  - type: doi
+    value: "10.5281/zenodo.25425396"
+    description: "Version 2.0.0 (plan v0.2 results after the author check)"

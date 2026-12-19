@@ -2,14 +2,15 @@
 
 Code, extracted data and derived outputs for a study by Siddalingaiah H S: which azole fungicides India registers and uses, which azole medicines are at stake, where environmental sampling could start, and a stage-by-stage governance-gap matrix from fungicide registration to antifungal-resistance surveillance, with the responsible body for each gap.
 
-**Status:** release v2.0.0 holds the analyses of plan v0.2 (Q6 medicines at stake, Q7 State ranking, Q8 governance matrix) with the single author check applied (DEV-7), together with the unchanged v1 register, use and surveillance results. Every departure from the plans is in `docs/DEVIATIONS.md`.
+**Status:** release v2.1.0 holds the analyses of plan v0.2 (Q6 medicines at stake, Q7 State ranking, Q8 governance matrix) with the author check applied (DEV-7) and the changes from an independent pre-submission review (DEV-8): two post hoc checks (`src/10_posthoc.py`), the documented function of each named body (`data/governance_mandates.csv`), the sequence of gap codes per item (`data/governance_code_sequence.csv`), a test that every matrix quote is verbatim in its source (`tests/test_quotes.py`) and wording changes to items a2, d1 and d3. No v2.0.0 code, count or ranking changed. Every departure from the plans is in `docs/DEVIATIONS.md`.
 
 ## Versions
 
 - v0.1.0 - analysis plan v1.0, registered 11 Dec 2026 before the systematic searches: https://doi.org/10.5281/zenodo.25094581
 - v1.0.0 - register tables, national use, surveillance audit, deviations log: https://doi.org/10.5281/zenodo.25100885
 - v1.1.0 - plan v0.2 (One Health governance extension, DEV-6), registered 19 Dec 2026 before any new extraction: https://doi.org/10.5281/zenodo.25420830
-- v2.0.0 - plan v0.2 results after the author check (this release), doi 10.5281/zenodo.25425396
+- v2.0.0 - plan v0.2 results after the author check, doi 10.5281/zenodo.25425396
+- v2.1.0 - pre-submission review changes, DEV-8 (this release)
 - All versions: https://doi.org/10.5281/zenodo.25094580
 
 ## Run
@@ -23,6 +24,7 @@ PYTHONPATH=src python src/06_medicines.py         # Q6 medicines at stake (two r
 PYTHONPATH=src python src/07_states.py            # Q7 State ranking (Land Use Statistics 2023-24, Table 10)
 PYTHONPATH=src python src/08_governance.py        # Q8 matrix: every quote checked verbatim against its page
 PYTHONPATH=src python src/09_policy_tables.py     # paper tables
+PYTHONPATH=src python src/10_posthoc.py           # post hoc checks (DEV-8): use-data coverage, sensitivity
 python -m pytest -q
 ```
 
@@ -34,6 +36,7 @@ python -m pytest -q
 - Action review: `data/governance_review.md`.
 - Author check: `docs/AUTHOR_HOLD_v2.md`, `docs/AUTHOR_REVIEW_2026-12-19.md`, `data/governance_author_check.csv`, `data/medicines_corrections.csv`.
 - Plan adherence: `docs/PLAN_ADHERENCE_v02.md`.
+- Pre-submission review (20 Dec 2026, prepared with OpenAI Codex and relayed by the author): `docs/AUTHOR_REVIEW_2026-12-20.md`; changes in DEV-8.
 
 ## Layout
 
