@@ -112,3 +112,93 @@ A feasibility check and a literature check were done first, on 11 December 2026.
 
 The registration rules above were written after these counts. The systematic searches in `data/search/` had not been
 run.
+
+## Extension: plan v0.2 (fixed 19 December 2026, before any new extraction)
+
+Why: the v1 paper was desk-rejected by Medical Mycology on 19 Dec 2026 as descriptive, with no new insight. The author
+chose One Health Bulletin and asked for a One Health policy analysis (design approved 19 Dec 2026). v1 results (Q1, Q2,
+Q5) are kept unchanged; v1 Q3 and Q4 remain dropped (DEV-3). The extension adds three questions. It is descriptive and
+makes no causal claim. Logged as DEV-6.
+
+Working question: where along India's chain from fungicide registration to antifungal-resistance surveillance are the
+gaps that would let resistance arising on farms go unnoticed, which body is responsible for each, and where should action
+start?
+
+### New questions
+
+- **Q6 Medicines at stake.** For each of clotrimazole, fluconazole, itraconazole, ketoconazole, voriconazole, posaconazole
+  and isavuconazole: is it listed in India's National List of Essential Medicines 2022, in the WHO Model List of Essential
+  Medicines (24th list, 2025), and named in the WHO fungal priority pathogens list 2022? Listed = the medicine name appears
+  as a list entry (not only in an index or a footnote); section and page recorded with a verbatim quote.
+- **Q7 Where to start.** A State ranking for sentinel environmental sampling (where to start looking, not exposure, risk
+  or blame).
+- **Q8 Governance gaps.** A matrix along the chain, stage by stage.
+
+### Q7 rules
+
+- Crop area: Land Use Statistics at a Glance 2023-24, Table 10 (State-wise area under crops), year 2023-24 (provisional),
+  thousand hectares. Every crop in the v1 register (food and non-food) is matched to a Table 10 crop column through a
+  written crosswalk (`data/crop_area_crosswalk.csv`); crops without a column are listed in `outputs/t_crop_unmatched.csv`.
+  Where Table 10 gives only a group total covering a registered crop (for example a fruit or vegetable total), the group
+  column is used only if the crosswalk says so, and this is flagged.
+- Weight: each crop's area is multiplied by the **number of azole actives registered on that crop** (v1
+  `t_register_claims.csv`). A State's weighted area is the sum over matched crops. States are ranked on weighted area.
+- Shown beside the rank, not combined into it: share of the weighted area in crops that have at least one azole food use
+  without an MRL; total chemical pesticide consumption 2024-25 (DPPQS State-wise table; all pesticides, labelled so); and
+  whether the State has at least one AMRSN or NARS-Net site in the 2025 network reports.
+- Mirror check: Spearman rank correlation between the weighted ranking and the plain area of the matched crops, over
+  States with weighted area above zero. If **rho >= 0.9**, the paper says the ranking largely follows cropped area and the
+  ranking figure moves to the supplement.
+- State names are normalised (for example Orissa/Odisha, Jammu & Kashmir/Jammu and Kashmir); Union Territories are kept
+  as listed.
+
+### Q8 rules
+
+Stages (fixed): (a) registration data requirements; (b) use reporting; (c) residue limits; (d) human surveillance;
+(e) environmental and agricultural AMR surveillance; (f) national and State action plans on AMR;
+(g) protection of medically important antifungals.
+
+For each stage one or more items, each with: India now (verbatim quote, source, page); benchmark (European Union
+agencies' 2025 recommendations or the WHO fungal priority pathogens list 2022, quoted); gap code; responsible body, named
+only with a **mandate source** (a cited document giving the body that remit); action; time horizon.
+
+Gap codes (fixed): `present`, `partial`, `absent`, `not found in the documents examined`. `absent` is used only when a
+document states or plainly shows the element is missing (for example a data-requirement list that does not include it);
+otherwise `not found in the documents examined`. Nothing is coded "absent in practice". Time horizons (fixed): `short`
+(within an existing mandate) and `medium` (needs a rule or budget change). `present` items carry no action.
+
+State action plans: Kerala 2018, Madhya Pradesh 2019 and Delhi 2020 (those obtainable on 19 Dec 2026; others are listed
+as not obtained). For each: mentions of fungi, of antifungal medicines, and of agricultural fungicides (yes/no, pages).
+The two national plans (2017-2021 and 2025-2029) are read the same way.
+
+### Checking
+
+Every Q6 entry and every matrix cell is quoted **verbatim** with its page. A **second reader** (claude-sonnet-5-5, blind to
+the first entry, given only the documents and the column definitions) checks each Q6 entry and each India-now cell, quote,
+page and gap code; disagreements are settled by the quoted text and each settlement is recorded. A separate
+claude-sonnet-5-5 reviewer challenges every action, body and horizon cell for feasibility and traceability; each point is
+applied or declined with a reason. The author then checks the whole matrix, including action wording, once.
+
+### Display items (v0.2; at most five in the paper)
+
+- Table 1: register and use per azole (v1 Tables 1 and 2 merged).
+- Table 2: surveillance and action-plan audit (v1 Table 3 plus the national and State plans).
+- Table 3: governance matrix (stage, gap, responsible body, action, horizon; sources in the supplement).
+- Figure 1: azole x crop register (v1 Fig. 2).
+- Figure 2: State ranking for sampling (to the supplement if rho >= 0.9).
+- The v1 national use figure, the full v1 tables, the crosswalk and the full matrix with quotes go to the supplement.
+
+### What had been seen before registration (v0.2)
+
+- All v1 results (register, use, surveillance audit) and the desk rejection by Medical Mycology.
+- NLEM 2022, by text search only: clotrimazole, fluconazole and ketoconazole found; voriconazole and itraconazole not found.
+  Not yet read section by section.
+- WHO Model List, 24th list (2025), by text search while checking the download: clotrimazole, fluconazole, itraconazole and
+  voriconazole appear in the list text and index.
+- CIB&RC data requirement document (Annexure 10.58.1, 440th RC meeting): title page, and a text search for "resistan" and
+  "cross" that returned no data requirement about resistance in medical fungi (not yet read in full).
+- Title pages of NAP-AMR 2017-2021 and NAP-AMR 2025-2029 (Version 2.0), the NAP-AMR 2.0 consultation report, KARSAP
+  (Kerala 2018), Delhi SAP-CARD (2020) and the Madhya Pradesh plan (2019, file only).
+- Land Use Statistics 2023-24 Table 10: its layout and the rows for the first three States on its first page.
+- A web search summary stating that the ICAR fisheries and animal network reports bacteria only (secondary; the network's
+  own documents were not obtained).
