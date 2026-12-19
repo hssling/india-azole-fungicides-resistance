@@ -14,7 +14,7 @@ Code, extracted data and derived outputs for a study by Siddalingaiah H S: which
 
 ## Run
 
-Python 3 with pandas, openpyxl, PyMuPDF (fitz), matplotlib, scipy and pytest. Raw documents are not redistributed: download each into `data_raw/` from the address in `data/source_register.csv` (file names and SHA-256 hashes there). The 2025 AMRSN and NARS-Net reports are read from the study 23 archive (hssling/india-human-amr-networks-harmonisation, doi 10.5281/zenodo.25023445); set `CAZ_STUDY23_DIR` if that repository is not beside this one. Study 23 site lists are copied into `data/study23/` with hashes.
+Python 3 with pandas, openpyxl, PyMuPDF (fitz), matplotlib, scipy and pytest. Raw documents are not redistributed: download each into `data_raw/` from the address in `data/source_register.csv` (file names and SHA-256 hashes there). The 2025 AMRSN and NARS-Net reports (source ids amrsn2025, narsnet2025; addresses and hashes in the study 23 archive, hssling/india-human-amr-networks-harmonisation, doi 10.5281/zenodo.25023445) are not redistributed there either: download them as `data_raw/amrsn2025.pdf` and `data_raw/narsnet2025.pdf` here, or into `<study 23 folder>/data_raw/sources/` and set `CAZ_STUDY23_DIR` to that folder. Tests that read raw files skip when they are absent. Study 23 site lists are copied into `data/study23/` with hashes.
 
 ```
 PYTHONPATH=src python src/02_register_tables.py   # v1 register and use tables

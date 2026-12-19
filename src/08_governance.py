@@ -19,7 +19,10 @@ FILES = dict(zip(REG.source_id, REG.file))
 # The 2025 AMRSN and NARS-Net reports are read from the study 23 archive (addresses and hashes in its register and in
 # data/source_register.csv). Set CAZ_STUDY23_DIR to that repository's folder if it is not beside this one.
 STUDY23_DIR = Path(os.environ.get("CAZ_STUDY23_DIR", ROOT.parent / "india-human-amr-networks-harmonisation"))
-FILES.update({k: STUDY23_DIR / "data_raw" / "sources" / f"{k}.pdf" for k in ("amrsn2025", "narsnet2025")})
+# the study 23 repository does not redistribute its PDFs: download them into <CAZ_STUDY23_DIR>/data_raw/sources/, or simply into
+# this repository's data_raw/ (amrsn2025.pdf, narsnet2025.pdf; addresses and hashes in data/source_register.csv), which is used first
+FILES.update({k: (ROOT / "data_raw" / f"{k}.pdf") if (ROOT / "data_raw" / f"{k}.pdf").exists()
+              else STUDY23_DIR / "data_raw" / "sources" / f"{k}.pdf" for k in ("amrsn2025", "narsnet2025")})
 
 
 def norm(s):

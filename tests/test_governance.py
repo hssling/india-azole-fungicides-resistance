@@ -112,6 +112,8 @@ def test_matrix_totals_after_author_check():
     assert list(ac.item) == list(ITEMS)
 
 
+@pytest.mark.skipif(not (ROOT / "data_raw/dppqs_pesticidewise_consumption_2021-26.xlsx").exists(),
+                    reason="raw DPPQS workbook not downloaded (data_raw/ is not redistributed)")
 def test_b3_year_values_match_source():
     x = pd.read_excel(ROOT / "data_raw/dppqs_pesticidewise_consumption_2021-26.xlsx", header=None)
     row = x[x[1].astype(str).str.strip() == "Hexaconazole+Zineb"].iloc[0]
@@ -124,3 +126,17 @@ def test_b3_year_values_match_source():
 def test_no_legal_residue_limit_wording_gone():
     m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
     assert not m.apply(lambda c: c.str.contains("no legal residue limit|have no MRL", case=False)).any().any()
+
+
+def test_actionable_counts_exclude_f1():
+    """Manuscript counts (author check, DEV-7): f1 is historical; 15 current gaps, 8 without a body, short d3, e2, g1."""
+    m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
+    act = m[(m["gap"] != "present") & (m["item"] != "f1")]
+    assert len(act) == 15
+    assert int(act["body"].eq(NO_BODY).sum()) == 8
+    assert list(act.loc[act["horizon"].eq("short"), "item"]) == ["d3", "e2", "g1"]
+
+
+def test_amrsn_fallback_path_documented():
+    src = (ROOT / "src/08_governance.py").read_text(encoding="utf-8")
+    assert 'ROOT / "data_raw" / f"{k}.pdf"' in src

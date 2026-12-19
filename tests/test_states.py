@@ -75,3 +75,15 @@ def test_site_files_are_local_copies_with_manifest():
         assert hashlib.sha256((root / "data/study23" / f).read_bytes()).hexdigest() == h
     src = (root / "src/07_states.py").read_text(encoding="utf-8")
     assert "india-human-amr-networks-harmonisation" not in src
+
+
+def test_ranking_headline_values():
+    import json
+    from pathlib import Path
+    out = Path(__file__).resolve().parents[1] / "outputs"
+    rho = json.loads((out / "t_state_rho.json").read_text(encoding="utf-8"))
+    assert round(rho["all"]["rho_total_area"], 2) == 0.99 and rho["all"]["n_states"] == 35
+    assert round(rho["exact_only"]["rho_total_area"], 2) == 0.99
+    s = pd.read_csv(out / "t_state_ranking.csv")
+    assert int((s["share_no_mrl"] == 1).sum()) == 32
+    assert int(s["network_site"].astype(str).eq("True").sum()) == 33 and len(s) == 36
