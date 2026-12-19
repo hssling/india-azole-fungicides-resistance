@@ -26,8 +26,15 @@ def test_stages_gap_codes_and_horizons_are_fixed():
 
 def test_ranking_and_checking_rules():
     for rule in ("number of azole actives registered on that crop", "rho >= 0.9", "mandate source", "second reader",
-                 "verbatim", "Land Use Statistics", "2023-24"):
+                 "verbatim", "Land Use Statistics", "2023-24", "average rank", "total\n  area under crops",
+                 "no benchmark", "no body identified in the documents examined", "narrower reading", "PDF page index"):
         assert rule in EXT, rule
+
+
+def test_items_fixed_and_codes_defined():
+    for i in ("a1 ", "a2 ", "b1 ", "b2 ", "b3 ", "c1 ", "d1 ", "d2 ", "d3 ", "e1 ", "e2 ", "f1 ", "f2 ", "f3 ", "f4 ", "f5 ", "g1 "):
+        assert i in EXT, i
+    assert "`partial` = " in EXT and "`absent` = " in EXT
 
 
 def test_display_items_v02():
@@ -38,7 +45,7 @@ def test_display_items_v02():
 def test_what_had_been_seen_v02():
     seen = EXT.split("### What had been seen before registration (v0.2)")[1]
     for v in ("clotrimazole", "fluconazole", "ketoconazole", "voriconazole", "itraconazole", "24th", "data requirement",
-              "KARSAP", "Delhi", "Madhya Pradesh", "2025-2029", "desk"):
+              "KARSAP", "Delhi", "Madhya Pradesh", "2025-2029", "desk", "Expected findings", "site lists"):
         assert v in seen, v
 
 

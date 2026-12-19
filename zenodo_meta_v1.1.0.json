@@ -1,0 +1,45 @@
+{
+ "title": "Azole fungicides on Indian crops and antifungal resistance: register analysis and One Health policy extension - analysis plan v0.2, code and tables",
+ "upload_type": "software",
+ "version": "1.1.0",
+ "publication_date": "2026-12-19",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "antifungal resistance",
+  "azole fungicides",
+  "Aspergillus fumigatus",
+  "Candida",
+  "dermatophytes",
+  "One Health",
+  "India"
+ ],
+ "description": "<p>Version 1.1.0 registers analysis plan v0.2 (docs/ANALYSIS_PLAN.md, section 'Extension: plan v0.2') before any new extraction. The extension turns the study into a One Health policy analysis: Q6 which azole antifungal medicines are essential medicines in India and for WHO; Q7 an azole-weighted State ranking for sentinel environmental sampling (crop area x number of registered azoles per crop); Q8 a stage-by-stage governance-gap matrix from fungicide registration to antifungal-resistance surveillance, with the responsible body for each gap. v1.0.0 results (doi 10.5281/zenodo.25100885) are unchanged. The change of scope, made after the v1 results were seen, is DEV-6 in docs/DEVIATIONS.md; what had been seen is listed in the plan.</p><p>Code: MIT licence; plan and derived tables: CC BY 4.0. Source documents are not redistributed; their addresses and SHA-256 hashes are in data/source_register.csv.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-azole-fungicides-resistance/tree/v1.1.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25100885",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25091533",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}

@@ -141,16 +141,23 @@ start?
   written crosswalk (`data/crop_area_crosswalk.csv`); crops without a column are listed in `outputs/t_crop_unmatched.csv`.
   Where Table 10 gives only a group total covering a registered crop (for example a fruit or vegetable total), the group
   column is used only if the crosswalk says so, and this is flagged.
-- Weight: each crop's area is multiplied by the **number of azole actives registered on that crop** (v1
-  `t_register_claims.csv`). A State's weighted area is the sum over matched crops. States are ranked on weighted area.
+- Weight: each crop's area is multiplied by the **number of azole actives registered on that crop**: distinct azole
+  active ingredients with at least one registered claim on that crop key in v1 `t_register_claims.csv`, each counted once
+  per crop whether it appears alone or in mixtures. A State's weighted area is the sum over matched crops. States are
+  ranked on weighted area (largest = rank 1; ties take the average rank).
+- Group columns: where the crosswalk maps a registered crop only to a Table 10 group column, the group's area is used
+  once for that group, weighted by the distinct azoles registered on any crop mapped to it; the ranking is also reported
+  without group-matched crops (sensitivity).
 - Shown beside the rank, not combined into it: share of the weighted area in crops that have at least one azole food use
-  without an MRL; total chemical pesticide consumption 2024-25 (DPPQS State-wise table; all pesticides, labelled so); and
+  without an MRL (v1 census crop-azole pairs; non-food crops count in the denominator only); total chemical pesticide consumption 2024-25 (DPPQS State-wise table; all pesticides, labelled so); and
   whether the State has at least one AMRSN or NARS-Net site in the 2025 network reports.
-- Mirror check: Spearman rank correlation between the weighted ranking and the plain area of the matched crops, over
-  States with weighted area above zero. If **rho >= 0.9**, the paper says the ranking largely follows cropped area and the
-  ranking figure moves to the supplement.
-- State names are normalised (for example Orissa/Odisha, Jammu & Kashmir/Jammu and Kashmir); Union Territories are kept
-  as listed.
+- Mirror check: Spearman rank correlation (average ranks for ties) between the weighted ranking and the State's total
+  area under crops (Table 10 total), over States with weighted area above zero. If **rho >= 0.9**, the paper says the
+  ranking largely follows cropped area and the ranking figure moves to the supplement. The correlation with the plain
+  area of the matched crops is reported as well but does not decide the figure.
+- State names are normalised (for example Orissa/Odisha, Jammu & Kashmir/Jammu and Kashmir); States and Union
+  Territories are kept as each source lists them. The area year (2023-24) and the consumption year (2024-25) differ; this
+  is stated. A State missing from one source keeps its rank with that column blank and is listed; nothing is imputed.
 
 ### Q8 rules
 
@@ -158,24 +165,47 @@ Stages (fixed): (a) registration data requirements; (b) use reporting; (c) resid
 (e) environmental and agricultural AMR surveillance; (f) national and State action plans on AMR;
 (g) protection of medically important antifungals.
 
-For each stage one or more items, each with: India now (verbatim quote, source, page); benchmark (European Union
-agencies' 2025 recommendations or the WHO fungal priority pathogens list 2022, quoted); gap code; responsible body, named
-only with a **mandate source** (a cited document giving the body that remit); action; time horizon.
+Items (fixed; more only by a logged deviation):
+a1 registration data requirements include an assessment of resistance or cross-resistance relevant to medical
+antifungals; a2 a review of a registered fungicide can be triggered on antifungal-resistance grounds;
+b1 consumption reported by active ingredient; b2 consumption by State for each active; b3 mixtures reported
+consistently across years; c1 an MRL for each registered azole food use (v1 result);
+d1 AMRSN azole susceptibility testing of *Aspergillus*; d2 NARS-Net fungal coverage; d3 target-gene testing of
+*A. fumigatus* reported; e1 national surveillance for resistant fungi in farm soil, crops or food; e2 a national
+agricultural or animal AMR network that covers fungi; f1 NAP-AMR 2017-2021 and f2 NAP-AMR 2025-2029 each address fungi,
+antifungal medicines and agricultural fungicides; f3 Kerala, f4 Madhya Pradesh and f5 Delhi plans, likewise;
+g1 every azole antifungal on the WHO Model List (24th) is also on NLEM 2022.
 
-Gap codes (fixed): `present`, `partial`, `absent`, `not found in the documents examined`. `absent` is used only when a
-document states or plainly shows the element is missing (for example a data-requirement list that does not include it);
-otherwise `not found in the documents examined`. Nothing is coded "absent in practice". Time horizons (fixed): `short`
+For each item: India now (verbatim quote, source, page); benchmark (quoted from one of two fixed documents: the
+European Union agencies' joint 2025 report on non-medical azole use, `efsa_2025` in the source register, or the WHO
+fungal priority pathogens list 2022, `who_fppl_2022`; where neither has an applicable recommendation the benchmark reads
+"no benchmark" and the gap code rests on the Indian document alone); gap code; responsible body, named only with a
+**mandate source** (a cited document giving the body that remit); action; time horizon. If no cited document gives any
+body the remit, the body cell reads "no body identified in the documents examined", the horizon is `medium`, and any
+proposed convening body is marked as the author's proposal, not a finding.
+
+Gap codes (fixed): `present`, `partial`, `absent`, `not found in the documents examined`. `present` = addressed in full for the
+item; `partial` = addressed for some but not all of its scope (crops, azoles, pathogens, States or years) or named
+without any operational provision; `absent` = the document's defined list or scope was read in full and the element is
+not in it; otherwise `not found in the documents examined`. A source that could not be read in full is capped at
+`not found in the documents examined`. Nothing is coded "absent in practice". Time horizons (fixed): `short`
 (within an existing mandate) and `medium` (needs a rule or budget change). `present` items carry no action.
 
-State action plans: Kerala 2018, Madhya Pradesh 2019 and Delhi 2020 (those obtainable on 19 Dec 2026; others are listed
-as not obtained). For each: mentions of fungi, of antifungal medicines, and of agricultural fungicides (yes/no, pages).
+State action plans: Kerala 2018, Madhya Pradesh 2019 and Delhi 2020, found on 19 Dec 2026 by searching the NCDC AMR
+pages, the WHO India AMR technical-documents page and the web ("State action plan" antimicrobial resistance, by State);
+other State plans were not obtained and are listed. Statements about State plans are limited to the plans read; absence
+from this audit is not absence of State policy. For each: mentions of fungi, of antifungal medicines, and of agricultural fungicides (yes/no, pages).
 The two national plans (2017-2021 and 2025-2029) are read the same way.
 
 ### Checking
 
-Every Q6 entry and every matrix cell is quoted **verbatim** with its page. A **second reader** (claude-sonnet-5-5, blind to
+Every Q6 entry and every matrix cell is quoted **verbatim** with its page, recorded as the PDF page index with the
+printed page number beside it where one is printed. A **second reader** (claude-sonnet-5-5, blind to
 the first entry, given only the documents and the column definitions) checks each Q6 entry and each India-now cell, quote,
-page and gap code; disagreements are settled by the quoted text and each settlement is recorded. A separate
+page and gap code; disagreements are settled by the quoted text; where both readings are supported, the narrower reading (the lower gap
+code, or "not listed") prevails; each settlement is recorded. Both readers are the same model family, so their agreement
+measures consistency, not correctness; the author check is the independent check. The action reviewer necessarily
+sees the gap codes. A separate
 claude-sonnet-5-5 reviewer challenges every action, body and horizon cell for feasibility and traceability; each point is
 applied or declined with a reason. The author then checks the whole matrix, including action wording, once.
 
@@ -202,3 +232,18 @@ applied or declined with a reason. The author then checks the whole matrix, incl
 - Land Use Statistics 2023-24 Table 10: its layout and the rows for the first three States on its first page.
 - A web search summary stating that the ICAR fisheries and animal network reports bacteria only (secondary; the network's
   own documents were not obtained).
+- Only this one CIB&RC guideline document was seen; no other registration or post-registration guideline was opened.
+  Of NAP-AMR 2025-2029, only the title page was seen.
+- The AMRSN and NARS-Net reports were read in full for v1 (surveillance audit); their site lists have not been tabulated.
+- Expected findings, written in the approved design before extraction: NLEM 2022 may lack voriconazole and itraconazole;
+  registration data requirements may not ask for an assessment relevant to medical antifungals; no national surveillance
+  of resistant fungi outside hospitals. The v1 paper's three recommendations (environmental sampling, consumption by
+  active ingredient and State, a cross-resistance assessment at registration) had been written and seen.
+
+### Changed before registration (v0.2)
+
+An independent review (claude-sonnet-5-5, 19 Dec 2026) of this extension led to: a fixed Q8 item list; named benchmark
+documents and a "no benchmark" rule; definitions of `partial` and `absent` and a cap for sources not read in full; exact
+weighting, tie, group-column and comparator rules for Q7 (comparator changed to the State's total area under crops, as in
+the design); page recording and a settlement rule for reader disagreements; limits on statements about State plans; a rule
+for items with no documented mandate; and fuller disclosure of what had been seen, including the expected findings.
