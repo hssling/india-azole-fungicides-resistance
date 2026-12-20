@@ -11,7 +11,7 @@ Code, extracted data and derived outputs for a study by Siddalingaiah H S: which
 - v1.1.0 - plan v0.2 (One Health governance extension, DEV-6), registered 19 Dec 2026 before any new extraction: https://doi.org/10.5281/zenodo.25420830
 - v2.0.0 - plan v0.2 results after the author check, doi 10.5281/zenodo.25425396
 - v2.1.0 - pre-submission review changes, DEV-8, doi 10.5281/zenodo.25427601
-- v2.2.0 - item a2 coded from the Insecticides Act 1968 (DEV-10) and FSSAI date (DEV-9) (this release), doi pending
+- v2.2.0 - item a2 coded from the Insecticides Act 1968 (DEV-10) and FSSAI date (DEV-9) (this release), doi 10.5281/zenodo.25441146
 - All versions: https://doi.org/10.5281/zenodo.25094580
 
 ## Run

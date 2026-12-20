@@ -36,3 +36,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25427601"
     description: "Version 2.1.0 (pre-submission review changes, DEV-8)"
+  - type: doi
+    value: "10.5281/zenodo.25441146"
+    description: "Version 2.2.0 (item a2 from the Insecticides Act, DEV-10; FSSAI date, DEV-9)"
