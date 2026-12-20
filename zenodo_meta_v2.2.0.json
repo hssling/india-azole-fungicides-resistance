@@ -1,0 +1,52 @@
+{
+ "title": "Azole fungicides on Indian crops and the One Health governance of medical antifungals: code, extracted data, governance matrix and deviations log",
+ "upload_type": "software",
+ "version": "2.2.0",
+ "publication_date": "2026-12-20",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "antifungal resistance",
+  "azole fungicides",
+  "Aspergillus fumigatus",
+  "One Health",
+  "health policy",
+  "governance",
+  "essential medicines",
+  "India"
+ ],
+ "description": "<p>Version 2.2.0 codes governance item a2 (can a registered fungicide be reviewed on antifungal-resistance grounds?) from the review and cancellation provisions of the Insecticides Act, 1968 (sections 4, 5, 9, 11, 27 and 28; deviation DEV-10): both readers coded it partial (previously not found), the Registration Committee and the Central Government are named with the passage, and the governance counts, post hoc sensitivity analysis and tests are updated. It also records the FSSAI compendium date as printed, 27.01.2022 (DEV-9). Version 2.1.0 (doi 10.5281/zenodo.25427601) holds the analysis before these changes.</p><p>Code: MIT licence; derived tables and extractions: CC BY 4.0. Source documents are not redistributed; addresses and SHA-256 hashes are in data/source_register.csv.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-azole-fungicides-resistance/tree/v2.2.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25427601",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25091533",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25023445",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}
