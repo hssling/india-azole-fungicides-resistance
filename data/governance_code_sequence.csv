@@ -1,6 +1,6 @@
 item,reader1,reader2,settled,final
 a1,absent,absent,absent,absent
-a2,not found in the documents examined,not found in the documents examined,not found in the documents examined,not found in the documents examined
+a2,not found in the documents examined,not found in the documents examined,not found in the documents examined,partial
 b1,partial,partial,partial,partial
 b2,absent,absent,absent,absent
 b3,partial,partial,partial,partial

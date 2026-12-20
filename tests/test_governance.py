@@ -105,7 +105,7 @@ def test_g1_matches_medicines_output():
 
 def test_matrix_totals_after_author_check():
     m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
-    assert m.gap.value_counts().to_dict() == {"partial": 9, "absent": 4, "not found in the documents examined": 3,
+    assert m.gap.value_counts().to_dict() == {"partial": 10, "absent": 4, "not found in the documents examined": 2,
                                               "present": 1}
     assert m.set_index("item").loc["e2", "gap"] == "not found in the documents examined"
     ac = pd.read_csv(ROOT / "data/governance_author_check.csv", dtype=str)
@@ -129,11 +129,11 @@ def test_no_legal_residue_limit_wording_gone():
 
 
 def test_actionable_counts_exclude_f1():
-    """Manuscript counts (author check, DEV-7): f1 is historical; 15 current gaps, 8 without a body, short d3, e2, g1."""
+    """Manuscript counts (DEV-7, DEV-10): f1 is historical; 15 items for follow-up, 7 without a body, short d3, e2, g1."""
     m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
     act = m[(m["gap"] != "present") & (m["item"] != "f1")]
     assert len(act) == 15
-    assert int(act["body"].eq(NO_BODY).sum()) == 8
+    assert int(act["body"].eq(NO_BODY).sum()) == 7
     assert list(act.loc[act["horizon"].eq("short"), "item"]) == ["d3", "e2", "g1"]
 
 
@@ -151,19 +151,24 @@ def test_code_sequence_shows_e2_final_change():
         "not found in the documents examined", "partial", "partial", "not found in the documents examined"]
     assert s.loc["d1", ["reader1", "reader2", "settled", "final"]].tolist() == ["present", "partial", "present", "present"]
     assert s.loc["d2", ["reader1", "reader2", "settled"]].tolist() == ["partial", "absent", "partial"]
-    assert (s["settled"] == s["final"]).sum() == 16
+    assert s.loc["a2", ["settled", "final"]].tolist() == ["not found in the documents examined", "partial"]  # DEV-10
+    assert (s["settled"] == s["final"]).sum() == 15
 
 
 def test_mandate_passages_for_every_named_body():
     mand = pd.read_csv(ROOT / "data/governance_mandates.csv", dtype=str).fillna("")
     m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
     named = m[(m["body"] != NO_BODY) & (m["body"] != "")]
-    assert sorted(mand["item"]) == sorted(named["item"]) == ["a1", "c1", "d2", "d3", "e2", "f4", "g1"]
+    assert sorted(mand["item"]) == sorted(named["item"]) == ["a1", "a2", "c1", "d2", "d3", "e2", "f4", "g1"]
     assert (mand["mandate_page"].str.match(r"pdf \d+") | mand["mandate_page"].str.startswith("OCR")).all()
     assert (mand["mandate_passage"].str.len() > 20).all()
 
 
-def test_no_legal_interpretation_of_the_act():
+def test_a2_coded_from_the_act():
+    """DEV-10: a2 is read from the Insecticides Act (ss. 9(3C), 27); review powers exist, resistance is not named."""
     m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("").set_index("item")
+    assert m.loc["a2", "source_id"] == "insecticides_act_1968"
+    assert m.loc["a2", "gap"] == "partial"
+    assert "resistance does not appear in the Act" in m.loc["a2", "india_now"]
     assert "general powers" not in m.loc["a2", "india_now"]
     assert "d2 and d3" not in m.loc["d1", "india_now"]

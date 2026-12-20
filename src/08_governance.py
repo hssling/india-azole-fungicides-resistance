@@ -319,9 +319,22 @@ for _it, _ch in AUTHOR.items():
 
 # Wording revisions after the pre-submission review of 20 Dec 2026 (DEV-8); codes, bodies, actions and horizons unchanged.
 REVISION = {
- "a2": {0: "No review provision was found in the documents examined, which set data requirements for applications. The "
-           "Insecticides Act 1968 itself was outside the documents examined, so whether it provides a review route on "
-           "antifungal-resistance grounds was not assessed."},
+ # DEV-10 (20 Dec 2026, after release v2.1.0): the Insecticides Act 1968 read for a2; both readers coded partial
+ "a2": {0: "The Insecticides Act 1968 lets the Registration Committee vary the conditions of a registration having regard "
+           "to efficacy and safety to human beings and animals (s. 9(3C)); lets the Central or a State Government prohibit "
+           "sale or use, and the Central Government, after consulting the Registration Committee, cancel a registration, "
+           "where use is likely to involve risk to human beings or animals (s. 27); and lets the Central Government revise "
+           "a Registration Committee decision for legality or propriety within one year (s. 11). None names resistance or "
+           "cross-resistance to medical antifungals; the word resistance does not appear in the Act. The data requirements "
+           "examined contain no review provision.",
+        1: "insecticides_act_1968", 2: "pdf 7 (s. 9(3C); s. 27 on pdf 12)",
+        3: "The Registration Committee may, having regard to the efficacy of the insecticide and its safety to human beings "
+           "and animals, vary the conditions subject to which a certificate of registration has been granted",
+        6: "partial", 7: "Registration Committee (CIB&RC); Central Government (s. 27)", 8: "insecticides_act_1968",
+        9: "The Registration Committee, advised by the Central Insecticides Board, to state whether cross-resistance to "
+           "medical antifungals is a risk to human beings under sections 9(3C) and 27, and which surveillance findings "
+           "would prompt review of an azole registration.",
+        10: "medium"},
  "d1": {0: "AMRSN reported azole testing of Aspergillus in 8 of 9 years (2018 not reported); the 2025 table covers "
            "A. fumigatus and A. flavus and gives wild-type percentages, which are not clinical susceptibility estimates. "
            "Coded present for the existence of testing in AMRSN; species breadth is not a separate item (d2 asks about "
@@ -342,6 +355,9 @@ for _it, _ch in REVISION.items():
 # Documented general function of each named body (page and passage), checked verbatim like the quotes. The passage shows a
 # remit for the general function; the azole-specific action in the matrix is the author's proposal unless the passage names it.
 MANDATES = {
+ "a2": ("insecticides_act_1968", "pdf 7", "The Registration Committee may, having regard to the efficacy of the insecticide and "
+        "its safety to human beings and animals, vary the conditions subject to which a certificate of registration has been granted",
+        "varies the conditions of an existing registration on efficacy and safety grounds (s. 9(3C))"),
  "a1": ("cibrc_guidelines", "pdf 2", "Annexure-10.58.1 Guidelines/Data requirement for grant of registration under various "
         "categories", "data requirements for registration are set in Registration Committee minutes (440th meeting)"),
  "c1": ("fssai_ctr_2022", "pdf 81", "Substituted by notification no. F.No. P.15025/264/13-PA/FSSAI, dated the 4th "

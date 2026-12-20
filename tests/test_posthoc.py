@@ -30,5 +30,5 @@ def test_sensitivity_excluding_unresolved_items():
     m = pd.read_csv(ROOT / "data/governance_matrix.csv", dtype=str).fillna("")
     s = sensitivity(m).set_index("analysis")
     p, e = s.loc["primary"], s.loc["excluding not found"]
-    assert (int(p["items"]), int(p["no_body"]), p["short"]) == (15, 8, "d3, e2, g1")
-    assert (int(e["items"]), int(e["no_body"]), e["short"]) == (12, 6, "d3, g1")
+    assert (int(p["items"]), int(p["no_body"]), p["short"]) == (15, 7, "d3, e2, g1")
+    assert (int(e["items"]), int(e["no_body"]), e["short"]) == (13, 6, "d3, g1")
