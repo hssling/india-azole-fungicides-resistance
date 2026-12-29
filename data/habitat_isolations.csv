@@ -1,0 +1,8 @@
+habitat,place,resistant_isolates,isolates_tested,samples_positive,samples_tested,crop_key,used,reason,source,pmid
+rice paddy fields,"Munger, Bihar",12,78,26,33,rice,yes,registered crop,Chowdhary 2012 PLoS One 7:e52871,23285210
+tea gardens,"Darjeeling, West Bengal",9,51,16,27,tea,yes,registered crop,Chowdhary 2012 PLoS One 7:e52871,23285210
+red chilli fields,"Thorapadi, Tamil Nadu",0,4,2,13,chilli,yes,registered crop; no resistant isolate found,Chowdhary 2012 PLoS One 7:e52871,23285210
+soil beneath cotton trees (Bombax ceiba),"Hoogli, Kolkata, West Bengal",3,5,1,15,,no,"Bombax ceiba, the silk-cotton tree, not the cotton crop on the register",Chowdhary 2012 PLoS One 7:e52871,23285210
+flower pot soil of a hospital garden,"VPCI, Delhi",15,120,30,75,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871,23285210
+hospital ward air,"VPCI, Delhi",3,7,14,39,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871,23285210
+soil with bird droppings,"Kanchipuram, Tamil Nadu",2,25,19,52,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871,23285210

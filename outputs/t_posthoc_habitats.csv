@@ -1,0 +1,4 @@
+habitat,place,crop,resistant_isolates,isolates_tested,samples_positive,samples_tested,azoles,products,high_cross_azoles,high_cross_products,food_pairs,no_explicit_mrl,azoles_with_comparable_rows,members
+rice paddy fields,"Munger, Bihar",rice,12,78,26,33,10,67,4,41,10,4,6,"cyproconazole, difenoconazole, epoxiconazole, flusilazole, flutriafol, hexaconazole, mefentrifluconazole, prochloraz, propiconazole, tebuconazole"
+tea gardens,"Darjeeling, West Bengal",tea,9,51,16,27,4,5,2,2,4,2,3,"hexaconazole, propiconazole, tebuconazole, tetraconazole"
+red chilli fields,"Thorapadi, Tamil Nadu",chilli,0,4,2,13,9,35,2,19,9,4,5,"cyproconazole, difenoconazole, flusilazole, hexaconazole, mefentrifluconazole, myclobutanil, prochloraz, tebuconazole, triflumizole"
