@@ -1,8 +1,21 @@
-habitat,place,resistant_isolates,isolates_tested,samples_positive,samples_tested,crop_key,used,reason,source,pmid
-rice paddy fields,"Munger, Bihar",12,78,26,33,rice,yes,registered crop,Chowdhary 2012 PLoS One 7:e52871,23285210
-tea gardens,"Darjeeling, West Bengal",9,51,16,27,tea,yes,registered crop,Chowdhary 2012 PLoS One 7:e52871,23285210
-red chilli fields,"Thorapadi, Tamil Nadu",0,4,2,13,chilli,yes,registered crop; no resistant isolate found,Chowdhary 2012 PLoS One 7:e52871,23285210
-soil beneath cotton trees (Bombax ceiba),"Hoogli, Kolkata, West Bengal",3,5,1,15,,no,"Bombax ceiba, the silk-cotton tree, not the cotton crop on the register",Chowdhary 2012 PLoS One 7:e52871,23285210
-flower pot soil of a hospital garden,"VPCI, Delhi",15,120,30,75,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871,23285210
-hospital ward air,"VPCI, Delhi",3,7,14,39,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871,23285210
-soil with bird droppings,"Kanchipuram, Tamil Nadu",2,25,19,52,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871,23285210
+habitat,site,state,resistant_isolates,isolates_tested,samples_positive,samples_tested,crop_keys,used,reason,source,pmid
+garden soil,Ashok Vihar Park,Delhi,0,0,0,10,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+garden soil,Lodhi Garden,Delhi,0,80,20,45,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+garden soil,"Central Park, Delhi University",Delhi,0,27,10,50,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+garden soil,Gangtok,Sikkim,0,5,4,6,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+garden soil,Dalhousie,Himachal Pradesh,0,0,0,4,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+"paddy, rice and red chilli field soil",Thorapadi Village,Tamil Nadu,0,4,2,13,rice;chilli,yes,crop field; the crops are on the register,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+"paddy, rice and red chilli field soil",Siliguri,West Bengal,0,40,13,17,rice;chilli,yes,crop field; the crops are on the register,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+"paddy, rice and red chilli field soil",Munger,Bihar,12,78,26,33,rice;chilli,yes,crop field; the crops are on the register,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+"paddy, rice and red chilli field soil",Kedar and Basora,Uttarakhand,0,108,21,21,rice;chilli,yes,crop field; the crops are on the register,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+"paddy, rice and red chilli field soil",Jajjhar,Haryana,0,60,15,21,rice;chilli,yes,crop field; the crops are on the register,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+"paddy, rice and red chilli field soil",Shillong,Meghalaya,0,0,0,5,rice;chilli,yes,crop field; the crops are on the register,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+tea garden soil,Darjeeling,West Bengal,9,51,16,27,tea,yes,crop field; the crop is on the register,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+tree trunk hollow wood,"Police Lines, Delhi University",Delhi,0,0,0,12,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+aerial isolations from hospital wards,V. P. Chest Institute,Delhi,3,7,14,39,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+nursery flower pot soil,Gulabi Bagh,Delhi,0,0,0,25,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+soil beneath cotton trees,"Hoogli District, Kolkata",West Bengal,3,5,1,15,,no,"Bombax ceiba, the silk-cotton tree, not the cotton crop on the register",Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+garden soil of hospitals,V. P. Chest Institute,Delhi,0,20,10,10,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+garden soil of hospitals,Shillong,Meghalaya,0,0,0,6,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+flower pot soil of a hospital garden,V. P. Chest Institute,Delhi,15,120,30,75,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210
+soil with bird droppings,Kanchipuram,Tamil Nadu,2,25,19,52,,no,not a crop field,Chowdhary 2012 PLoS One 7:e52871 (Table 1),23285210

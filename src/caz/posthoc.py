@@ -45,20 +45,36 @@ HIGH_CROSS = ("difenoconazole", "epoxiconazole", "propiconazole", "tebuconazole"
 
 
 def habitats(isolations, claims, change_all, pairs):
-    """One row per registered crop in the isolation study. Registration only: it does not show what was applied there."""
+    """One row per crop-field habitat in the isolation study and crop that habitat names.
+
+    The source table reports the habitat "paddy, rice and red chilli field soil" at six sites and does not say which
+    crop was at which site, so the sites are kept together and both crops are shown against the whole habitat. Every
+    site of a habitat is counted, including those with no resistant isolate. Registration only: the study recorded no
+    applications, so this does not show what was used at any site.
+    """
     matched = set(change_all.loc[change_all["rows_matched"] > 0, "azole"])
+    num = ["resistant_isolates", "isolates_tested", "samples_positive", "samples_tested"]
+    iso = isolations.copy()
+    for c in num:
+        iso[c] = iso[c].astype(int)
     rows = []
-    for r in isolations[isolations["used"].eq("yes")].itertuples():
-        c = claims[claims["crop_key"].eq(r.crop_key)]
-        az = set(c["azole"])
-        f = pairs[pairs["crop_key"].eq(r.crop_key) & pairs["pesticide_key"].isin(az)
-                  & pairs["category"].isin(["registered_no_mrl", "registered_with_mrl"])]
-        rows.append({"habitat": r.habitat, "place": r.place, "crop": r.crop_key, "resistant_isolates": int(r.resistant_isolates), "isolates_tested": int(r.isolates_tested),
-                     "samples_positive": int(r.samples_positive), "samples_tested": int(r.samples_tested), "azoles": len(az), "products": c["product_key"].nunique(),
-                     "high_cross_azoles": len(az & set(HIGH_CROSS)),
-                     "high_cross_products": c.loc[c["azole"].isin(HIGH_CROSS), "product_key"].nunique(),
-                     "food_pairs": len(f), "no_explicit_mrl": int(f["category"].eq("registered_no_mrl").sum()),
-                     "azoles_with_comparable_rows": len(az & matched), "members": ", ".join(sorted(az))})
+    for habitat, g in iso[iso["used"].eq("yes")].groupby("habitat", sort=False):
+        with_res = g[g["resistant_isolates"] > 0]
+        for crop in g["crop_keys"].iloc[0].split(";"):
+            c = claims[claims["crop_key"].eq(crop)]
+            az = set(c["azole"])
+            f = pairs[pairs["crop_key"].eq(crop) & pairs["pesticide_key"].isin(az)
+                      & pairs["category"].isin(["registered_no_mrl", "registered_with_mrl"])]
+            rows.append({"habitat": habitat, "sites": len(g), "states": g["state"].nunique(),
+                         "sites_with_resistant": len(with_res),
+                         "site_list": "; ".join(f"{r.site} ({r.state})" for r in g.itertuples()),
+                         "resistant_sites": "; ".join(f"{r.site} ({r.state})" for r in with_res.itertuples()),
+                         **{k: int(g[k].sum()) for k in num},
+                         "crop": crop, "azoles": len(az), "products": c["product_key"].nunique(),
+                         "high_cross_azoles": len(az & set(HIGH_CROSS)),
+                         "high_cross_products": c.loc[c["azole"].isin(HIGH_CROSS), "product_key"].nunique(),
+                         "food_pairs": len(f), "no_explicit_mrl": int(f["category"].eq("registered_no_mrl").sum()),
+                         "azoles_with_comparable_rows": len(az & matched), "members": ", ".join(sorted(az))})
     return pd.DataFrame(rows)
 
 
