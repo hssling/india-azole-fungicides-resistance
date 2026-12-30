@@ -12,7 +12,7 @@ Code, extracted data and derived outputs for a study by Siddalingaiah H S: which
 - v2.0.0 - plan v0.2 results after the author check, doi 10.5281/zenodo.25425396
 - v2.1.0 - pre-submission review changes, DEV-8, doi 10.5281/zenodo.25427601
 - v2.2.0 - item a2 coded from the Insecticides Act 1968 (DEV-10) and FSSAI date (DEV-9), doi 10.5281/zenodo.25441146
-- v2.3.0 - post hoc habitat and benchmark checks (DEV-11), habitat correction (DEV-12) (this release), doi [PENDING]
+- v2.3.0 - post hoc habitat and benchmark checks (DEV-11), habitat correction (DEV-12) (this release), doi 10.5281/zenodo.25808651
 - All versions: https://doi.org/10.5281/zenodo.25094580
 
 ## Run

@@ -40,5 +40,5 @@ identifiers:
     value: "10.5281/zenodo.25441146"
     description: "Version 2.2.0 (item a2 from the Insecticides Act, DEV-10; FSSAI date, DEV-9)"
   - type: doi
-    value: "[PENDING]"
+    value: "10.5281/zenodo.25808651"
     description: "Version 2.3.0 (habitat and benchmark checks, DEV-11; habitat correction, DEV-12)"
