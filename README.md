@@ -2,7 +2,7 @@
 
 Code, extracted data and derived outputs for a study by Siddalingaiah H S: which azole fungicides India registers and uses, which azole medicines are at stake, where environmental sampling could start, and a stage-by-stage governance-gap matrix from fungicide registration to antifungal-resistance surveillance, with the responsible body for each gap.
 
-**Status:** release v2.2.0 holds the analyses of plan v0.2 (Q6 medicines at stake, Q7 State ranking, Q8 governance matrix) with the author check applied (DEV-7) and the changes from an independent pre-submission review (DEV-8): two post hoc checks (`src/10_posthoc.py`), the documented function of each named body (`data/governance_mandates.csv`), the sequence of gap codes per item (`data/governance_code_sequence.csv`), a test that every matrix quote is verbatim in its source (`tests/test_quotes.py`) and wording changes to items a2, d1 and d3. No v2.0.0 code, count or ranking changed. In v2.2.0, item a2 is coded from the Insecticides Act 1968 (DEV-10: not found -> partial) and the FSSAI compendium date is corrected (DEV-9). Every departure from the plans is in `docs/DEVIATIONS.md`.
+**Status:** release v2.3.0 holds the analyses of plan v0.2 (Q6 medicines at stake, Q7 State ranking, Q8 governance matrix) with the author check applied (DEV-7) and the changes from an independent pre-submission review (DEV-8): two post hoc checks (`src/10_posthoc.py`), the documented function of each named body (`data/governance_mandates.csv`), the sequence of gap codes per item (`data/governance_code_sequence.csv`), a test that every matrix quote is verbatim in its source (`tests/test_quotes.py`) and wording changes to items a2, d1 and d3. No v2.0.0 code, count or ranking changed. In v2.2.0, item a2 is coded from the Insecticides Act 1968 (DEV-10: not found -> partial) and the FSSAI compendium date is corrected (DEV-9). In v2.3.0, two post hoc, exploratory checks are added (DEV-11: the habitats of the published resistant isolates read against the register, and the gap codes of the benchmarked items), and the first of them is corrected to cover every site of each habitat (DEV-12). No registered analysis, count or ranking changed. Every departure from the plans is in `docs/DEVIATIONS.md`.
 
 ## Versions
 
@@ -11,7 +11,8 @@ Code, extracted data and derived outputs for a study by Siddalingaiah H S: which
 - v1.1.0 - plan v0.2 (One Health governance extension, DEV-6), registered 19 Dec 2026 before any new extraction: https://doi.org/10.5281/zenodo.25420830
 - v2.0.0 - plan v0.2 results after the author check, doi 10.5281/zenodo.25425396
 - v2.1.0 - pre-submission review changes, DEV-8, doi 10.5281/zenodo.25427601
-- v2.2.0 - item a2 coded from the Insecticides Act 1968 (DEV-10) and FSSAI date (DEV-9) (this release), doi 10.5281/zenodo.25441146
+- v2.2.0 - item a2 coded from the Insecticides Act 1968 (DEV-10) and FSSAI date (DEV-9), doi 10.5281/zenodo.25441146
+- v2.3.0 - post hoc habitat and benchmark checks (DEV-11), habitat correction (DEV-12) (this release), doi [PENDING]
 - All versions: https://doi.org/10.5281/zenodo.25094580
 
 ## Run
